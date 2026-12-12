@@ -342,11 +342,14 @@ a.btmm-karte:hover { opacity: 1; transform: translateY(-2px); box-shadow: 0 6px 
 .btmm-faq details { background:#fff; border:1px solid hsl(48 30% 80%); border-radius:.5rem; padding: .9rem 1.2rem; margin-bottom:.6rem; }
 .btmm-faq summary { cursor:pointer; font-size:1.15rem; font-weight:600; color: var(--btmm-dunkel); }
 .btmm-faq details p { margin-top:.6rem; }
-.btmm-kopf--bild { padding: 5rem 1.5rem 4rem; background: var(--btb-dunkel); }
+.btmm-kopf--bild {
+  display: flex; align-items: flex-end; justify-content: center;
+  min-height: clamp(18rem, 42vh, 28rem); padding: 0 1.5rem 1.75rem; background: var(--btb-dunkel);
+}
 .btmm-kopf-glas {
-  position: relative; z-index: 2; max-width: 760px; margin: 0 auto; padding: 2.2rem 2rem;
-  border-radius: 24px; background: rgba(250,249,249,0.41); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
-  box-shadow: 0 0 60px rgba(var(--btmm-glow-rgb), 0.45);
+  position: relative; z-index: 2; max-width: 760px; width: 100%; margin: 0 auto; padding: 1.4rem 1.5rem;
+  border-radius: 16px; background: rgba(250,249,249,0.92); backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14); border: 1px solid rgba(0, 0, 0, 0.06);
 }
 
 /* Startseiten-Header: halbierte Hintergrunddeckkraft und Logo-Violett. */
@@ -367,14 +370,14 @@ h1, h2, h3, h4, h5, h6 { color: var(--btmm-dunkel); }
 
 /* Gemeinsamer Headerstil für alle Seiten und beide Header-Komponenten. */
 :root { --btmm-header-flaeche: rgba(250, 249, 249, 0.41); }
-.hero-text, .hero-text.btmm-start-hero, .btmm-kopf-glas {
-  background: var(--btmm-header-flaeche);
-  border: 1px solid rgba(var(--btmm-glow-rgb), .2);
-  border-radius: 24px;
-  backdrop-filter: blur(6px);
-  -webkit-backdrop-filter: blur(6px);
-  box-shadow: 0 0 60px rgba(var(--btmm-glow-rgb), .25);
-  padding: 2.5rem 2rem;
+.hero-text, .hero-text.btmm-start-hero {
+  background: rgba(250, 249, 249, 0.92);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 16px;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.14);
+  padding: 1.5rem 1.5rem;
 }
 .hero-text h1, .btmm-kopf h1, main h1 {
   color: var(--btmm-dunkel, #780268) !important;
@@ -447,8 +450,8 @@ main#inhalt:focus { outline: none; }
 .btmm-foto { display: block; width: 100%; height: auto; border-radius: 16px; margin: 1.25rem 0; }
 .btmm-aufklappen > summary { cursor: pointer; font-weight: 600; color: var(--btmm-dunkel); padding: 0.8rem 0; }
 .btmm-aufklappen[open] > summary { margin-bottom: 0.75rem; }
-/* Lesbarkeit: Glasfläche der Unterseiten-Köpfe deckender, Schriftfarbe unverändert. */
-.hero-text:not(.btmm-start-hero), .btmm-kopf-glas { background: rgba(250, 249, 249, 0.86); }
+/* Lesbarkeit: Textpanel unten/kompakt, ohne Lila-Glow über Gesichtern. */
+.hero-text:not(.btmm-start-hero), .btmm-kopf-glas { background: rgba(250, 249, 249, 0.92); }
 /* Handy: verlinkte Fotokarten als Kacheln zu zweit, nur Foto und Titel. */
 @media (max-width: 600px) {
   .btmm-raster:has(> a.btmm-karte--foto) { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
@@ -475,21 +478,48 @@ main#inhalt:focus { outline: none; }
 }
 .btmm-klar .klar-hero::after {
   content: ''; position: absolute; inset: 0; z-index: 1; pointer-events: none;
-  background: linear-gradient(90deg, rgba(36, 8, 40, .88) 0%, rgba(60, 14, 66, .66) 48%, rgba(60, 14, 66, .18) 100%);
+  /* Helles/neutrales Overlay für Lesbarkeit auf dem Gruppenfoto – ohne Lila-Glow */
+  background: linear-gradient(90deg, rgba(22, 20, 18, .62) 0%, rgba(22, 20, 18, .42) 48%, rgba(22, 20, 18, .16) 100%);
 }
-.btmm-klar .klar-hero-inhalt { position: relative; z-index: 2; max-width: 660px; color: #fff; text-align: left; }
+.btmm-klar .klar-hero-inhalt { position: relative; z-index: 2; max-width: 720px; color: #fff; text-align: left; }
 .btmm-klar .klar-logo { width: clamp(96px, 14vh, 140px) !important; height: auto !important; margin: 0 0 1.25rem; }
-.btmm-klar .klar-dach { font-size: .85rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #ecd3ee; }
+.btmm-klar .klar-dach { font-size: .85rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #f2eee8; }
 .btmm-klar .klar-hero h1 {
-  font-family: var(--font-garamond); font-size: clamp(2.5rem, 6vw, 4.4rem); line-height: 1.05;
-  margin: .6rem 0 .8rem; color: #fff !important;
+  font-family: var(--font-garamond); font-size: clamp(1.85rem, 4.2vw, 3.1rem); line-height: 1.15;
+  margin: .6rem 0 .8rem; color: #fff !important; text-shadow: 0 1px 10px rgba(0,0,0,.35);
 }
-.btmm-klar .klar-slogan { font-family: var(--font-garamond); font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.7rem); line-height: 1.3; margin-bottom: .9rem; }
-.btmm-klar .klar-satz { font-size: 1.15rem; line-height: 1.6; max-width: 34em; }
-.btmm-klar .klar-knoepfe { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1.75rem 0 1.5rem; }
-.btmm-klar .klar-fuerwen { font-size: 1rem; line-height: 1.6; max-width: 34em; color: #ecd3ee; }
+.btmm-klar .klar-slogan { font-family: var(--font-garamond); font-style: italic; font-size: clamp(1.15rem, 2.2vw, 1.45rem); line-height: 1.35; margin-bottom: .75rem; }
+.btmm-klar .klar-fakten {
+  display: flex; flex-wrap: wrap; gap: .5rem; margin: .85rem 0 1rem; max-width: 40em;
+}
+.btmm-klar .klar-fakt {
+  display: inline-block; font-size: .88rem; line-height: 1.35; font-weight: 600;
+  padding: .45rem .7rem; border-radius: 9999px;
+  background: rgba(255, 255, 255, .9); color: #1c1917; border: 1px solid rgba(255,255,255,.95);
+  box-shadow: 0 2px 10px rgba(0,0,0,.12);
+}
+.btmm-klar .klar-satz { font-size: 1.1rem; line-height: 1.6; max-width: 36em; }
+.btmm-klar .klar-haltung {
+  margin: .85rem 0 0; font-size: .95rem; line-height: 1.55; max-width: 36em; color: #f2eee8;
+}
+.btmm-klar .klar-haltung a { color: #fff; text-decoration: underline; }
+.btmm-klar .klar-knoepfe { display: flex; gap: .75rem; flex-wrap: wrap; margin: 1.5rem 0 1.25rem; }
+.btmm-klar .klar-fuerwen { font-size: 1rem; line-height: 1.6; max-width: 36em; color: #f2eee8; }
 .btmm-klar .klar-ki { margin-top: .75rem; font-size: .95rem; }
 .btmm-klar .klar-ki a { color: #fff; text-decoration: underline; }
+.btmm-klar .klar-status {
+  max-width: 720px; margin: 0 auto; padding: 1.5rem 1.4rem;
+  background: #fff; border: 1px solid #e8e2d9; border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(0,0,0,.06);
+}
+.btmm-klar .klar-status h2 {
+  font-family: var(--font-garamond); font-size: clamp(1.4rem, 2.8vw, 1.85rem);
+  color: #1c1917 !important; margin: 0 0 .75rem;
+}
+.btmm-klar .klar-status ul { margin: 0 0 1rem; padding-left: 1.15rem; display: grid; gap: .4rem; }
+.btmm-klar .klar-status li { font-size: 1.02rem; line-height: 1.55; color: #292524; }
+.btmm-klar .klar-status-links { display: flex; flex-wrap: wrap; gap: .75rem 1.25rem; }
+.btmm-klar .klar-status-links a { font-weight: 600; color: var(--ax-accent); }
 .btmm-klar .btn-primary, .btmm-klar .btn-secondary, .btmm-klar .btn-oliv { border-radius: 9999px; box-shadow: none; }
 .btmm-klar .btn-primary { background: var(--ax-accent); border-color: var(--ax-accent); }
 .btmm-klar .klar-knoepfe .btn-secondary { background: #fff; border-color: #fff; color: var(--ax-accent); }
@@ -500,7 +530,10 @@ main#inhalt:focus { outline: none; }
 /* Nur Überschriften auf hellem Grund einfärben; dunkle Abschnitte behalten ihre helle Schrift. */
 .btmm-klar .btmm-kopf h2, .btmm-klar .section:not([style*="blau"]) .container-btb h2 { color: var(--ax-accent) !important; }
 @media (max-width: 600px) {
-  .btmm-klar .klar-hero::after { background: linear-gradient(180deg, rgba(36, 8, 40, .55), rgba(36, 8, 40, .9)); }
+  .btmm-klar .klar-hero::after { background: linear-gradient(180deg, rgba(22, 20, 18, .35), rgba(22, 20, 18, .72)); }
+  .btmm-klar .klar-fakten { gap: .4rem; }
+  .btmm-klar .klar-fakt { font-size: .82rem; padding: .4rem .6rem; }
+  .btmm-kopf--bild { min-height: clamp(16rem, 48vh, 24rem); align-items: flex-end; }
 }
 
 /* Rechner-Seite (/rechner): Karten mit Erklärung, Daten und Download */

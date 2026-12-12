@@ -14,21 +14,40 @@ test('Startseite zuerst: keine Umleitung durch die KI-Tür', () => {
 
 test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
   // Texte stehen in messages/<locale>/home.json (start.*), damit alle 11 Sprachen sie übersetzt zeigen.
-  const hero = start.slice(start.indexOf('1. HERO'), start.indexOf('INFINITY LOOP'))
+  const hero = start.slice(start.indexOf('1. HERO'), start.indexOf('LernVideoBlock nr={1}'))
   assert.match(hero, /t\('start\.dach'\)/)
   assert.match(hero, /<h1[^>]*>[\s\S]*?t\('start\.h1'\)[\s\S]*?<\/h1>/)
   assert.match(hero, /t\('hero\.slogan'\)/)
   assert.match(hero, /t\('start\.satz'\)/)
   assert.match(hero, /t\('start\.fuerwen'\)/)
+  assert.match(hero, /t\('start\.fakt1'\)/)
+  assert.match(hero, /t\('start\.fakt2'\)/)
+  assert.match(hero, /t\('start\.fakt3'\)/)
+  assert.match(hero, /t\('start\.haltung'\)/)
   const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8')).start
   assert.equal(de.dach, 'Genossenschaft im Aufbau')
-  assert.equal(de.h1, 'Wirtschaften auf Augenhöhe')
+  assert.equal(de.h1, 'Gemeinsam sparen und fair arbeiten – als Genossenschaft ab 3 Leuten in Freiburg')
   assert.match(de.satz, /^Wir teilen Miete und Räume, Einkauf, Auto und Werkzeug/)
+  assert.doesNotMatch(de.satz, /achtsam statt kopflos/)
   assert.match(de.fuerwen, /^Für alle, die/)
   assert.match(de.fuerwen, /Start in Freiburg, Ziel weltweit/)
+  assert.equal(de.fakt1, '≈ 240 € mehr pro Person/Monat (Rechnung)')
+  assert.equal(de.fakt2, '100 € Anteil, keine Vorkasse')
+  assert.equal(de.fakt3, 'eG in Gründung, noch nicht gegründet')
+  assert.match(de.haltung, /Rechnung, keine Zusage/)
+  assert.match(de.haltung, /noch nicht gegründet/)
   for (const v of Object.values(de)) assert.doesNotMatch(String(v), /Genossenschaft in Freiburg/)
   // keine hart codierten deutschen Sätze mehr im Hero
   assert.doesNotMatch(hero, /Wirtschaften auf Augenhöhe|Genossenschaft im Aufbau|Wir teilen Einkauf/)
+})
+
+test('Startseite hat Status-Box „Wo stehen wir heute?“', () => {
+  assert.match(start, /t\('start\.status_titel'\)/)
+  assert.match(start, /t\('start\.status_1'\)/)
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8')).start
+  assert.equal(de.status_titel, 'Wo stehen wir heute?')
+  assert.match(de.status_1, /noch nicht gegründet/)
+  assert.match(de.status_4, /Keine? Investment|keine Vorkasse|100 €/i)
 })
 
 test('Startseiten-Texte (start.*, dokumentenstand.*) gibt es in allen 11 Sprachen mit gleichen Schlüsseln', () => {
@@ -62,9 +81,21 @@ test('common.json und home.json: gleiche Schlüssel in allen 11 Sprachen; Kopf, 
   }
 })
 
-test('Infinity Loop steht direkt unter dem Hero', () => {
-  const hero = start.indexOf('1. HERO'), loop = start.indexOf('INFINITY LOOP'), video = start.indexOf('LernVideoBlock nr={1}')
-  assert.ok(hero < loop && loop < video)
+test('Infinity Loop steht nach dem nüchternen Ersteinstieg, nicht direkt unter dem Hero', () => {
+  const hero = start.indexOf('1. HERO')
+  const video = start.indexOf('LernVideoBlock nr={1}')
+  const status = start.indexOf('status_titel')
+  const loop = start.indexOf('INFINITY LOOP')
+  assert.ok(hero < video && video < loop, 'Infinity muss nach LernVideo stehen')
+  assert.ok(status > 0 && status < loop, 'Status-Box vor Infinity')
+  assert.ok(loop > video, 'Infinity nicht im ersten Screen unter dem Hero')
+})
+
+test('Hero-Bild ist das freigegebene Gruppenfoto', () => {
+  const heroLib = readFileSync(join(root, 'lib/heroBilder.ts'), 'utf8')
+  assert.match(heroLib, /arbeitskreis-neu\.webp/)
+  assert.equal(existsSync(join(root, 'public/images/arbeitskreis-neu.jpg')), true)
+  assert.equal(existsSync(join(root, 'public/images/arbeitskreis-neu.webp')), true)
 })
 
 test('neuer Slogan in allen 11 Sprachen; alter Slogan nicht mehr in messages, app und lib', () => {

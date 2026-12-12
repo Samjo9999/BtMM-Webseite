@@ -35,7 +35,6 @@ export default async function HomePage({ params: { locale } }: { params: { local
     <div className="btmm-klar">
       {/* ── 1. HERO ── */}
       <section className="klar-hero">
-        {/* Forest background image */}
         <Image
           src={HERO.h01}
           alt={tHero('h01')}
@@ -56,11 +55,19 @@ export default async function HomePage({ params: { locale } }: { params: { local
             className="klar-logo"
             priority
           />
-          {/* Hero beantwortet zuerst: Was ist das? Für wen ist das? (Feedback 30.11.2026) */}
           <p className="klar-dach">{BRAND_LONG} · {t('start.dach')}</p>
           <h1>{t('start.h1')}</h1>
+          <div className="klar-fakten" aria-label={t('start.fakten_label')}>
+            <span className="klar-fakt">{t('start.fakt1')}</span>
+            <span className="klar-fakt">{t('start.fakt2')}</span>
+            <span className="klar-fakt">{t('start.fakt3')}</span>
+          </div>
           <p className="klar-slogan">{t('hero.slogan')}</p>
           <p className="klar-satz">{t('start.satz')}</p>
+          <p className="klar-haltung">
+            {t('start.haltung')}{' '}
+            <Link href={href(locale, 'offeneFragen')}>{t('start.haltung_link')}</Link>
+          </p>
           <div className="klar-knoepfe">
             <Link href={href(locale, 'lernpfad')} className="btn-primary">
               {t('start.lernpfad_starten')}
@@ -76,59 +83,29 @@ export default async function HomePage({ params: { locale } }: { params: { local
         </div>
       </section>
 
-      {/* ── INFINITY LOOP (direkt unter dem Hero, Nutzer 30.11.2026) ── */}
-      <section style={{
-        background: 'linear-gradient(135deg, #1a5a8a 0%, var(--btb-blau) 50%, #1a5a8a 100%)',
-        padding: '4rem 1.5rem',
-        textAlign: 'center',
-      }}>
-        <div className="container-btb" style={{ maxWidth: 680 }}>
+      {/* Lernpfad, Video 1 – nüchterner Einstieg vor dem philosophischen Block */}
+      <LernVideoBlock nr={1} locale={locale} />
+
+      {/* ── Status: Wo stehen wir heute? ── */}
+      <section className="section" style={{ background: 'var(--btb-weiss)', paddingTop: '2.5rem', paddingBottom: '1rem' }}>
+        <div className="container-btb">
           <SectionReveal>
-            <Image
-              src="/infinity-gold.png"
-              alt="Infinity Loop – Back to Meaning Maximization"
-              width={200}
-              height={200}
-              style={{ margin: '0 auto 0.5rem', objectFit: 'contain' }}
-            />
-            <p style={{
-              fontFamily: 'var(--font-garamond)',
-              fontStyle: 'italic',
-              fontSize: '0.95rem',
-              color: 'var(--btb-creme)',
-              opacity: 0.85,
-              margin: '0 auto 1.25rem',
-              maxWidth: 420,
-            }}>
-              {t('infinity.caption')}
-            </p>
-          </SectionReveal>
-          <SectionReveal delay={0.2}>
-            <h2 style={{
-              fontFamily: 'var(--font-garamond)',
-              fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)',
-              color: 'var(--btb-creme)',
-              marginBottom: '0.75rem',
-              fontStyle: 'italic',
-            }}>
-              {t('start.neu_denken_titel')}
-            </h2>
-            <p style={{
-              color: 'var(--btb-creme)',
-              opacity: 0.85,
-              lineHeight: 1.75,
-              fontSize: '1.05rem',
-              maxWidth: 540,
-              margin: '0 auto',
-            }}>
-              {t('start.neu_denken_text')}
-            </p>
+            <div className="klar-status">
+              <h2>{t('start.status_titel')}</h2>
+              <ul>
+                <li>{t('start.status_1')}</li>
+                <li>{t('start.status_2')}</li>
+                <li>{t('start.status_3')}</li>
+                <li>{t('start.status_4')}</li>
+              </ul>
+              <div className="klar-status-links">
+                <Link href={href(locale, 'mitmachen')}>{t('start.status_link_mitmachen')}</Link>
+                <Link href={href(locale, 'offeneFragen')}>{t('start.status_link_offen')}</Link>
+              </div>
+            </div>
           </SectionReveal>
         </div>
       </section>
-
-      {/* Lernpfad, Video 1 */}
-      <LernVideoBlock nr={1} locale={locale} />
 
       {/* ── Kernseiten (Seitenstruktur SEO, modular aus lib/seiten.ts) ── */}
       <JsonLd daten={[ORGANISATION_LD, { '@type': 'WebSite', name: BRAND_FULL, url: SITE_URL, inLanguage: locale === 'de' ? 'de-DE' : locale, publisher: { '@id': ORGANISATION_LD['@id'] } }]} />
@@ -209,6 +186,57 @@ export default async function HomePage({ params: { locale } }: { params: { local
               </SectionReveal>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* ── INFINITY LOOP (philosophisch, weiter unten – nicht im ersten Einstieg) ── */}
+      <section style={{
+        background: 'linear-gradient(135deg, #1a5a8a 0%, var(--btb-blau) 50%, #1a5a8a 100%)',
+        padding: '4rem 1.5rem',
+        textAlign: 'center',
+      }}>
+        <div className="container-btb" style={{ maxWidth: 680 }}>
+          <SectionReveal>
+            <Image
+              src="/infinity-gold.png"
+              alt="Infinity Loop – Back to Meaning Maximization"
+              width={200}
+              height={200}
+              style={{ margin: '0 auto 0.5rem', objectFit: 'contain' }}
+            />
+            <p style={{
+              fontFamily: 'var(--font-garamond)',
+              fontStyle: 'italic',
+              fontSize: '0.95rem',
+              color: 'var(--btb-creme)',
+              opacity: 0.85,
+              margin: '0 auto 1.25rem',
+              maxWidth: 420,
+            }}>
+              {t('infinity.caption')}
+            </p>
+          </SectionReveal>
+          <SectionReveal delay={0.2}>
+            <h2 style={{
+              fontFamily: 'var(--font-garamond)',
+              fontSize: 'clamp(1.6rem, 3.5vw, 2.4rem)',
+              color: 'var(--btb-creme)',
+              marginBottom: '0.75rem',
+              fontStyle: 'italic',
+            }}>
+              {t('start.neu_denken_titel')}
+            </h2>
+            <p style={{
+              color: 'var(--btb-creme)',
+              opacity: 0.85,
+              lineHeight: 1.75,
+              fontSize: '1.05rem',
+              maxWidth: 540,
+              margin: '0 auto',
+            }}>
+              {t('start.neu_denken_text')}
+            </p>
+          </SectionReveal>
         </div>
       </section>
 

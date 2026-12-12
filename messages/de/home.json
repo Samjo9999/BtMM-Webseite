@@ -15,7 +15,7 @@
     "wirtschaft_titel": "Wirtschaft",
     "wirtschaft_text": "Ein Wirtschaftsmodell, das auf gegenseitiger Unterstützung statt auf Konkurrenz aufbaut. Gemeinsame Ressourcen stärken jeden Einzelnen.",
     "gemeinschaft_titel": "Gemeinschaft",
-    "gemeinschaft_text": "Lokale Zellen bilden das Herzstück von BtMM. Menschen kommen zusammen, unterstützen sich und gestalten gemeinsam ihre wirtschaftliche Zukunft.",
+    "gemeinschaft_text": "Lokale Gruppen bilden das Herzstück von BtMM. Menschen kommen zusammen, unterstützen sich und gestalten gemeinsam ihre wirtschaftliche Zukunft.",
     "nachhaltigkeit_titel": "Nachhaltigkeit",
     "nachhaltigkeit_text": "Geplante BtMM eG. BtMM ist noch nicht gegründet. Kein Greenwashing, keine Kompromisse. Kein Amazon, kein Nestlé, kein Apple. BtMM wirtschaftet regional, reparierbar und transparent — mit Konzernen, deren Geschäftsmodell auf Ausbeutung beruht, wird kategorisch nicht gehandelt.",
     "nachhaltigkeit_mehr_erfahren": "Mehr über Nachhaltigkeit",
@@ -40,10 +40,10 @@
   },
   "zellen_karte": {
     "titel": "BtMM-Zellen weltweit",
-    "text": "Überall auf der Welt entstehen BtMM-Zellen – lokale Gemeinschaften, die gemeinsam wirtschaften."
+    "text": "Überall auf der Welt entstehen BtMM-Gruppen – lokale Gemeinschaften, die gemeinsam wirtschaften."
   },
   "hero_poetisch": "Wie ein Wald, in dem jeder Baum vom Netzwerk der Wurzeln getragen wird – so entsteht ein Wirtschaftssystem, das jeden stärkt, der Teil davon ist.",
-  "hero_subtitel2": "Ein Universum im Entstehen — Freiburg — Deutschland — Weltweit",
+  "hero_subtitel2": "Gemeinsam in Freiburg – und weiter",
   "was_ist_btb_sub": "Drei Säulen – ein Ganzes",
   "infinity": {
     "text": "Das bestehende System dreht sich im Kreis – immer schneller, immer enger. Back to Meaning Maximization ist der Moment, in dem die Schleife aufbricht und etwas Neues entsteht.",
@@ -70,8 +70,8 @@
   },
   "start": {
     "dach": "Genossenschaft im Aufbau",
-    "h1": "Wirtschaften auf Augenhöhe",
-    "satz": "Wir teilen Miete und Räume, Einkauf, Auto und Werkzeug, mit der Genossenschaft auch Versicherungen. Und wir wirtschaften gemeinsam, achtsam statt kopflos.",
+    "h1": "Gemeinsam sparen und fair arbeiten – als Genossenschaft ab 3 Leuten in Freiburg",
+    "satz": "Wir teilen Miete und Räume, Einkauf, Auto und Werkzeug, mit der Genossenschaft auch Versicherungen. Und wir wirtschaften gemeinsam – klar, fair und durchgerechnet.",
     "lernpfad_starten": "Lernpfad starten",
     "mitmachen": "Mitmachen",
     "fuerwen": "Für alle, die mit weniger Geld besser leben und ihrer Arbeit wieder Sinn geben wollen: ab drei Leuten, Start in Freiburg, Ziel weltweit.",
@@ -83,13 +83,26 @@
     "traegt_titel": "Wirtschaft, die trägt",
     "traegt_text": "Back to Meaning Maximization ist eine Vision von Wirtschaft, die Menschen und Gemeinschaft ins Zentrum stellt.",
     "saeule_wirtschaft_titel": "Wirtschaft mit Sinn",
-    "saeule_wirtschaft_text": "Profitabilität, die einem höheren Zweck dient — nicht Selbstzweck, sondern Mittel zum Zweck.",
+    "saeule_wirtschaft_text": "Wirtschaft, die sich rechnet und dem Gemeinwohl dient – nicht Selbstzweck, sondern Mittel für ein gutes Leben.",
     "saeule_gemeinschaft_titel": "Gemeinschaft",
     "saeule_gemeinschaft_text": "Ein Netzwerk von Menschen und Betrieben, die zusammen wirtschaften und voneinander lernen.",
     "saeule_nachhaltigkeit_titel": "Nachhaltigkeit",
     "saeule_nachhaltigkeit_text": "Wirtschaft, die Ressourcen respektiert und für zukünftige Generationen bewahrt.",
     "netzwerk_titel": "Teil unseres Netzwerks werden",
-    "netzwerk_text": "Back to Meaning Maximization wächst durch Menschen wie dich. Als Praktizierender, Unternehmer oder Interessierter kannst du Teil eines Systems sein, das wirtschaftliche Stärke mit menschlicher Würde verbindet. Gemeinsam schaffen wir eine Alternative — lokal und global."
+    "netzwerk_text": "Back to Meaning Maximization wächst durch Menschen wie dich. Als Praktizierender, Unternehmer oder Interessierter kannst du Teil eines Systems sein, das wirtschaftliche Stärke mit menschlicher Würde verbindet. Gemeinsam schaffen wir eine Alternative — lokal und global.",
+    "fakten_label": "Kurzfakten",
+    "fakt1": "≈ 240 € mehr pro Person/Monat (Rechnung)",
+    "fakt2": "100 € Anteil, keine Vorkasse",
+    "fakt3": "eG in Gründung, noch nicht gegründet",
+    "haltung": "Rechnung, keine Zusage. BtMM ist noch nicht gegründet.",
+    "haltung_link": "Was noch offen ist →",
+    "status_titel": "Wo stehen wir heute?",
+    "status_1": "Die geplante BtMM eG ist noch nicht gegründet – eine Mitgliedschaft ist derzeit nicht möglich.",
+    "status_2": "Konzept und Rechner stehen und sind öffentlich nachvollziehbar.",
+    "status_3": "Wir suchen erste Interessierte für die Startgruppe in Freiburg.",
+    "status_4": "Kein Investment und keine Vorkasse – der Geschäftsanteil von 100 € kommt erst nach der Gründung.",
+    "status_link_mitmachen": "Mitmachen →",
+    "status_link_offen": "Offene Fragen →"
   },
   "dokumentenstand": {
     "titel": "Ergänzung aus den aktuellen Dokumenten",
@@ -102,6 +115,6 @@
     "g1_titel": "Drei Säulen, eine geplante eG",
     "g1_text": "Die aktuellen Dokumente beschreiben Nutzengemeinschaft, Gemeinschaftsbetriebe und Gemeinschaftseigentum innerhalb einer geplanten eingetragenen Genossenschaft. Ein zusätzlicher Verein als Träger ist nicht vorgesehen.",
     "g2_titel": "Erst erproben, dann verpflichten",
-    "g2_text": "Bezahlte Aufträge, eine verlässliche Finanzierung und fachliche Klärung gehören vor eine Anstellung. Ein Keim ist noch keine eigene Rechtsform. Wer nur gemeinsam einkauft oder unterstützt, muss deshalb nicht selbstständig werden."
+    "g2_text": "Bezahlte Aufträge, eine verlässliche Finanzierung und fachliche Klärung gehören vor eine Anstellung. Eine Startgruppe ist noch keine eigene Rechtsform. Wer nur gemeinsam einkauft oder unterstützt, muss deshalb nicht selbstständig werden."
   }
 }

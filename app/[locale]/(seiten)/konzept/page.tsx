@@ -26,7 +26,11 @@ export default async function KonzeptPage() {
         position: 'relative',
         overflow: 'hidden',
         background: '#1a1505',
-        padding: '5rem 1.5rem 4rem',
+        padding: '0 1.5rem 1.75rem',
+        minHeight: 'clamp(18rem, 42vh, 28rem)',
+        display: 'flex',
+        alignItems: 'flex-end',
+        justifyContent: 'center',
         textAlign: 'center',
       }}>
         <Image
@@ -40,7 +44,7 @@ export default async function KonzeptPage() {
           src={HERO.h02}
           alt={tHero('h02')}
         />
-        <div className="hero-text" style={{ maxWidth: 720, position: 'relative', zIndex: 2 }}>
+        <div className="hero-text" style={{ maxWidth: 720, width: '100%', position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <h1 style={{
               fontFamily: 'var(--font-garamond)',
@@ -161,7 +165,7 @@ export default async function KonzeptPage() {
                 text: t('uebersicht.gemeinschaft_text'),
                 href: '/konzept/gemeinschaft',
                 color: 'var(--btb-blau)',
-                highlights: ['Selbstverwaltete Zellen', 'Solidarfonds', 'Rhythmusanerkennung', 'Konsequenzen statt Strafen', '3 Mitgliedsstufen'],
+                highlights: ['Selbstverwaltete lokale Gruppen', 'Solidarfonds', 'Lebensphasen anerkennen', 'Konsequenzen statt Strafen', 'Eine Mitgliedschaft'],
               },
               {
                 icon: <Globe size={40} style={{ color: 'var(--btb-oliv)' }} />,
@@ -242,7 +246,7 @@ export default async function KonzeptPage() {
                 { label: 'Nachhaltigkeit', text: 'In allem — Wirtschaften, Bauen, Miteinander.' },
                 { label: 'Dezentralität', text: 'Keine Zentrale, die über andere bestimmt.' },
                 { label: 'Gewaltfreiheit', text: 'Gegen kein Lebewesen.' },
-                { label: 'Heilung', text: 'Des Menschen, der Gemeinschaft, der Erde.' },
+                { label: 'Fürsorge', text: 'Für Menschen, Gemeinschaft und Umwelt – praktisch und nachvollziehbar.' },
                 { label: 'Nicht-Besitz', text: 'Anteile sind Bekenntnis, kein Investment.' },
               ].map((v, i) => (
                 <div key={i} style={{
@@ -272,7 +276,7 @@ export default async function KonzeptPage() {
               marginBottom: '2rem',
               opacity: 0.8,
             }}>
-              &bdquo;Die Saat liegt noch im Kern. Aber sie ist lebendig. Was sie braucht, um zu keimen, sind Menschen, die ihr Erde und Wasser geben.&ldquo;
+              &bdquo;BtMM ist noch nicht gegründet. Das Konzept und der Rechner stehen – jetzt suchen wir die ersten Mitmacherinnen und Mitmacher in Freiburg.&ldquo;
             </blockquote>
             <div style={{ display: 'flex', gap: '1rem', justifyContent: 'center', flexWrap: 'wrap' }}>
               <Link href="/mitmachen" className="btn-primary">

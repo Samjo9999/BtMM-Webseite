@@ -11,7 +11,7 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Muss ich Geld investieren?',
     antwort:
-      'Nein. Es gibt kein Investment und keine Vorkasse. In den ersten beiden Stufen zahlst du nur deinen Teil vom gemeinsamen Einkauf, also das, was du selbst nutzt.',
+      'Nein. Es gibt kein Investment und keine Vorkasse. Vor der Gründung zahlst du nur deinen Teil vom gemeinsamen Einkauf, also das, was du selbst nutzt. Die geplante Satzung kennt nur eine Mitgliedschaft, keine Anwärter- oder Vollmitgliedsstufe.',
   },
   {
     frage: 'Was kostet ein Anteil?',
