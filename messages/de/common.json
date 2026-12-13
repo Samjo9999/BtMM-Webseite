@@ -57,7 +57,16 @@
     "pflichtfeld": "Pflichtfeld",
     "senden": "Nachricht senden",
     "erfolg": "Nachricht erfolgreich gesendet! Wir melden uns in Kürze.",
-    "fehler": "Fehler beim Senden. Bitte versuche es erneut oder schreibe uns direkt."
+    "fehler": "Fehler beim Senden. Bitte versuche es erneut oder schreibe uns direkt.",
+    "datenschutz": "Mit dem Absenden werden Ihre Angaben zur Bearbeitung Ihrer Anfrage per E-Mail an uns übermittelt. Mehr dazu in der <link>Datenschutzerklärung</link>.",
+    "fehlerName": "Name muss mindestens 2 Zeichen haben",
+    "fehlerNameLang": "Name ist zu lang",
+    "fehlerEmail": "Bitte eine gültige E-Mail-Adresse eingeben",
+    "fehlerEmailLang": "E-Mail-Adresse ist zu lang",
+    "fehlerNachricht": "Nachricht muss mindestens 10 Zeichen haben",
+    "fehlerNachrichtLang": "Nachricht ist zu lang (höchstens 5000 Zeichen)",
+    "fehlerTelefon": "Telefonnummer ist zu lang",
+    "fehlerBetreff": "Betreff ist zu lang"
   },
   "language": {
     "de": "Deutsch",

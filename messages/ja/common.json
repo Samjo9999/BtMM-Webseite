@@ -57,7 +57,16 @@
     "pflichtfeld": "必須項目",
     "senden": "メッセージを送信",
     "erfolg": "メッセージが正常に送信されました！まもなくご連絡いたします。",
-    "fehler": "送信エラーが発生しました。もう一度お試しいただくか、直接ご連絡ください。"
+    "fehler": "送信エラーが発生しました。もう一度お試しいただくか、直接ご連絡ください。",
+    "datenschutz": "送信すると、お問い合わせへの返信のため、入力内容がメールで届きます。詳しくは<link>プライバシーに関する記載</link>をご覧ください。",
+    "fehlerName": "名前は2文字以上にしてください",
+    "fehlerNameLang": "名前が長すぎます",
+    "fehlerEmail": "有効なメールアドレスを入力してください",
+    "fehlerEmailLang": "メールアドレスが長すぎます",
+    "fehlerNachricht": "メッセージは10文字以上にしてください",
+    "fehlerNachrichtLang": "メッセージが長すぎます（5000文字まで）",
+    "fehlerTelefon": "電話番号が長すぎます",
+    "fehlerBetreff": "件名が長すぎます"
   },
   "language": {
     "de": "Deutsch",

@@ -57,7 +57,16 @@
     "pflichtfeld": "Champ obligatoire",
     "senden": "Envoyer le message",
     "erfolg": "Message envoyé avec succès ! Nous vous recontacterons sous peu.",
-    "fehler": "Erreur lors de l'envoi. Veuillez réessayer ou nous écrire directement."
+    "fehler": "Erreur lors de l'envoi. Veuillez réessayer ou nous écrire directement.",
+    "datenschutz": "L’envoi transmet vos informations par courriel afin que nous puissions répondre à votre demande. Plus de détails dans la <link>déclaration de confidentialité</link>.",
+    "fehlerName": "Le nom doit compter au moins 2 caractères",
+    "fehlerNameLang": "Le nom est trop long",
+    "fehlerEmail": "Veuillez saisir une adresse e-mail valide",
+    "fehlerEmailLang": "L’adresse e-mail est trop longue",
+    "fehlerNachricht": "Le message doit compter au moins 10 caractères",
+    "fehlerNachrichtLang": "Le message est trop long (5000 caractères au plus)",
+    "fehlerTelefon": "Le numéro de téléphone est trop long",
+    "fehlerBetreff": "L’objet est trop long"
   },
   "language": {
     "de": "Deutsch",

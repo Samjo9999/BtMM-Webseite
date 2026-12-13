@@ -20,6 +20,8 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
+  { href: '/kontakt', key: 'kontakt' },
+  { href: '/presse', key: 'presse' },
   { href: '/impressum', key: 'impressum' },
 ] as const
 

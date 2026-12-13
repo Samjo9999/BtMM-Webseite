@@ -57,7 +57,16 @@
     "pflichtfeld": "Campo obligatorio",
     "senden": "Enviar mensaje",
     "erfolg": "¡Mensaje enviado con éxito! Nos pondremos en contacto pronto.",
-    "fehler": "Error al enviar. Por favor, inténtalo de nuevo o escríbenos directamente."
+    "fehler": "Error al enviar. Por favor, inténtalo de nuevo o escríbenos directamente.",
+    "datenschutz": "Al enviar, sus datos se transmiten por correo para responder a su consulta. Más en la <link>declaración de privacidad</link>.",
+    "fehlerName": "El nombre debe tener al menos 2 caracteres",
+    "fehlerNameLang": "El nombre es demasiado largo",
+    "fehlerEmail": "Introduzca una dirección de correo válida",
+    "fehlerEmailLang": "La dirección de correo es demasiado larga",
+    "fehlerNachricht": "El mensaje debe tener al menos 10 caracteres",
+    "fehlerNachrichtLang": "El mensaje es demasiado largo (5000 caracteres como máximo)",
+    "fehlerTelefon": "El número de teléfono es demasiado largo",
+    "fehlerBetreff": "El asunto es demasiado largo"
   },
   "language": {
     "de": "Deutsch",

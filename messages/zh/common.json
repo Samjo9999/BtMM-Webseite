@@ -57,7 +57,16 @@
     "pflichtfeld": "必填项",
     "senden": "发送留言",
     "erfolg": "留言发送成功！我们将尽快回复您。",
-    "fehler": "发送失败。请重试或直接写信给我们。"
+    "fehler": "发送失败。请重试或直接写信给我们。",
+    "datenschutz": "提交后，您的信息会通过电子邮件发给我们，以便回复。详见<link>隐私声明</link>。",
+    "fehlerName": "姓名至少需要 2 个字符",
+    "fehlerNameLang": "姓名过长",
+    "fehlerEmail": "请输入有效的电子邮件地址",
+    "fehlerEmailLang": "电子邮件地址过长",
+    "fehlerNachricht": "留言至少需要 10 个字符",
+    "fehlerNachrichtLang": "留言过长（最多 5000 个字符）",
+    "fehlerTelefon": "电话号码过长",
+    "fehlerBetreff": "主题过长"
   },
   "language": {
     "de": "Deutsch",

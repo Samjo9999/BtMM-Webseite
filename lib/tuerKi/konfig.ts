@@ -66,4 +66,6 @@ export const TUER_KI_SEITEN = [
   '/ueber-samjo',
   '/rechner',
   '/btmm-ki',
+  '/kontakt',
+  '/presse',
 ] as const

@@ -34,6 +34,8 @@ export const SEITEN_TITEL: Record<string, string> = {
   '/ueber-samjo': 'Über Samjo',
   '/rechner': 'Rechner',
   '/btmm-ki': 'BtMM-KI',
+  '/kontakt': 'Kontakt',
+  '/presse': 'Presse',
 }
 
 /** Dateiname ohne .md -> kurzer Titel für den Linktext. */

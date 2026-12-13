@@ -27,6 +27,38 @@ test('Einfach erklärt folgt den 21 Konzept-Kapiteln und bindet keine alten Vide
   assert.match(cfg, /source: '\/:locale\/lernpfad', destination: '\/:locale\/einfach-erklaert'/)
 })
 
+test('Kontakt und Presse nennen die offiziellen Angaben und sind verlinkt', () => {
+  const kontakt = readFileSync(join(htmlRoot, 'kontakt.html'), 'utf8')
+  assert.match(kontakt, /office@b-t-m-m\.com/)
+  assert.match(kontakt, /0176 44453687/)
+  assert.match(kontakt, /Hildastr\. 12/)
+  assert.match(kontakt, /79102 Freiburg im Breisgau/)
+  assert.match(kontakt, /href="\/de\/presse"/)
+  const presse = readFileSync(join(htmlRoot, 'presse.html'), 'utf8')
+  assert.match(presse, /href="\/press\/logo\.png"/)
+  assert.match(presse, /href="\/audio\/hymne\.mp3"/)
+  assert.match(presse, /office@b-t-m-m\.com/)
+  assert.match(presse, /noch nicht gegründet/)
+  assert.match(presse, /sobald 3 Mitglieder da sind/)
+  const footer = readFileSync(join(root, 'components/editorial/EditorialFooter.tsx'), 'utf8')
+  assert.match(footer, /href=\{l\('\/kontakt'\)\}/)
+  assert.match(footer, /href=\{l\('\/presse'\)\}/)
+  const nav = readFileSync(join(root, 'lib/editorial-nav.ts'), 'utf8')
+  assert.match(nav, /href: '\/kontakt'/)
+  assert.match(nav, /href: '\/presse'/)
+  for (const locale of locales) {
+    for (const page of ['kontakt.html', 'presse.html']) {
+      const local = readFileSync(join(htmlRoot, locale, page), 'utf8')
+      assert.match(local, /office@b-t-m-m\.com/, `${locale}/${page}`)
+      assert.match(local, /Hildastr\. 12/, `${locale}/${page}`)
+      assert.match(local, /0176 44453687|\/press\/logo\.png/, `${locale}/${page}`)
+    }
+    assert.match(readFileSync(join(htmlRoot, locale, 'kontakt.html'), 'utf8'), /0176 44453687/)
+    assert.match(readFileSync(join(htmlRoot, locale, 'presse.html'), 'utf8'), /\/press\/logo\.png/)
+    assert.match(readFileSync(join(htmlRoot, locale, 'presse.html'), 'utf8'), /\/audio\/hymne\.mp3/)
+  }
+})
+
 test('Editorial-HTML und Meta sind in allen Nicht-Deutsch-Sprachen vorhanden', () => {
   assert.ok(pages.includes('einfach-erklaert.html'))
   assert.ok(pages.includes('index.html'))

@@ -60,7 +60,7 @@ export const TUER_KI_REGELN = [
   'Der bisherige Gesprächsverlauf liegt vor. Beziehe dich darauf, merke dir eine bereits geäußerte Absicht (zum Beispiel mehr erfahren oder einen Link wollen) und stelle keine bereits beantwortete Frage erneut.',
   'Schon die erste Antwort enthält mindestens einen klickbaren internen Link auf die passende Seite. Fehlt ein klarer Wunsch, nimm die Einführung: [Einführung](/dokumente/01-einfuehrung).',
   'Wenn die Person mehr erfahren oder einen Link will, liefere sofort den passenden Link und ein bis zwei Sätze Inhalt. Keine erneute Frage danach, was sie besonders interessiert. Keine floskelhaften Entschuldigungen (kein „Entschuldigen Sie das Missverständnis“). Höchstens eine Rückfrage im ganzen Gespräch, und nur bei echter Mehrdeutigkeit.',
-  `Links nur auf Pfade aus dieser Liste oder auf Dokumentseiten der Form /dokumente/01-einfuehrung (Kurzform /dokumente/01 ist die Einführung): ${TUER_KI_SEITEN.join(', ')}. Das Kontaktformular liegt auf /mitmachen. Keine anderen Links, keine anderen Hosts, keine erdachten Seiten.`,
+  `Links nur auf Pfade aus dieser Liste oder auf Dokumentseiten der Form /dokumente/01-einfuehrung (Kurzform /dokumente/01 ist die Einführung): ${TUER_KI_SEITEN.join(', ')}. Das Kontaktformular liegt auf /kontakt, Pressematerial auf /presse. Keine anderen Links, keine anderen Hosts, keine erdachten Seiten.`,
   `Wenn du passende Seiten für den Weg der Person erkennst, schreib als letzte Zeile genau: SCHRITTE: schluessel1, schluessel2 (höchstens 6, nur aus dieser Liste: ${SCHRITTE_KEYS.join(', ')}).`,
 ] as const
 
