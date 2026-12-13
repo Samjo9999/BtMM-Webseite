@@ -1,5 +1,5 @@
 import createNextIntlPlugin from 'next-intl/plugin'
-import { ALT_NACH_NEU, slugs } from './lib/dokumente-web.mjs'
+import { ALT_NACH_NEU } from './lib/dokumente-web.mjs'
 
 const withNextIntl = createNextIntlPlugin('./i18n.ts')
 
@@ -21,13 +21,6 @@ const nextConfig = {
       { source: `/:locale/dokumente/${alt}`, destination: `/:locale/dokumente/${neu}`, permanent: true },
       { source: `/dokumente/${alt}.pdf`, destination: `/de/dokumente/${neu}`, permanent: true },
     ])
-    // Dokumente nur als PDF (28.11.2026): Dokumentseiten und MD-Downloads zeigen auf das PDF.
-    // Temporär (307), damit die Textseiten später wieder aktiviert werden können.
-    const nurPdf = slugs().flatMap((slug) =>
-      [`/:locale/dokumente/${slug}`, `/dokumente/${slug}`, `/dokumente/${slug}.md`].map((source) => (
-        { source, destination: `/pdf/${slug}.pdf`, permanent: false }
-      ))
-    )
     // So funktioniert's und der frühere Lernpfad führen auf „Einfach erklärt“.
     const lernpfad = [
       { source: '/so-funktionierts', destination: '/de/einfach-erklaert', permanent: false },
@@ -59,7 +52,7 @@ const nextConfig = {
       { source: '/:locale/tuer', destination: '/:locale/btmm-ki', permanent: false },
       { source: '/:locale/tuer/', destination: '/:locale/btmm-ki', permanent: false },
     ]
-    return [...datenschutz, ...alt, ...nurPdf, ...lernpfad, ...editorial]
+    return [...datenschutz, ...alt, ...lernpfad, ...editorial]
   },
   async rewrites() {
     return [

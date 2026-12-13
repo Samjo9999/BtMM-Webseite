@@ -113,5 +113,11 @@
   },
   "next": {
     "weiter": "Weiter"
+  },
+  "dokumenteSeite": {
+    "teilen": "Link teilen",
+    "kopiert": "Link kopiert",
+    "fehler": "Kopieren gerade nicht möglich",
+    "hinweis": "© Johannes-Samuel Gartzke / BtMM · Lesen und Teilen dieser Seite mit Quellenangabe ist ausdrücklich erwünscht. Veränderung, Nachdruck oder kommerzielle Nutzung der Inhalte nur mit schriftlicher Genehmigung."
   }
 }

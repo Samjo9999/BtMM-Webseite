@@ -337,6 +337,11 @@ footer.ed-footer .ed-fine{grid-column:1/-1;border-top:1px solid var(--line);padd
 .ed-video-platz span{font:italic 18px/1.45 var(--serif);color:var(--soft);max-width:16em}
 @media(max-width:800px){.ed-kapitel>li{grid-template-columns:minmax(0,1fr);padding:32px 0}.ed-video-platz{max-width:520px}}
 
+/* Dokumente: Lesen, Teilen, Urheberrecht */
+.ed-docs-bar{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:20px 32px}
+.ed-docs-bar .ed-note{flex:1 1 36rem;margin-top:0}
+.ed-docs-bar .ed-btn{flex:0 0 auto}
+
 /* Kontaktformular auf der Editorial-Seite */
 .ed-wrap.ed-form{max-width:40rem;padding-bottom:var(--band)}
 @media(max-width:599px){.ed-wrap.ed-form{padding-inline:var(--gut)}}

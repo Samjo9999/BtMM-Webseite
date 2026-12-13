@@ -90,8 +90,11 @@ test('Seite je Dokument: Impressum-Link, Canonical, nur Deutsch mit Hinweis, sta
   const u = lese('app/[locale]/(seiten)/dokumente/page.tsx')
   assert.match(u, /EditorialPage|editorial/)
   const html = lese('content/editorial-html/dokumente.html')
-  assert.match(html, /\/pdf\//)
-  assert.match(html, /00-einfach-erklaert\.pdf/)
+  assert.match(html, /href="\/de\/dokumente\/00-einfach-erklaert"/)
+  assert.doesNotMatch(html, /\/pdf\/|download=|PDF herunterladen/)
+  assert.match(lese('app/[locale]/(seiten)/dokumente/page.tsx'), /DokumenteLeiste/)
+  assert.doesNotMatch(lese('app/[locale]/dokumente/[slug]/page.tsx'), /download=|Markdown herunterladen/)
+  assert.doesNotMatch(lese('next.config.mjs'), /destination: `\/pdf\//)
   // Footer (jede Seite) führt zum Impressum
   assert.match(lese('components/editorial/EditorialFooter.tsx'), /\/impressum/)
 })

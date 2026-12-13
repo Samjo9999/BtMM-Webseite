@@ -113,5 +113,11 @@
   },
   "next": {
     "weiter": "继续"
+  },
+  "dokumenteSeite": {
+    "teilen": "分享链接",
+    "kopiert": "链接已复制",
+    "fehler": "此刻无法复制",
+    "hinweis": "© Johannes-Samuel Gartzke / BtMM · 欢迎阅读并在注明出处的情况下分享本页。未经书面许可，不得修改、翻印或将内容用于商业用途。"
   }
 }

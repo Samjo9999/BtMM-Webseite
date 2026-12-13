@@ -113,5 +113,11 @@
   },
   "next": {
     "weiter": "次へ"
+  },
+  "dokumenteSeite": {
+    "teilen": "リンクを共有",
+    "kopiert": "リンクをコピーしました",
+    "fehler": "いまはコピーできません",
+    "hinweis": "© Johannes-Samuel Gartzke / BtMM · 出典を示してこのページを読み、共有することは、はっきりと歓迎します。内容の変更、転載、商用利用は、書面による許可がある場合に限ります。"
   }
 }

@@ -113,5 +113,11 @@
   },
   "next": {
     "weiter": "Siguiente"
+  },
+  "dokumenteSeite": {
+    "teilen": "Compartir enlace",
+    "kopiert": "Enlace copiado",
+    "fehler": "Ahora no se ha podido copiar",
+    "hinweis": "© Johannes-Samuel Gartzke / BtMM · Leer y compartir esta página indicando la fuente es expresamente bienvenido. La modificación, la reimpresión o el uso comercial de los contenidos solo con autorización escrita."
   }
 }
