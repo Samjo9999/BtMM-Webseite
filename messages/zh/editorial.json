@@ -117,7 +117,15 @@
   "dokumenteSeite": {
     "teilen": "分享链接",
     "kopiert": "链接已复制",
-    "fehler": "此刻无法复制",
-    "hinweis": "© Johannes-Samuel Gartzke / BtMM · 欢迎阅读并在注明出处的情况下分享本页。未经书面许可，不得修改、翻印或将内容用于商业用途。"
+    "fehler": "此刻无法复制"
+  },
+  "urheber": {
+    "titel": "版权与使用说明",
+    "rechte": "© 2026 Johannes-Samuel Gartzke（BtMM – Back to Meaning Maximization）。保留所有权利。",
+    "lesen": "本页的内容和文件受版权保护，仅供在本网站上个人阅读。",
+    "zustimmung": "欢迎分享本页链接。任何复制、传播、向公众提供、改编或商业使用——包括摘录——均须事先获得书面同意。法定限制（例如德国著作权法第 51 条的引用权，并注明出处）不受影响。",
+    "anfragen": "咨询：",
+    "kurz": "© 2026 Johannes-Samuel Gartzke（BtMM）。保留所有权利。仅供在本站个人阅读。欢迎分享链接。",
+    "mehr": "完整说明"
   }
 }

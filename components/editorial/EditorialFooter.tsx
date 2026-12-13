@@ -47,7 +47,11 @@ export function EditorialFooter() {
           </a>
           <Link href={l('/impressum')}>{tc('footer.impressum')}</Link>
         </nav>
-        <p className="ed-fine">{t('footer.fine')}</p>
+        <p className="ed-fine">
+          {t('urheber.kurz')}{' '}
+          <Link href={l('/impressum#urheberrecht')}>{t('urheber.mehr')}</Link>
+        </p>
+        <p className="ed-fine ed-fine-meta">{t('footer.fine')}</p>
       </div>
     </footer>
   )

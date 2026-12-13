@@ -1,4 +1,6 @@
 import { BildKopf } from '@/components/btmm/BildKopf'
+import { AnkerSprung } from '@/components/editorial/AnkerSprung'
+import { UrheberHinweis } from '@/components/editorial/UrheberHinweis'
 import type { Metadata } from 'next'
 import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
@@ -84,6 +86,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
   const bildHinweis = BILD_HINWEIS[locale] ?? BILD_HINWEIS.de
   return (
     <>
+      <AnkerSprung />
       <BildKopf h="h02" titel="Impressum & Datenschutz" />
 
       <section className="section" style={{ background: 'var(--btb-weiss)' }}>
@@ -181,14 +184,9 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   Rechtsverletzungen werden wir derartige Links umgehend entfernen.
                 </p>
 
-                <h3>Urheberrecht</h3>
-                <p>
-                  Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen
-                  dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art
-                  der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen
-                  Zustimmung des jeweiligen Autors bzw. Erstellers. Downloads und Kopien dieser Seite sind
-                  nur für den privaten, nicht kommerziellen Gebrauch gestattet.
-                </p>
+                <div id="urheberrecht">
+                  <UrheberHinweis />
+                </div>
                 <p>
                   Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die
                   Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche

@@ -117,7 +117,15 @@
   "dokumenteSeite": {
     "teilen": "Link teilen",
     "kopiert": "Link kopiert",
-    "fehler": "Kopieren gerade nicht möglich",
-    "hinweis": "© Johannes-Samuel Gartzke / BtMM · Lesen und Teilen dieser Seite mit Quellenangabe ist ausdrücklich erwünscht. Veränderung, Nachdruck oder kommerzielle Nutzung der Inhalte nur mit schriftlicher Genehmigung."
+    "fehler": "Kopieren gerade nicht möglich"
+  },
+  "urheber": {
+    "titel": "Urheberrecht & Nutzungshinweis",
+    "rechte": "© 2026 Johannes-Samuel Gartzke (BtMM – Back to Meaning Maximization). Alle Rechte vorbehalten.",
+    "lesen": "Die Inhalte und Dokumente auf dieser Seite sind urheberrechtlich geschützt und ausschließlich zum persönlichen Lesen auf dieser Webseite bestimmt.",
+    "zustimmung": "Das Teilen des Links zu dieser Seite ist ausdrücklich erwünscht. Jede Vervielfältigung, Verbreitung, öffentliche Zugänglichmachung, Bearbeitung oder kommerzielle Nutzung – auch auszugsweise – bedarf der vorherigen schriftlichen Zustimmung. Gesetzliche Schranken (z. B. das Zitatrecht nach § 51 UrhG mit Quellenangabe) bleiben unberührt.",
+    "anfragen": "Anfragen:",
+    "kurz": "© 2026 Johannes-Samuel Gartzke (BtMM). Alle Rechte vorbehalten. Nur zum persönlichen Lesen auf dieser Seite. Teilen des Links ist erwünscht.",
+    "mehr": "Vollständiger Hinweis"
   }
 }

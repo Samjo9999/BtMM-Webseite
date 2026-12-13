@@ -117,7 +117,15 @@
   "dokumenteSeite": {
     "teilen": "Partilhar ligação",
     "kopiert": "Ligação copiada",
-    "fehler": "Não foi possível copiar agora",
-    "hinweis": "© Johannes-Samuel Gartzke / BtMM · Ler e partilhar esta página com indicação da fonte é expressamente bem-vindo. Alteração, reimpressão ou uso comercial dos conteúdos apenas com autorização escrita."
+    "fehler": "Não foi possível copiar agora"
+  },
+  "urheber": {
+    "titel": "Direitos de autor e aviso de utilização",
+    "rechte": "© 2026 Johannes-Samuel Gartzke (BtMM – Back to Meaning Maximization). Todos os direitos reservados.",
+    "lesen": "Os conteúdos e documentos desta página estão protegidos por direitos de autor e destinam-se exclusivamente à leitura pessoal neste sítio.",
+    "zustimmung": "Partilhar a ligação desta página é expressamente bem-vindo. Qualquer reprodução, distribuição, disponibilização ao público, alteração ou uso comercial — mesmo parcial — requer autorização escrita prévia. As limitações legais (por exemplo o direito de citação segundo o § 51 UrhG, com indicação da fonte) mantêm-se.",
+    "anfragen": "Pedidos:",
+    "kurz": "© 2026 Johannes-Samuel Gartzke (BtMM). Todos os direitos reservados. Apenas para leitura pessoal neste sítio. Partilhar a ligação é bem-vindo.",
+    "mehr": "Aviso completo"
   }
 }

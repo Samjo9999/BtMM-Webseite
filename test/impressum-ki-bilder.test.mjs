@@ -10,7 +10,7 @@ const src = readFileSync(join(root, 'app/[locale]/(seiten)/impressum/page.tsx'),
 const nachweise = JSON.parse(readFileSync(join(root, 'data/bildnachweise.json'), 'utf8'))
 
 test('Impressum: Bildnachweis mit Unsplash-Hinweis, Fotografen-Liste und Hinweis zur Holztür, im Abschnitt Urheberrecht', () => {
-  const urheber = src.indexOf('<h3>Urheberrecht</h3>')
+  const urheber = src.indexOf('id="urheberrecht"')
   const hinweis = src.indexOf('bildHinweis.titel')
   const koerper = src.indexOf('<h3>Hinweis zur Körperarbeit</h3>')
   assert.ok(urheber > 0 && hinweis > urheber && hinweis < koerper)
