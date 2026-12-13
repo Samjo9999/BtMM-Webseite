@@ -547,3 +547,22 @@ main#inhalt:focus { outline: none; }
 .btmm-lernpfad .lp-station h3 { font-family: var(--font-garamond); font-size: 1.3rem; color: #642d69; margin: 1.75rem 0 .5rem; }
 .btmm-lernpfad .lp-pferd p { margin: 0; }
 .btmm-inhalt .btmm-lernblock { padding: 2rem 0; }
+
+
+/* Editorial shell overrides conflicting legacy globals */
+body.ed-body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-garamond);
+  padding-bottom: 0;
+}
+body.ed-body h1,
+body.ed-body h2 {
+  color: inherit;
+}
+body.ed-body a {
+  color: inherit;
+}
+body.ed-body a:hover {
+  opacity: 1;
+}

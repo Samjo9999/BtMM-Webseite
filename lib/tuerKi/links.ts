@@ -24,6 +24,16 @@ export const SEITEN_TITEL: Record<string, string> = {
   '/fuer-dich/lebensphasen': 'Lebensphasen',
   '/fuer-dich/ruhestand': 'Ruhestand',
   '/fuer-dich/unterstuetzen': 'Unterstützen',
+  '/idee': 'Die Idee',
+  '/so-funktioniert-es': 'So funktioniert es',
+  '/gemeinschaft': 'Gemeinschaft',
+  '/der-weg': 'Der Weg',
+  '/ehrlich-gesagt': 'Ehrlich gesagt',
+  '/app': 'Die App',
+  '/shop': 'Shop',
+  '/ueber-samjo': 'Über Samjo',
+  '/rechner': 'Rechner',
+  '/btmm-ki': 'BtMM-KI',
 }
 
 /** Dateiname ohne .md -> kurzer Titel für den Linktext. */

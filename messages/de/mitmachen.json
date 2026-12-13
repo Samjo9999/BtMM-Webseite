@@ -1,0 +1,139 @@
+{
+  "meta": {
+    "titel": "Mitmachen – BtMM",
+    "beschreibung": "Sechs Stufen vom Kennenlernen bis zum Betriebsmitglied, Jahreskreis-Abo, Weg zur Mitgliedschaft in fünf Schritten, Gründungsmitglieder, Direktkredite und der offene Abend in Freiburg."
+  },
+  "hero": {
+    "label": "Mitmachen",
+    "h1": "Dabei sein, so nah",
+    "h1Em": "wie es passt",
+    "lead": "Niemand wird in eine höhere Stufe gedrängt, ein Wechsel ist jederzeit möglich, auch zurück. BtMM ist noch nicht gegründet; eine Mitgliedschaft gibt es erst mit der Genossenschaft.",
+    "image": "/images/editorial/runde-am-tisch.jpg",
+    "imageAlt": "Eine Runde bespricht an einem Holztisch Skizzen auf Papier",
+    "toc": [
+      {
+        "href": "#stufen",
+        "label": "Sechs Stufen"
+      },
+      {
+        "href": "#schritte",
+        "label": "Fünf Schritte"
+      },
+      {
+        "href": "#gruendung",
+        "label": "Gründungsmitglied"
+      },
+      {
+        "href": "#geld",
+        "label": "Geld geben"
+      },
+      {
+        "href": "#abend",
+        "label": "Offener Abend"
+      }
+    ]
+  },
+  "stufen": {
+    "label": "Wege, dabei zu sein",
+    "titel": "Sechs Stufen, kein Zwang nach oben",
+    "lead": "Jede Stufe beschreibt ehrlich, was du einbringst und was die Gemeinschaft dir zurückgeben kann.",
+    "items": [
+      {
+        "preis": "0 €",
+        "titel": "Kennenlernen",
+        "text": "Offener Abend und Kennenlernzeit, ohne Beitritt. In der Keim-Phase zahlst du nur deinen Teil vom gemeinsamen Einkauf."
+      },
+      {
+        "preis": "frei",
+        "titel": "Unterstützen",
+        "text": "Mit Zeit oder einem Förderbeitrag, ohne Anteil und ohne Stimme. Förderbeiträge senken die festen Kosten der Mitglieder. Keine Spende im steuerlichen Sinn."
+      },
+      {
+        "preis": "25 €",
+        "preisHint": "im Monat",
+        "titel": "Jahreskreis-Abo",
+        "text": "Dafür 27,50 € Guthaben für Sauna, Retreats und den gemeinsamen Einkauf. Das trägt sich, weil wir im Großhandel günstiger einkaufen. Zwölf Monate, danach monatlich kündbar. Startet erst, wenn Ort und Ausstattung bereitstehen."
+      },
+      {
+        "preis": "100 €",
+        "titel": "Mitglied von weitem",
+        "text": "Ein Anteil, kein laufender Beitrag, eine Stimme. Auf Wunsch mit Direktkredit."
+      },
+      {
+        "preis": "100 €",
+        "preisHint": "+ Beitrag",
+        "titel": "Nutzungsmitglied",
+        "text": "Eigenes Einkommen behalten, alles Gemeinsame zum Selbstkostenpreis nutzen. Der Beitrag ist nie höher als die Ersparnis."
+      },
+      {
+        "preis": "gleicher",
+        "preisHint": "Stundenlohn",
+        "titel": "Betriebsmitglied",
+        "text": "Dazu Arbeit in einem Gemeinschaftsbetrieb. Ein Probejahr mit Rückweg zum Nutzungsmitglied, ohne Begründung."
+      }
+    ]
+  },
+  "schritte": {
+    "label": "Der Weg in die Mitgliedschaft",
+    "titel": "Fünf Schritte",
+    "lead": "Die Tür ist offen, der Weg zeigt, ob es passt. Aufgenommen wird ab 18 Jahren.",
+    "stages": [
+      {
+        "label": "sofort",
+        "titel": "Ankommen",
+        "text": "Unterstützer werden, zum offenen Abend kommen, in die Keim-Karte eintragen.",
+        "now": true
+      },
+      {
+        "label": "4 bis 8 Wochen",
+        "titel": "Kennenlernen",
+        "text": "Ein Arbeitstag, eine gemeinsame Mahlzeit und ein Gespräch mit Patin oder Pate."
+      },
+      {
+        "label": "3 bis 6 Monate",
+        "titel": "Kennenlernzeit",
+        "text": "In einem Vorhaben mitarbeiten, etwa vier Stunden im Monat."
+      },
+      {
+        "label": "eine Versammlung",
+        "titel": "Beitritt",
+        "text": "Die Zelle entscheidet im Konsent. Danach 100 € Anteil, auch in Raten ab 10 €."
+      },
+      {
+        "label": "nach 6 Monaten",
+        "titel": "Nachgespräch",
+        "text": "Offen sprechen, was trägt und was nicht."
+      }
+    ]
+  },
+  "gruendung": {
+    "label": "Jetzt ist die beste Zeit",
+    "titel": "Gründungsmitglied werden",
+    "items": [
+      {
+        "titel": "Die ersten drei vor Ort",
+        "text": "Sie leben in oder bei Freiburg, kaufen gemeinsam ein, tauschen Stunden und arbeiten später zusammen im Jahreskreis. Mit dem Betriebsstart gibt es eine Anstellung ohne Chef, am Anfang knapp über dem Mindestlohn."
+      },
+      {
+        "titel": "Von überall",
+        "text": "Gründungsmitglieder unterschreiben die Satzung und übernehmen vier Anteile (400 €), ohne im Tagesbetrieb aktiv zu sein. Gesucht werden rund 13, gegründet wird ab drei."
+      }
+    ]
+  },
+  "geld": {
+    "label": "Geld geben",
+    "titel": "Direktkredit, aber erst nach der Gründung",
+    "p1": "Vor der Eintragung nimmt niemand Geld für Anteile oder Kredite an; es gibt nur unverbindliche Zusagen, und niemand überweist auf ein Privatkonto.",
+    "p2": "Nach der Gründung können Mitglieder der Genossenschaft Geld leihen. Ein Direktkredit ist nachrangig, ohne Sicherheiten und ohne Einlagensicherung; ein Totalverlust ist möglich. Er gibt keine zusätzliche Stimme. Gib nur Geld, das du verlieren könntest."
+  },
+  "abend": {
+    "label": "Dein nächster Schritt",
+    "titel": "Komm zum offenen Abend",
+    "lead": "Einmal im Monat in Freiburg. Den nächsten Termin schicken wir dir auf Nachfrage. Besonders willkommen sind Meisterinnen und Meister, denn ein Handwerksbetrieb braucht eine fachliche Leitung.",
+    "cta1": "Termin anfragen",
+    "cta2": "Erst die offenen Fragen lesen",
+    "cta2Href": "/ehrlich-gesagt",
+    "email": "office@b-t-m-m.com",
+    "logo": "/images/editorial/btmm-logo-hell.webp"
+  }
+}

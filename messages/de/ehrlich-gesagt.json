@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "titel": "Ehrlich gesagt – BtMM",
+    "beschreibung": "Was BtMM nicht verspricht: offene Rechtsfragen, Risiken und häufige Fragen zu Haftung, Anteil, Kündigung, Coin, Lohn, Rente, Grundsicherung und Mitmachen."
+  },
+  "hero": {
+    "label": "Ehrlich gesagt",
+    "h1": "Was wir dir",
+    "h1Em": "nicht versprechen",
+    "lead": "BtMM gibt es bisher auf dem Papier und in der Rechnung, noch nicht im Alltag. Alle Zahlen sind Modellrechnungen auf offen genannten Annahmen. Hier steht, was noch offen ist und wer es klärt.",
+    "image": "/images/editorial/unterlagen.jpg",
+    "imageAlt": "Vier Menschen prüfen gemeinsam Unterlagen und Diagramme",
+    "toc": [
+      {
+        "href": "#versprechen",
+        "label": "Keine Versprechen"
+      },
+      {
+        "href": "#offen",
+        "label": "Offene Fragen"
+      },
+      {
+        "href": "#fragen",
+        "label": "Häufige Fragen"
+      }
+    ]
+  },
+  "versprechen": {
+    "label": "Klartext",
+    "titel": "Keine Versprechen, nur Rechnungen",
+    "lead": "Ein Argument, das verlockt und etwas verschweigt, bringt Menschen in eine Lage, die sie nicht wollten. Darum steht der Haken immer dabei.",
+    "items": [
+      {
+        "titel": "Kein festes Einkommen",
+        "text": "20 € Grundlohn sind ein Ziel. Im schlechten Fall rechnet das Modell mit 13,66 bis 16,29 €, und nie unter dem Mindestlohn."
+      },
+      {
+        "titel": "Keine Rente",
+        "text": "Mit dem geplanten Lohn reicht die gesetzliche Rente allein nicht. Eine Vorsorge muss außerhalb der Genossenschaft liegen."
+      },
+      {
+        "titel": "Keine Auszahlung von Coins",
+        "text": "Coins sind kein Geld und werden nie in Euro ausgezahlt. Die Coin-Rücklage hat keinen eigenen Insolvenzschutz."
+      },
+      {
+        "titel": "Kein sicherer Anteil",
+        "text": "Bei Verlusten kann das Guthaben beim Austritt unter dem Eingezahlten liegen."
+      },
+      {
+        "titel": "Kein Gewinn für Geldgeber",
+        "text": "Direktkredite sind nachrangig, ein Totalverlust ist möglich. Anteile sind ein Bekenntnis, kein Investment."
+      },
+      {
+        "titel": "Kein schneller Start",
+        "text": "Zu dritt dauert die Keim-Phase rund 14 Monate. In Zeit gerechnet ist der Anfang zuerst ein Minus."
+      }
+    ]
+  },
+  "offen": {
+    "label": "Vor dem ersten Geld",
+    "titel": "Offene Fragen und wer sie klärt",
+    "lead": "Diese Punkte klären wir mit dem Prüfungsverband, einer Fachanwältin für Genossenschaftsrecht und der Steuerberatung, bevor mehr Menschen dazukommen.",
+    "tableHeads": [
+      "Frage",
+      "Stand"
+    ],
+    "rows": [
+      {
+        "frage": "Wie arbeiten wir vor der Gründung zusammen, ohne gemeinsam für Schulden zu haften?",
+        "stand": "offen"
+      },
+      {
+        "frage": "Kündigung und Auszahlung des Anteils",
+        "stand": "Entwurf: ein Jahr Frist zum Jahresende"
+      },
+      {
+        "frage": "Hat der Solidarfonds einen Rechtsanspruch, fällt er unter die Versicherungsaufsicht?",
+        "stand": "offen"
+      },
+      {
+        "frage": "Schutz der Coin-Rücklage in einer Insolvenz",
+        "stand": "offen"
+      },
+      {
+        "frage": "Gilt der Bonus als Arbeitsentgelt und ist er sozialversicherungspflichtig?",
+        "stand": "offen"
+      },
+      {
+        "frage": "Abo und Vorverkauf: Widerruf, Kündigungsschaltfläche, Umsatzsteuer",
+        "stand": "Entwurf in Prüfung"
+      },
+      {
+        "frage": "Satzung insgesamt",
+        "stand": "Entwurf, nicht beschlossen"
+      }
+    ]
+  },
+  "fragen": {
+    "label": "Häufige Fragen",
+    "titel": "Kurze Antworten",
+    "items": [
+      {
+        "q": "Muss ich Geld investieren?",
+        "a": "Nein. Am Anfang zahlst du nur deinen Teil vom gemeinsamen Einkauf. Erst nach der Gründung der Genossenschaft kommt ein Anteil von 100 €, auf Wunsch in monatlichen Raten ab 10 €."
+      },
+      {
+        "q": "Kann ich jetzt schon Mitglied werden?",
+        "a": "Noch nicht, BtMM ist nicht gegründet. Du kannst uns aber kennenlernen, Unterstützer werden und dich als Gründungsmitglied im Keim vormerken lassen."
+      },
+      {
+        "q": "Hafte ich mit meinem Vermögen?",
+        "a": "Im Satzungsentwurf sind Mitglieder nicht zu Nachschüssen verpflichtet. Für die Zeit vor der Gründung prüfen wir noch mit Fachleuten, wie wir ohne gemeinsame Haftung zusammenarbeiten."
+      },
+      {
+        "q": "Bekomme ich meinen Anteil zurück?",
+        "a": "Nach dem Entwurf kündigst du mit einem Jahr Frist zum Ende des Geschäftsjahres. Ausgezahlt wird das Geschäftsguthaben in Euro; maßgeblich ist die Bilanz, bei Verlusten kann es weniger sein."
+      },
+      {
+        "q": "Was ist der BtMM-Coin?",
+        "a": "Eine interne Verrechnungseinheit: ein Coin entspricht einer geleisteten Stunde. Er ist kein Geld, keine Kryptowährung und wird nicht in Euro ausgezahlt."
+      },
+      {
+        "q": "Bin ich angestellt?",
+        "a": "Am Anfang nicht. Alle bleiben selbstständig. Angestellt wird erst in einem Gemeinschaftsbetrieb der Genossenschaft, zum gleichen Lohn für jede Stunde."
+      },
+      {
+        "q": "Ich bekomme Grundsicherung. Kann ich mitmachen?",
+        "a": "Ja, niemand muss dafür das System verlassen. Oft ist eine Teilzeitstelle im Gemeinschaftsbetrieb besser als ein kleiner Nebenverdienst. Sprich vor dem ersten Euro mit dem Jobcenter."
+      },
+      {
+        "q": "Ich verdiene gut. Lohnt sich das für mich?",
+        "a": "Als Nutzungsmitglied behältst du deine Stelle und deine Lebenskosten sinken; nach allen Beiträgen bleiben im Modell rund 350 € im Monat bei 20 Mitgliedern. Ein Gemeinschaftsbetrieb lohnt sich in Geld, solange deine Stelle weniger bringt als dessen Grundlohn."
+      },
+      {
+        "q": "Ab welchem Alter?",
+        "a": "Aufgenommen wird vorerst ab 18 Jahren, bis Fachleute die Mitarbeit Minderjähriger geklärt haben."
+      },
+      {
+        "q": "Ist BtMM eine Genossenschaft in Freiburg?",
+        "a": "Der Start ist in Freiburg, das Ziel weltweit. Alle Zellen arbeiten unter derselben Satzung und mit derselben App."
+      }
+    ]
+  },
+  "next": {
+    "label": "Alles im Wortlaut",
+    "href": "/dokumente",
+    "text": "Dokumente →"
+  }
+}

@@ -33,7 +33,31 @@ const nextConfig = {
       { source: '/so-funktionierts', destination: '/de/lernpfad', permanent: false },
       { source: '/:locale/so-funktionierts', destination: '/:locale/lernpfad', permanent: false },
     ]
-    return [...datenschutz, ...alt, ...nurPdf, ...lernpfad]
+    // Editorial-Fusion: alte Konzept-/FAQ-URLs → neue Seiten. /faq bleibt erreichbar (Redirect).
+    const editorial = [
+      { source: '/:locale/faq', destination: '/:locale/ehrlich-gesagt#fragen', permanent: true },
+      { source: '/faq', destination: '/de/ehrlich-gesagt#fragen', permanent: true },
+      { source: '/:locale/offene-fragen', destination: '/:locale/ehrlich-gesagt', permanent: true },
+      { source: '/offene-fragen', destination: '/de/ehrlich-gesagt', permanent: true },
+      { source: '/:locale/konzept/wirtschaft', destination: '/:locale/so-funktioniert-es', permanent: true },
+      { source: '/:locale/konzept/gemeinschaft', destination: '/:locale/gemeinschaft', permanent: true },
+      { source: '/:locale/konzept/international', destination: '/:locale/der-weg', permanent: true },
+      { source: '/:locale/konzept/nachhaltigkeit', destination: '/:locale/idee', permanent: true },
+      { source: '/:locale/konzept', destination: '/:locale/idee', permanent: true },
+      { source: '/konzept', destination: '/de/idee', permanent: true },
+      { source: '/:locale/nachhaltigkeit', destination: '/:locale/idee', permanent: true },
+      { source: '/:locale/gruendung', destination: '/:locale/der-weg', permanent: false },
+      { source: '/:locale/was-du-sparst', destination: '/:locale/so-funktioniert-es#ersparnis', permanent: false },
+      { source: '/:locale/kosten', destination: '/:locale/mitmachen', permanent: false },
+      { source: '/:locale/geldfluss', destination: '/:locale/so-funktioniert-es#verteilung', permanent: false },
+      // Tür-KI → integrierte BtMM-KI (Scaleway, gleiche Env-Vars)
+      { source: '/tuer', destination: '/de/btmm-ki', permanent: false },
+      { source: '/tuer/', destination: '/de/btmm-ki', permanent: false },
+      { source: '/tuer/index.html', destination: '/de/btmm-ki', permanent: false },
+      { source: '/:locale/tuer', destination: '/:locale/btmm-ki', permanent: false },
+      { source: '/:locale/tuer/', destination: '/:locale/btmm-ki', permanent: false },
+    ]
+    return [...datenschutz, ...alt, ...nurPdf, ...lernpfad, ...editorial]
   },
   async rewrites() {
     return [
@@ -50,14 +74,7 @@ const nextConfig = {
         source: '/vorschau/bewertung-chat-feedback/index-public.json',
         destination: '/wissen/index-public.json',
       },
-      {
-        source: '/tuer',
-        destination: '/tuer/index.html',
-      },
-      {
-        source: '/tuer/',
-        destination: '/tuer/index.html',
-      },
+      // Statische Tür-Assets bleiben erreichbar; /tuer selbst leitet auf /btmm-ki um.
     ]
   },
   images: {

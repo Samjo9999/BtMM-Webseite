@@ -88,11 +88,11 @@
     },
     {
       "source": "/tuer",
-      "destination": "/tuer/index.html"
+      "destination": "/de/btmm-ki"
     },
     {
       "source": "/tuer/",
-      "destination": "/tuer/index.html"
+      "destination": "/de/btmm-ki"
     }
   ]
 }

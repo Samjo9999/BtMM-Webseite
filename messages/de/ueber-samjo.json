@@ -1,0 +1,36 @@
+{
+  "meta": {
+    "titel": "Über Samjo – BtMM",
+    "beschreibung": "Johannes-Samuel Gartzke, genannt Samjo: Initiator von BtMM, aufgewachsen auf einem Selbstversorger-Hof im Schwarzwald, Erfahrung mit Handwerk, Körperarbeit und Gemeinschaft."
+  },
+  "hero": {
+    "label": "Über Samjo",
+    "h1": "Wer BtMM",
+    "h1Em": "angestoßen hat",
+    "lead": "Johannes-Samuel Gartzke, genannt Samjo, lebt in Freiburg. Er hat die Idee ausgearbeitet, die Dokumente geschrieben und die App gebaut. Gründen kann er BtMM nicht allein; dafür braucht es mindestens drei.",
+    "image": "/images/editorial/schwarzwald.jpg",
+    "imageAlt": "Grünes Tal im Schwarzwald mit bewaldeten Hügeln"
+  },
+  "herkunft": {
+    "label": "Woher er kommt",
+    "titel": "Aufgewachsen auf einem Hof im Schwarzwald",
+    "p1": "Samjo ist auf der Happyfarm in Oberkirch aufgewachsen, einem Selbstversorger-Hof im Schwarzwald. Dort hat er erlebt, wie gemeinsames Wirtschaften im Alltag aussieht: Selbstversorgung, Handwerk, Körperarbeit und Gemeinschaft. Alles selbst, alles mit Überzeugung.",
+    "p2": "Heute bietet er in Freiburg Körperarbeit an, als Wellness-Sitzung unter dem Namen Back to Balance. Der Gedanke der Sinnmaximierung stammt von Samuel Waldeck, einem der Gründer von Shiftphone; Samjo hat ihn zu einem Wirtschaftsmodell weitergedacht."
+  },
+  "zitat": {
+    "label": "In seinen Worten",
+    "text": "„Man braucht kein Kapital, keine Kontakte, keine perfekten Bedingungen. Man braucht Menschen, die es wirklich wollen.“"
+  },
+  "rolle": {
+    "label": "Seine Rolle",
+    "titel": "Initiator, ohne Sonderrechte",
+    "p1": "Die Gemeinschaft muss ohne ihren Gründer leben können. Darum hat Samjo keine Sonderrechte und keine zusätzliche Stimme; sein Wissen steht in den Dokumenten, und seine Aufgaben haben Vertretungen.",
+    "p2": "Wer Fragen hat oder mitmachen will, erreicht ihn direkt unter office@b-t-m-m.com.",
+    "email": "office@b-t-m-m.com"
+  },
+  "next": {
+    "label": "Weiter",
+    "href": "/mitmachen",
+    "text": "Mitmachen →"
+  }
+}

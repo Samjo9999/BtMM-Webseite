@@ -1,7 +1,7 @@
 {
   "meta": {
     "titel": "Die BtMM-App – Arbeits- und Gemeinschaftsraum",
-    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Startseite, 15 Werkzeuge, Entscheidungen, Wiki und Aufgaben. Login unter app.b-t-m-m.com; neue Konten brauchen immer einen Zugangscode."
+    "beschreibung": "Die BtMM-App ist der digitale Arbeits- und Gemeinschaftsraum der geplanten Genossenschaft BtMM. Termine, Nachrichten, Stunden und gemeinsame Entscheidungen an einem Ort – in elf Sprachen."
   },
   "h1": "Die BtMM-App",
   "unterzeile": "Gemeinschaft, Wissen, Werkzeuge und Betrieb an einem Ort. In 11 Sprachen – im Browser, als Web-App oder im Android-Launcher.",
@@ -58,5 +58,55 @@
   "zugangTitel": "Zugang und Rahmen",
   "rahmen": "BtMM ist eine geplante Genossenschaft im Aufbau und noch nicht gegründet. Ziel sind rund 13 Gründungsmitglieder; das ist eine Orientierung, keine Bedingung. Gegründet wird so bald wie möglich, sobald mindestens drei Mitglieder da sind.",
   "zugang": "Bestehende Konten melden sich unter app.b-t-m-m.com wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode.",
-  "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office@b-t-m-m.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht."
+  "interesse": "Wenn du die App nutzen möchtest, schreib uns an <mail>office@b-t-m-m.com</mail> oder trag dein Interesse unter <mitmachen>Mitmachen</mitmachen> ein. Wir sagen dir, wie es weitergeht.",
+  "editorial": {
+    "hero": {
+      "label": "Die BtMM-App",
+      "h1": "Der digitale Raum",
+      "h1Em": "der Gemeinschaft",
+      "lead": "Termine, Nachrichten, Stunden und gemeinsame Entscheidungen an einem Ort. In elf Sprachen, im Browser, als Web-App oder im Android-Launcher. Die App gibt es schon heute.",
+      "ctaApp": "Zur App",
+      "ctaAppHref": "https://app.b-t-m-m.com/",
+      "ctaCode": "Zugangscode anfragen",
+      "hint": "Neue Konten brauchen immer einen Zugangscode.",
+      "image": "/images/editorial/app-dashboard-sidebar.webp",
+      "imageAlt": "Startseite der BtMM-App mit Seitenleiste, Übersicht der Zelle Holzwerkstatt und den Terminen des Tages"
+    },
+    "features": [
+      {
+        "label": "Entscheiden",
+        "titel": "Von der Frage zum Beschluss",
+        "text": "Eine Frage wird in drei Stufen geklärt: Stimmungsbild, Beschlussbuch, Arbeitsabsprache. Vor der Eintragung der Genossenschaft ist das ein Meinungsbild ohne Rechtswirkung.",
+        "image": "/images/editorial/app-entscheidungen.webp",
+        "imageAlt": "Entscheidungsweg der App mit offenen Fragen der Zellen Holzwerkstatt und Gartenbau",
+        "imageFirst": false
+      },
+      {
+        "label": "Wissen",
+        "titel": "Ein Wiki, das gepflegt wird",
+        "text": "Wissen steht in Artikeln, mit Zuständigkeit, Prüfrhythmus und Verlauf. So hängt nichts an einer einzelnen Person, und alles bleibt aktuell.",
+        "image": "/images/editorial/app-wissen.webp",
+        "imageAlt": "Wiki der App mit Artikeln zu Werkstattregeln, Gartenkalender und Sammelbestellung",
+        "imageFirst": true
+      },
+      {
+        "label": "Organisieren",
+        "titel": "Aufgaben und Termine im Blick",
+        "text": "Aufgaben werden auf einem Board verteilt, gemeinsame Termine im Kalender geplant. Dazu kommen 15 Werkzeuge zum Zuschalten, etwa Einkauf, Notizen, Dienstpläne, Holzbau oder Küche.",
+        "image": "/images/editorial/app-aufgaben.webp",
+        "imageAlt": "Aufgabenboard der App mit Spalten von Backlog bis Erledigt",
+        "imageFirst": false
+      }
+    ],
+    "spaeter": {
+      "label": "Was noch kommt",
+      "titel": "Später auch Stunden, Coins und Nutzen-Bilanz",
+      "lead": "Mit der Genossenschaft soll die App auch Stunden erfassen, Coins buchen, die Coin-Deckung täglich prüfen und jedem Mitglied seine Nutzen-Bilanz zeigen."
+    },
+    "next": {
+      "label": "Weiter",
+      "href": "/mitmachen",
+      "text": "Mitmachen →"
+    }
+  }
 }

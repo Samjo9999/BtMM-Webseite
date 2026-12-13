@@ -36,7 +36,7 @@ export const SCHRITTE_KEYS = [
   'vorbei', 'anpacken', 'folgen', 'kunde', 'einstieg', 'lebensphase', 'ruhestand', 'unterstuetzen',
 ] as const
 
-/** Öffentliche Seiten, auf die die Tür-KI weiterleiten darf (Pfad ohne Locale). */
+/** Öffentliche Seiten, auf die die BtMM-KI weiterleiten darf (Pfad ohne Locale). */
 export const TUER_KI_SEITEN = [
   '/faq',
   '/dokumente',
@@ -55,4 +55,15 @@ export const TUER_KI_SEITEN = [
   '/fuer-dich/lebensphasen',
   '/fuer-dich/ruhestand',
   '/fuer-dich/unterstuetzen',
+  // Editorial-Seiten (Fusion Dez. 2026)
+  '/idee',
+  '/so-funktioniert-es',
+  '/gemeinschaft',
+  '/der-weg',
+  '/ehrlich-gesagt',
+  '/app',
+  '/shop',
+  '/ueber-samjo',
+  '/rechner',
+  '/btmm-ki',
 ] as const
