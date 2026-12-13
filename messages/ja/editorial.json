@@ -1,7 +1,7 @@
 {
-  "skip": "Zum Inhalt springen",
+  "skip": "本文へ",
   "topBar": {
-    "status": "Genossenschaft im Aufbau · noch nicht gegründet · Start in Freiburg, Ziel weltweit",
+    "status": "協同組合の準備中 · まだ設立されていません · Freiburg から始め、世界を目指します",
     "ariaWeitere": "Weitere Seiten"
   },
   "brand": {
@@ -14,25 +14,25 @@
     "ariaMain": "Hauptnavigation",
     "ariaMenu": "Menü",
     "menuSummary": "Menü",
-    "start": "Start",
-    "idee": "Idee",
-    "soFunktioniertEs": "So funktioniert es",
-    "gemeinschaft": "Gemeinschaft",
-    "derWeg": "Der Weg",
-    "mitmachen": "Mitmachen",
-    "ehrlichGesagt": "Ehrlich gesagt",
-    "app": "App",
-    "shop": "Shop",
-    "ueberSamjo": "Über Samjo",
-    "dokumente": "Dokumente",
-    "lernpfad": "Lernpfad",
-    "rechner": "Rechner",
-    "btmmKi": "BtMM-KI",
-    "impressum": "Impressum"
+    "start": "ホーム",
+    "idee": "理念",
+    "soFunktioniertEs": "仕組み",
+    "gemeinschaft": "共同体",
+    "derWeg": "道のり",
+    "mitmachen": "参加する",
+    "ehrlichGesagt": "率直に言うと",
+    "app": "アプリ",
+    "shop": "ショップ",
+    "ueberSamjo": "Samjo について",
+    "dokumente": "書類",
+    "lernpfad": "学習パス",
+    "rechner": "計算機",
+    "btmmKi": "BtMM AI",
+    "impressum": "特定商取引・法的情報"
   },
   "cta": {
-    "kennenlernen": "Kennenlernen",
-    "menue": "Menü",
+    "kennenlernen": "知り合う",
+    "menue": "メニュー",
     "offenAbend": "Zum offenen Abend",
     "offenAbendSubject": "Offener Abend",
     "terminAnfragen": "Termin anfragen",
@@ -43,31 +43,31 @@
     "zugangscodeSubject": "Zugangscode für die App"
   },
   "aria": {
-    "weitereSeiten": "Weitere Seiten",
-    "zurStartseite": "BtMM, zur Startseite",
-    "hauptnavigation": "Hauptnavigation",
-    "menue": "Menü",
-    "seiten": "Seiten",
-    "kontakt": "Kontakt und mehr"
+    "weitereSeiten": "その他のページ",
+    "zurStartseite": "BtMM、ホームへ",
+    "hauptnavigation": "メインナビ",
+    "menue": "メニュー",
+    "seiten": "ページ",
+    "kontakt": "連絡先とその他"
   },
   "contact": {
     "email": "office@b-t-m-m.com",
-    "mailOr": "Oder schreib direkt an",
-    "fragenAnKi": "Fragen an die BtMM-KI",
+    "mailOr": "または直接メール",
+    "fragenAnKi": "BtMM AI に質問",
     "lernpfadVideos": "Lernpfad mit Videos",
     "loginApp": "Login zur BtMM-App",
     "impressumDatenschutz": "Impressum und Datenschutz"
   },
   "footer": {
-    "disclaimer": "BtMM – Back to Meaning Maximization ist eine geplante eingetragene Genossenschaft. Sie ist noch nicht gegründet. Alle Angaben sind Entwürfe und Modellrechnungen, keine Rechts- oder Steuerberatung.",
+    "disclaimer": "BtMM – Back to Meaning Maximization は計画中の登記協同組合です。まだ設立されていません。記載は草案とモデル計算であり、法務・税務の助言ではありません。",
     "ariaSeiten": "Seiten",
     "ariaKontakt": "Kontakt und mehr",
     "dieIdee": "Die Idee",
     "dieApp": "Die App",
-    "lernpfad": "Lernpfad mit Videos",
-    "btmmKi": "Fragen an die BtMM-KI",
-    "appLogin": "Login zur BtMM-App",
-    "fine": "Stand Dezember 2026 · Zahlen aus dem BtMM-Rechner, realistisches Szenario, gerundet · Fotos: Unsplash und Pexels (freie Lizenz), Freiburg-Foto von Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), App-Bildschirme und Logo: BtMM",
+    "lernpfad": "動画付き学習パス",
+    "btmmKi": "BtMM AI に質問",
+    "appLogin": "BtMM アプリにログイン",
+    "fine": "2026年12月時点 · BtMM計算機の数値（現実的シナリオ、四捨五入） · 写真：Unsplash / Pexels（フリーライセンス）、Freiburg写真：Ozkantarik（Wikimedia Commons、CC BY-SA 4.0）、アプリ画面とロゴ：BtMM",
     "links": {
       "idee": "Die Idee",
       "soFunktioniertEs": "So funktioniert es",
@@ -81,35 +81,35 @@
       "dokumente": "Dokumente"
     }
   },
-  "tocAria": "Auf dieser Seite",
-  "weiter": "Weiter",
+  "tocAria": "このページで",
+  "weiter": "次へ",
   "images": {
     "logo": "/images/editorial/btmm-logo.webp",
     "logoHell": "/images/editorial/btmm-logo-hell.webp",
-    "logoAlt": "BtMM-Logo"
+    "logoAlt": "BtMM ロゴ"
   },
   "ki": {
-    "label": "BtMM-KI",
-    "titel": "Fragen zu BtMM stellen",
-    "lead": "Die BtMM-KI kennt die öffentlichen Dokumente und Seiten. Sie antwortet kurz, faktentreu und in deiner Sprache – ohne Fantasiezahlen.",
-    "begruessung": "Hallo. Frag mich alles rund um BtMM: Idee, Mitmachen, Geld, Gemeinschaft oder offene Punkte.",
-    "frageLabel": "Deine Frage",
-    "placeholder": "z. B. Was ist ein BtMM-Coin?",
-    "senden": "Fragen",
-    "warten": "Einen Moment …",
-    "du": "Du",
-    "bot": "BtMM-KI",
-    "hinweis": "Keine Beratung. Antworten können Fehler enthalten. Bei Unklarheit verweist die KI auf Dokumente und Seiten. Pro Besuch begrenzt.",
-    "statusAus": "Die BtMM-KI ist hier gerade nicht verfügbar. Schau in die Dokumente oder schreib an office@b-t-m-m.com.",
-    "statusLimit": "Du hast fürs Erste genug Fragen gestellt. Schau gern später wieder vorbei oder lies in den Dokumenten weiter.",
-    "statusDeckel": "Heute ist das Kontingent der BtMM-KI ausgeschöpft. Bitte morgen noch einmal versuchen oder die Dokumente lesen.",
-    "statusZuLang": "Die Frage ist zu lang. Bitte kürze sie auf höchstens 600 Zeichen.",
-    "statusSensibel": "Dazu kann ich nichts sagen. Frag gern etwas anderes zu BtMM.",
-    "statusEnde": "Für dieses Gespräch reichen die Runden. Lies weiter auf den Seiten oder in den Dokumenten.",
-    "statusUngueltig": "Die Anfrage war ungültig. Bitte formuliere die Frage neu.",
-    "statusFehler": "Gerade gab es ein technisches Problem. Bitte versuch es gleich noch einmal."
+    "label": "BtMM AI",
+    "titel": "BtMM について質問する",
+    "lead": "BtMM AI は公開書類とページを把握しています。短く事実に沿い、あなたの言語で答えます。数字の捏造はしません。",
+    "begruessung": "こんにちは。BtMM について何でも聞いてください：理念、参加、お金、共同体、未解決の点。",
+    "frageLabel": "あなたの質問",
+    "placeholder": "例：BtMMコインとは？",
+    "senden": "質問する",
+    "warten": "少々お待ちください …",
+    "du": "あなた",
+    "bot": "BtMM AI",
+    "hinweis": "助言ではありません。回答に誤りがある場合があります。不明な点は書類とページを案内します。訪問者ごとに制限があります。",
+    "statusAus": "いまここでは BtMM AI を使えません。書類を見るか office@b-t-m-m.com へ書いてください。",
+    "statusLimit": "当面の質問回数に達しました。後でもう一度来るか、書類を続けてください。",
+    "statusDeckel": "本日の BtMM AI 枠を使い切りました。明日また試すか、書類を読んでください。",
+    "statusZuLang": "質問が長すぎます。600文字以内に短くしてください。",
+    "statusSensibel": "それには答えられません。BtMM について別の質問をしてください。",
+    "statusEnde": "この会話は十分です。ページや書類で続けてください。",
+    "statusUngueltig": "リクエストが無効でした。質問を言い換えてください。",
+    "statusFehler": "技術的な問題がありました。しばらくしてからもう一度お試しください。"
   },
   "next": {
-    "weiter": "Weiter"
+    "weiter": "次へ"
   }
 }

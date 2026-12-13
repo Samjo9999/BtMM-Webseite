@@ -4,7 +4,7 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { useLocale, useTranslations } from 'next-intl'
 import { usePathname } from 'next/navigation'
-import { useEffect, useRef, useState } from 'react'
+import { useState } from 'react'
 import { locales, type Locale } from '@/i18n'
 import { BRAND_LONG } from '@/lib/brand'
 import {
@@ -27,25 +27,52 @@ function isCurrent(pathname: string, href: string): boolean {
   return bare === href || bare.startsWith(`${href}/`) || bare.startsWith(`${href}#`)
 }
 
-export function EditorialHeader({ locale }: { locale: Locale }) {
+function LanguageSwitcher({ locale }: { locale: Locale }) {
   const t = useTranslations('common')
-  const te = useTranslations('editorial')
   const pathname = usePathname()
-  const [langOpen, setLangOpen] = useState(false)
-  const menuRef = useRef<HTMLDetailsElement>(null)
-  const currentLocale = (useLocale() || locale) as Locale
-
-  useEffect(() => {
-    if (menuRef.current) menuRef.current.open = false
-    setLangOpen(false)
-  }, [pathname])
-
-  const l = (href: string) => `/${currentLocale}${href === '/' ? '' : href}`
+  const [open, setOpen] = useState(false)
 
   const getLocalizedHref = (targetLocale: string) => {
     const rest = barePath(pathname)
     return `/${targetLocale}${rest === '/' ? '' : rest}`
   }
+
+  return (
+    <div className="ed-lang">
+      <button
+        type="button"
+        className="ed-lang-btn"
+        onClick={() => setOpen((v) => !v)}
+        aria-expanded={open}
+        aria-label={t('ui.sprache_waehlen')}
+      >
+        {locale.toUpperCase()}
+      </button>
+      {open ? (
+        <div className="ed-lang-menu" role="listbox">
+          {locales.map((loc) => (
+            <Link
+              key={loc}
+              href={getLocalizedHref(loc)}
+              onClick={() => setOpen(false)}
+              aria-current={loc === locale ? 'true' : undefined}
+            >
+              {t(`language.${loc}`)}
+            </Link>
+          ))}
+        </div>
+      ) : null}
+    </div>
+  )
+}
+
+export function EditorialHeader({ locale }: { locale: Locale }) {
+  const t = useTranslations('common')
+  const te = useTranslations('editorial')
+  const pathname = usePathname()
+  const currentLocale = (useLocale() || locale) as Locale
+
+  const l = (href: string) => `/${currentLocale}${href === '/' ? '' : href}`
 
   const menuItems = [
     { href: '/', key: 'start' as const },
@@ -104,33 +131,9 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
             {te('cta.kennenlernen')}
           </Link>
 
-          <div className="ed-lang">
-            <button
-              type="button"
-              className="ed-lang-btn"
-              onClick={() => setLangOpen((v) => !v)}
-              aria-expanded={langOpen}
-              aria-label={t('ui.sprache_waehlen')}
-            >
-              {currentLocale.toUpperCase()}
-            </button>
-            {langOpen && (
-              <div className="ed-lang-menu" role="listbox">
-                {locales.map((loc) => (
-                  <Link
-                    key={loc}
-                    href={getLocalizedHref(loc)}
-                    onClick={() => setLangOpen(false)}
-                    aria-current={loc === currentLocale ? 'true' : undefined}
-                  >
-                    {t(`language.${loc}`)}
-                  </Link>
-                ))}
-              </div>
-            )}
-          </div>
+          <LanguageSwitcher key={pathname} locale={currentLocale} />
 
-          <details className="ed-menu" ref={menuRef}>
+          <details className="ed-menu" key={`menu-${pathname}`}>
             <summary>{te('cta.menue')}</summary>
             <nav aria-label={te('aria.menue')}>
               {menuItems.map((item) => (
@@ -138,9 +141,6 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
                   key={item.href}
                   href={l(item.href)}
                   aria-current={isCurrent(pathname, item.href) ? 'page' : undefined}
-                  onClick={() => {
-                    if (menuRef.current) menuRef.current.open = false
-                  }}
                 >
                   {item.key === 'start' ? te('nav.start') : te(`nav.${item.key}`)}
                 </Link>

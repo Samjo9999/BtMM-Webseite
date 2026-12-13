@@ -1,7 +1,7 @@
 {
-  "skip": "Zum Inhalt springen",
+  "skip": "Saltar para o conteúdo",
   "topBar": {
-    "status": "Genossenschaft im Aufbau · noch nicht gegründet · Start in Freiburg, Ziel weltweit",
+    "status": "Cooperativa em formação · ainda não fundada · Começo em Freiburg, meta mundial",
     "ariaWeitere": "Weitere Seiten"
   },
   "brand": {
@@ -14,25 +14,25 @@
     "ariaMain": "Hauptnavigation",
     "ariaMenu": "Menü",
     "menuSummary": "Menü",
-    "start": "Start",
-    "idee": "Idee",
-    "soFunktioniertEs": "So funktioniert es",
-    "gemeinschaft": "Gemeinschaft",
-    "derWeg": "Der Weg",
-    "mitmachen": "Mitmachen",
-    "ehrlichGesagt": "Ehrlich gesagt",
+    "start": "Início",
+    "idee": "Ideia",
+    "soFunktioniertEs": "Como funciona",
+    "gemeinschaft": "Comunidade",
+    "derWeg": "O caminho",
+    "mitmachen": "Participar",
+    "ehrlichGesagt": "Com franqueza",
     "app": "App",
-    "shop": "Shop",
-    "ueberSamjo": "Über Samjo",
-    "dokumente": "Dokumente",
-    "lernpfad": "Lernpfad",
-    "rechner": "Rechner",
-    "btmmKi": "BtMM-KI",
-    "impressum": "Impressum"
+    "shop": "Tienda",
+    "ueberSamjo": "Sobre Samjo",
+    "dokumente": "Documentos",
+    "lernpfad": "Percurso",
+    "rechner": "Calculadora",
+    "btmmKi": "IA BtMM",
+    "impressum": "Aviso legal"
   },
   "cta": {
-    "kennenlernen": "Kennenlernen",
-    "menue": "Menü",
+    "kennenlernen": "Conhecer-nos",
+    "menue": "Menu",
     "offenAbend": "Zum offenen Abend",
     "offenAbendSubject": "Offener Abend",
     "terminAnfragen": "Termin anfragen",
@@ -43,31 +43,31 @@
     "zugangscodeSubject": "Zugangscode für die App"
   },
   "aria": {
-    "weitereSeiten": "Weitere Seiten",
-    "zurStartseite": "BtMM, zur Startseite",
-    "hauptnavigation": "Hauptnavigation",
-    "menue": "Menü",
-    "seiten": "Seiten",
-    "kontakt": "Kontakt und mehr"
+    "weitereSeiten": "Más páginas",
+    "zurStartseite": "BtMM, a la portada",
+    "hauptnavigation": "Navegación principal",
+    "menue": "Menú",
+    "seiten": "Páginas",
+    "kontakt": "Contacto y más"
   },
   "contact": {
     "email": "office@b-t-m-m.com",
-    "mailOr": "Oder schreib direkt an",
-    "fragenAnKi": "Fragen an die BtMM-KI",
+    "mailOr": "Ou escreva diretamente para",
+    "fragenAnKi": "Perguntas à IA BtMM",
     "lernpfadVideos": "Lernpfad mit Videos",
     "loginApp": "Login zur BtMM-App",
     "impressumDatenschutz": "Impressum und Datenschutz"
   },
   "footer": {
-    "disclaimer": "BtMM – Back to Meaning Maximization ist eine geplante eingetragene Genossenschaft. Sie ist noch nicht gegründet. Alle Angaben sind Entwürfe und Modellrechnungen, keine Rechts- oder Steuerberatung.",
+    "disclaimer": "BtMM – Back to Meaning Maximization é uma cooperativa registada planeada. Ainda não foi fundada. Todas as informações são rascunhos e cálculos modelo, não aconselhamento jurídico ou fiscal.",
     "ariaSeiten": "Seiten",
     "ariaKontakt": "Kontakt und mehr",
     "dieIdee": "Die Idee",
     "dieApp": "Die App",
-    "lernpfad": "Lernpfad mit Videos",
-    "btmmKi": "Fragen an die BtMM-KI",
-    "appLogin": "Login zur BtMM-App",
-    "fine": "Stand Dezember 2026 · Zahlen aus dem BtMM-Rechner, realistisches Szenario, gerundet · Fotos: Unsplash und Pexels (freie Lizenz), Freiburg-Foto von Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), App-Bildschirme und Logo: BtMM",
+    "lernpfad": "Percurso com vídeos",
+    "btmmKi": "Perguntas à IA BtMM",
+    "appLogin": "Login na app BtMM",
+    "fine": "Estado dezembro 2026 · Números do calculador BtMM, cenário realista, arredondados · Fotos: Unsplash e Pexels (licença livre), foto de Freiburg de Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), ecrãs da app e logótipo: BtMM",
     "links": {
       "idee": "Die Idee",
       "soFunktioniertEs": "So funktioniert es",
@@ -81,35 +81,35 @@
       "dokumente": "Dokumente"
     }
   },
-  "tocAria": "Auf dieser Seite",
-  "weiter": "Weiter",
+  "tocAria": "Nesta página",
+  "weiter": "Seguinte",
   "images": {
     "logo": "/images/editorial/btmm-logo.webp",
     "logoHell": "/images/editorial/btmm-logo-hell.webp",
-    "logoAlt": "BtMM-Logo"
+    "logoAlt": "Logótipo BtMM"
   },
   "ki": {
-    "label": "BtMM-KI",
-    "titel": "Fragen zu BtMM stellen",
-    "lead": "Die BtMM-KI kennt die öffentlichen Dokumente und Seiten. Sie antwortet kurz, faktentreu und in deiner Sprache – ohne Fantasiezahlen.",
-    "begruessung": "Hallo. Frag mich alles rund um BtMM: Idee, Mitmachen, Geld, Gemeinschaft oder offene Punkte.",
-    "frageLabel": "Deine Frage",
-    "placeholder": "z. B. Was ist ein BtMM-Coin?",
-    "senden": "Fragen",
-    "warten": "Einen Moment …",
-    "du": "Du",
-    "bot": "BtMM-KI",
-    "hinweis": "Keine Beratung. Antworten können Fehler enthalten. Bei Unklarheit verweist die KI auf Dokumente und Seiten. Pro Besuch begrenzt.",
-    "statusAus": "Die BtMM-KI ist hier gerade nicht verfügbar. Schau in die Dokumente oder schreib an office@b-t-m-m.com.",
-    "statusLimit": "Du hast fürs Erste genug Fragen gestellt. Schau gern später wieder vorbei oder lies in den Dokumenten weiter.",
-    "statusDeckel": "Heute ist das Kontingent der BtMM-KI ausgeschöpft. Bitte morgen noch einmal versuchen oder die Dokumente lesen.",
-    "statusZuLang": "Die Frage ist zu lang. Bitte kürze sie auf höchstens 600 Zeichen.",
-    "statusSensibel": "Dazu kann ich nichts sagen. Frag gern etwas anderes zu BtMM.",
-    "statusEnde": "Für dieses Gespräch reichen die Runden. Lies weiter auf den Seiten oder in den Dokumenten.",
-    "statusUngueltig": "Die Anfrage war ungültig. Bitte formuliere die Frage neu.",
-    "statusFehler": "Gerade gab es ein technisches Problem. Bitte versuch es gleich noch einmal."
+    "label": "IA BtMM",
+    "titel": "Perguntar sobre BtMM",
+    "lead": "A IA BtMM conhece os documentos e páginas públicos. Responde de forma breve, factual e no seu idioma – sem inventar números.",
+    "begruessung": "Olá. Pergunte-me tudo sobre BtMM: ideia, participação, dinheiro, comunidade ou pontos em aberto.",
+    "frageLabel": "A sua pergunta",
+    "placeholder": "p. ex. O que é um coin BtMM?",
+    "senden": "Perguntar",
+    "warten": "Um momento …",
+    "du": "Você",
+    "bot": "IA BtMM",
+    "hinweis": "Não é aconselhamento. As respostas podem conter erros. Se algo não estiver claro, a IA remete para documentos e páginas. Limitado por visitante.",
+    "statusAus": "A IA BtMM não está disponível aqui de momento. Veja os documentos ou escreva para office@b-t-m-m.com.",
+    "statusLimit": "Já fez perguntas suficientes por agora. Volte mais tarde ou continue nos documentos.",
+    "statusDeckel": "O contingente diário da IA BtMM esgotou-se. Tente amanhã ou leia os documentos.",
+    "statusZuLang": "A pergunta é demasiado longa. Encurte-a para no máximo 600 caracteres.",
+    "statusSensibel": "Não posso responder a isso. Pergunte outra coisa sobre BtMM.",
+    "statusEnde": "Chega para esta conversa. Continue nas páginas ou documentos.",
+    "statusUngueltig": "O pedido era inválido. Reformule a pergunta.",
+    "statusFehler": "Houve um problema técnico. Tente novamente dentro de momentos."
   },
   "next": {
-    "weiter": "Weiter"
+    "weiter": "Seguinte"
   }
 }

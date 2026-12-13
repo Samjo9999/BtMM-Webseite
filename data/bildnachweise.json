@@ -97,6 +97,70 @@
     {
       "datei": "public/images/app/aufgaben.webp",
       "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/editorial/btmm-logo.webp",
+      "hinweis": "BtMM-Logo"
+    },
+    {
+      "datei": "public/images/editorial/btmm-logo-hell.webp",
+      "hinweis": "BtMM-Logo (helle Variante)"
+    },
+    {
+      "datei": "public/images/editorial/unendlichkeitsschleife.webp",
+      "hinweis": "BtMM-Grafik Unendlichkeitsschleife"
+    },
+    {
+      "datei": "public/images/editorial/app-aufgaben.webp",
+      "hinweis": "Screenshot BtMM-App Aufgaben"
+    },
+    {
+      "datei": "public/images/editorial/app-dashboard-sidebar.webp",
+      "hinweis": "Screenshot BtMM-App Dashboard"
+    },
+    {
+      "datei": "public/images/editorial/app-entscheidungen.webp",
+      "hinweis": "Screenshot BtMM-App Entscheidungen"
+    },
+    {
+      "datei": "public/images/editorial/app-wissen.webp",
+      "hinweis": "Screenshot BtMM-App Wissen"
+    },
+    {
+      "datei": "public/images/editorial/freiburg-schlossberg.jpg",
+      "hinweis": "Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten"
+    },
+    {
+      "datei": "public/images/editorial/wald-licht.jpg",
+      "hinweis": "Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf)"
+    },
+    {
+      "datei": "public/images/editorial/schwarzwald.jpg",
+      "hinweis": "Stockfoto Schwarzwaldtal (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/markt.jpg",
+      "hinweis": "Stockfoto Marktstand (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/gemeinsam-essen.jpg",
+      "hinweis": "Stockfoto gemeinsames Essen (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/huehner-versorgen.jpg",
+      "hinweis": "Stockfoto Hof/Hühner (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/runde-am-tisch.jpg",
+      "hinweis": "Stockfoto Besprechung am Tisch (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/unterlagen.jpg",
+      "hinweis": "Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv"
+    },
+    {
+      "datei": "public/images/editorial/werkstatt.jpg",
+      "hinweis": "Stockfoto Werkstatt (freie Lizenz)"
     }
   ],
   "fotos": [

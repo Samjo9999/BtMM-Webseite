@@ -1,7 +1,7 @@
 {
-  "skip": "Zum Inhalt springen",
+  "skip": "跳到正文",
   "topBar": {
-    "status": "Genossenschaft im Aufbau · noch nicht gegründet · Start in Freiburg, Ziel weltweit",
+    "status": "合作社筹建中 · 尚未成立 · 始于 Freiburg，面向全球",
     "ariaWeitere": "Weitere Seiten"
   },
   "brand": {
@@ -14,25 +14,25 @@
     "ariaMain": "Hauptnavigation",
     "ariaMenu": "Menü",
     "menuSummary": "Menü",
-    "start": "Start",
-    "idee": "Idee",
-    "soFunktioniertEs": "So funktioniert es",
-    "gemeinschaft": "Gemeinschaft",
-    "derWeg": "Der Weg",
-    "mitmachen": "Mitmachen",
-    "ehrlichGesagt": "Ehrlich gesagt",
-    "app": "App",
-    "shop": "Shop",
-    "ueberSamjo": "Über Samjo",
-    "dokumente": "Dokumente",
-    "lernpfad": "Lernpfad",
-    "rechner": "Rechner",
-    "btmmKi": "BtMM-KI",
-    "impressum": "Impressum"
+    "start": "首页",
+    "idee": "理念",
+    "soFunktioniertEs": "如何运作",
+    "gemeinschaft": "共同体",
+    "derWeg": "路径",
+    "mitmachen": "参与",
+    "ehrlichGesagt": "坦诚说明",
+    "app": "应用",
+    "shop": "商店",
+    "ueberSamjo": "关于 Samjo",
+    "dokumente": "文件",
+    "lernpfad": "学习路径",
+    "rechner": "计算器",
+    "btmmKi": "BtMM 智能助手",
+    "impressum": "法律信息"
   },
   "cta": {
-    "kennenlernen": "Kennenlernen",
-    "menue": "Menü",
+    "kennenlernen": "认识我们",
+    "menue": "菜单",
     "offenAbend": "Zum offenen Abend",
     "offenAbendSubject": "Offener Abend",
     "terminAnfragen": "Termin anfragen",
@@ -43,31 +43,31 @@
     "zugangscodeSubject": "Zugangscode für die App"
   },
   "aria": {
-    "weitereSeiten": "Weitere Seiten",
-    "zurStartseite": "BtMM, zur Startseite",
-    "hauptnavigation": "Hauptnavigation",
-    "menue": "Menü",
-    "seiten": "Seiten",
-    "kontakt": "Kontakt und mehr"
+    "weitereSeiten": "更多页面",
+    "zurStartseite": "BtMM，回到首页",
+    "hauptnavigation": "主导航",
+    "menue": "菜单",
+    "seiten": "页面",
+    "kontakt": "联系与更多"
   },
   "contact": {
     "email": "office@b-t-m-m.com",
-    "mailOr": "Oder schreib direkt an",
-    "fragenAnKi": "Fragen an die BtMM-KI",
+    "mailOr": "或直接写信至",
+    "fragenAnKi": "向 BtMM 智能助手提问",
     "lernpfadVideos": "Lernpfad mit Videos",
     "loginApp": "Login zur BtMM-App",
     "impressumDatenschutz": "Impressum und Datenschutz"
   },
   "footer": {
-    "disclaimer": "BtMM – Back to Meaning Maximization ist eine geplante eingetragene Genossenschaft. Sie ist noch nicht gegründet. Alle Angaben sind Entwürfe und Modellrechnungen, keine Rechts- oder Steuerberatung.",
+    "disclaimer": "BtMM – Back to Meaning Maximization 是计划中的注册合作社，尚未成立。所有内容均为草案与模型测算，不构成法律或税务建议。",
     "ariaSeiten": "Seiten",
     "ariaKontakt": "Kontakt und mehr",
     "dieIdee": "Die Idee",
     "dieApp": "Die App",
-    "lernpfad": "Lernpfad mit Videos",
-    "btmmKi": "Fragen an die BtMM-KI",
-    "appLogin": "Login zur BtMM-App",
-    "fine": "Stand Dezember 2026 · Zahlen aus dem BtMM-Rechner, realistisches Szenario, gerundet · Fotos: Unsplash und Pexels (freie Lizenz), Freiburg-Foto von Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), App-Bildschirme und Logo: BtMM",
+    "lernpfad": "含视频的学习路径",
+    "btmmKi": "向 BtMM 智能助手提问",
+    "appLogin": "登录 BtMM 应用",
+    "fine": "截至 2026 年 12 月 · 数据来自 BtMM 计算器，现实情景，已取整 · 照片：Unsplash 与 Pexels（自由许可），Freiburg 照片：Ozkantarik（Wikimedia Commons，CC BY-SA 4.0），应用截图与标志：BtMM",
     "links": {
       "idee": "Die Idee",
       "soFunktioniertEs": "So funktioniert es",
@@ -81,35 +81,35 @@
       "dokumente": "Dokumente"
     }
   },
-  "tocAria": "Auf dieser Seite",
-  "weiter": "Weiter",
+  "tocAria": "本页内容",
+  "weiter": "继续",
   "images": {
     "logo": "/images/editorial/btmm-logo.webp",
     "logoHell": "/images/editorial/btmm-logo-hell.webp",
-    "logoAlt": "BtMM-Logo"
+    "logoAlt": "BtMM 标志"
   },
   "ki": {
-    "label": "BtMM-KI",
-    "titel": "Fragen zu BtMM stellen",
-    "lead": "Die BtMM-KI kennt die öffentlichen Dokumente und Seiten. Sie antwortet kurz, faktentreu und in deiner Sprache – ohne Fantasiezahlen.",
-    "begruessung": "Hallo. Frag mich alles rund um BtMM: Idee, Mitmachen, Geld, Gemeinschaft oder offene Punkte.",
-    "frageLabel": "Deine Frage",
-    "placeholder": "z. B. Was ist ein BtMM-Coin?",
-    "senden": "Fragen",
-    "warten": "Einen Moment …",
-    "du": "Du",
-    "bot": "BtMM-KI",
-    "hinweis": "Keine Beratung. Antworten können Fehler enthalten. Bei Unklarheit verweist die KI auf Dokumente und Seiten. Pro Besuch begrenzt.",
-    "statusAus": "Die BtMM-KI ist hier gerade nicht verfügbar. Schau in die Dokumente oder schreib an office@b-t-m-m.com.",
-    "statusLimit": "Du hast fürs Erste genug Fragen gestellt. Schau gern später wieder vorbei oder lies in den Dokumenten weiter.",
-    "statusDeckel": "Heute ist das Kontingent der BtMM-KI ausgeschöpft. Bitte morgen noch einmal versuchen oder die Dokumente lesen.",
-    "statusZuLang": "Die Frage ist zu lang. Bitte kürze sie auf höchstens 600 Zeichen.",
-    "statusSensibel": "Dazu kann ich nichts sagen. Frag gern etwas anderes zu BtMM.",
-    "statusEnde": "Für dieses Gespräch reichen die Runden. Lies weiter auf den Seiten oder in den Dokumenten.",
-    "statusUngueltig": "Die Anfrage war ungültig. Bitte formuliere die Frage neu.",
-    "statusFehler": "Gerade gab es ein technisches Problem. Bitte versuch es gleich noch einmal."
+    "label": "BtMM 智能助手",
+    "titel": "就 BtMM 提问",
+    "lead": "BtMM 智能助手了解公开文件与页面。它以你的语言简短、如实作答——不编造数字。",
+    "begruessung": "你好。关于 BtMM 的任何问题都可以问我：理念、参与、金钱、共同体或未决事项。",
+    "frageLabel": "你的问题",
+    "placeholder": "例如：什么是 BtMM coin？",
+    "senden": "提问",
+    "warten": "请稍候 …",
+    "du": "你",
+    "bot": "BtMM 智能助手",
+    "hinweis": "并非咨询建议。回答可能有误。如有不清，助手会指向文件与页面。每位访客有限额。",
+    "statusAus": "此处暂时无法使用 BtMM 智能助手。请查看文件或写信至 office@b-t-m-m.com。",
+    "statusLimit": "你目前提问已够多。请稍后再来，或继续阅读文件。",
+    "statusDeckel": "今日 BtMM 智能助手额度已用完。请明天再试，或阅读文件。",
+    "statusZuLang": "问题过长。请缩短至最多 600 个字符。",
+    "statusSensibel": "我无法回答这一点。请换一个关于 BtMM 的问题。",
+    "statusEnde": "本次对话到此为止。请继续浏览页面或文件。",
+    "statusUngueltig": "请求无效。请重新表述问题。",
+    "statusFehler": "出现技术问题。请稍后再试。"
   },
   "next": {
-    "weiter": "Weiter"
+    "weiter": "继续"
   }
 }

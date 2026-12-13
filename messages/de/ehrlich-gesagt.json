@@ -1,7 +1,7 @@
 {
   "meta": {
     "titel": "Ehrlich gesagt – BtMM",
-    "beschreibung": "Was BtMM nicht verspricht: offene Rechtsfragen, Risiken und häufige Fragen zu Haftung, Anteil, Kündigung, Coin, Lohn, Rente, Grundsicherung und Mitmachen."
+    "beschreibung": "Was BtMM nicht verspricht: offene Rechtsfragen, Risiken und häufige Fragen zu Haftung, Anteil, Kündigung, Coin, Lohn, Rente und Mitmachen."
   },
   "hero": {
     "label": "Ehrlich gesagt",
@@ -124,8 +124,8 @@
         "a": "Am Anfang nicht. Alle bleiben selbstständig. Angestellt wird erst in einem Gemeinschaftsbetrieb der Genossenschaft, zum gleichen Lohn für jede Stunde."
       },
       {
-        "q": "Ich bekomme Grundsicherung. Kann ich mitmachen?",
-        "a": "Ja, niemand muss dafür das System verlassen. Oft ist eine Teilzeitstelle im Gemeinschaftsbetrieb besser als ein kleiner Nebenverdienst. Sprich vor dem ersten Euro mit dem Jobcenter."
+        "q": "Ich bekomme staatliche Hilfe zum Lebensunterhalt. Kann ich mitmachen?",
+        "a": "Ja, niemand muss dafür das System verlassen. Oft ist eine Teilzeitstelle im Gemeinschaftsbetrieb besser als ein kleiner Nebenverdienst. Sprich vor dem ersten Euro mit dem zuständige Behörde."
       },
       {
         "q": "Ich verdiene gut. Lohnt sich das für mich?",

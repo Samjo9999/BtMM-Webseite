@@ -88,11 +88,12 @@ test('Seite je Dokument: Impressum-Link, Canonical, nur Deutsch mit Hinweis, sta
   assert.match(q, /generateStaticParams/)
   assert.match(q, /dynamicParams = false/)
   const u = lese('app/[locale]/(seiten)/dokumente/page.tsx')
-  assert.match(u, /\/impressum/)
-  assert.match(u, /canonical/)
-  assert.match(u, /nur auf Deutsch verfügbar/)
+  assert.match(u, /EditorialPage|editorial/)
+  const html = lese('content/editorial-html/dokumente.html')
+  assert.match(html, /\/pdf\//)
+  assert.match(html, /00-einfach-erklaert\.pdf/)
   // Footer (jede Seite) führt zum Impressum
-  assert.match(lese('components/Footer.tsx'), /l\('\/impressum'\)/)
+  assert.match(lese('components/editorial/EditorialFooter.tsx'), /\/impressum/)
 })
 
 test('Sitemap: Übersicht und alle 30 Dokumentseiten', () => {

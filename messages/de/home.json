@@ -272,5 +272,11 @@
     "offen_text": "Die Angaben sind Arbeits- und Satzungsentwürfe. Rechtliche Prüfung, tragfähige Finanzierung und praktische Erprobung stehen vor verbindlichen Zusagen.",
     "link_wissen": "Die Themen verständlich nachlesen",
     "link_geldfluss": "Zum Geldfluss"
+  },
+  "stats": {
+    "titel": "BtMM in Zahlen",
+    "gruendungsmitglieder": "Gründungsmitglieder",
+    "gruendungsmitglieder_ziel": "rund 13",
+    "aktive_zellen": "Aktive Zellen"
   }
 }
