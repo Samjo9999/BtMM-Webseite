@@ -57,6 +57,7 @@ export default async function HomePage({ params: { locale } }: { params: { local
           />
           <p className="klar-dach">{BRAND_LONG} · {t('start.dach')}</p>
           <h1>{t('start.h1')}</h1>
+          <p className="klar-unterzeile">{t('start.unterzeile')}</p>
           <div className="klar-fakten" aria-label={t('start.fakten_label')}>
             <span className="klar-fakt">{t('start.fakt1')}</span>
             <span className="klar-fakt">{t('start.fakt2')}</span>

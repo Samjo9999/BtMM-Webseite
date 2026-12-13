@@ -485,8 +485,13 @@ main#inhalt:focus { outline: none; }
 .btmm-klar .klar-logo { width: clamp(96px, 14vh, 140px) !important; height: auto !important; margin: 0 0 1.25rem; }
 .btmm-klar .klar-dach { font-size: .85rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #f2eee8; }
 .btmm-klar .klar-hero h1 {
-  font-family: var(--font-garamond); font-size: clamp(1.85rem, 4.2vw, 3.1rem); line-height: 1.15;
-  margin: .6rem 0 .8rem; color: #fff !important; text-shadow: 0 1px 10px rgba(0,0,0,.35);
+  font-family: var(--font-garamond); font-size: clamp(2.5rem, 6vw, 4.4rem); line-height: 1.05;
+  margin: .6rem 0 .55rem; color: #fff !important; text-shadow: 0 1px 10px rgba(0,0,0,.35);
+}
+.btmm-klar .klar-unterzeile {
+  font-size: clamp(1.05rem, 2.2vw, 1.25rem); line-height: 1.4; font-weight: 600;
+  max-width: 36em; margin: 0 0 .85rem; color: #fff;
+  text-shadow: 0 1px 8px rgba(0,0,0,.3);
 }
 .btmm-klar .klar-slogan { font-family: var(--font-garamond); font-style: italic; font-size: clamp(1.15rem, 2.2vw, 1.45rem); line-height: 1.35; margin-bottom: .75rem; }
 .btmm-klar .klar-fakten {

@@ -17,6 +17,7 @@ test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
   const hero = start.slice(start.indexOf('1. HERO'), start.indexOf('LernVideoBlock nr={1}'))
   assert.match(hero, /t\('start\.dach'\)/)
   assert.match(hero, /<h1[^>]*>[\s\S]*?t\('start\.h1'\)[\s\S]*?<\/h1>/)
+  assert.match(hero, /t\('start\.unterzeile'\)/)
   assert.match(hero, /t\('hero\.slogan'\)/)
   assert.match(hero, /t\('start\.satz'\)/)
   assert.match(hero, /t\('start\.fuerwen'\)/)
@@ -26,7 +27,8 @@ test('Hero beantwortet: Was ist das? Für wen ist das?', () => {
   assert.match(hero, /t\('start\.haltung'\)/)
   const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8')).start
   assert.equal(de.dach, 'Genossenschaft im Aufbau')
-  assert.equal(de.h1, 'Gemeinsam sparen und fair arbeiten – als Genossenschaft ab 3 Leuten in Freiburg')
+  assert.equal(de.h1, 'Wirtschaften auf Augenhöhe')
+  assert.equal(de.unterzeile, 'Gemeinsam sparen und fair arbeiten – als Genossenschaft ab 3 Leuten in Freiburg')
   assert.match(de.satz, /^Wir teilen Miete und Räume, Einkauf, Auto und Werkzeug/)
   assert.doesNotMatch(de.satz, /achtsam statt kopflos/)
   assert.match(de.fuerwen, /^Für alle, die/)
