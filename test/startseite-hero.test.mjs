@@ -19,6 +19,10 @@ test('Hero-Slogan Wirtschaften auf Augenhöhe im Editorial-Inhalt und messages',
   assert.doesNotMatch(indexHtml, /tuer\/index\.html/)
   const de = JSON.parse(readFileSync(join(root, 'messages/de/home.json'), 'utf8'))
   assert.equal(de.hero.sloganH1, 'Wirtschaften auf Augenhöhe')
+  assert.equal(de.meta.titel, 'BtMM – Wirtschaften auf Augenhöhe')
+  assert.equal(de.hero.sloganEm, 'Back to Meaning Maximization')
+  assert.doesNotMatch(indexHtml, /Die Wirtschaft der Zukunft/)
+  assert.doesNotMatch(indexHtml, /Wirtschaften auf Augenhöhe: wie ein Ökosystem/)
   if (de.start) assert.equal(de.start.h1, 'Wirtschaften auf Augenhöhe')
 })
 
