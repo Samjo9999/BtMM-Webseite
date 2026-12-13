@@ -4,7 +4,7 @@
     "description": "BtMM正在筹备成立合作社，并规划本地社区。首个地点：Freiburg im Breisgau。"
   },
   "hero": {
-    "titel": "细胞",
+    "titel": "本地小组",
     "untertitel": "正在筹备成立的计划中的本地社区——一套共同的系统，以分散方式组织。",
     "bild_alt": "邻居们围着一张圆木桌一起做计划"
   },
@@ -14,24 +14,24 @@
     "standort_wert": "Freiburg im Breisgau",
     "standort_label": "正在建设的第一个地点",
     "keim_wert": "从3人起",
-    "keim_label": "任何地方都可以长出新的萌芽"
+    "keim_label": "任何地方都可以成立新的启动小组"
   },
   "freiburg": {
     "titel": "Freiburg im Breisgau（创始地点）",
     "ort": "Freiburg im Breisgau，德国",
     "status": "筹备中",
-    "text": "我们正在寻找大约13名创始成员。一旦至少有三名成员，将尽快成立合作社（§ 4 GenG）。",
+    "text": "从三人起启动第一个本地小组（成立合作社的法定最低人数，§ 4 GenG）。完整小组目标约 13 名创始成员。一旦至少有三人，就会尽快成立。",
     "fachbereiche_label": "领域",
     "fachbereiche": "向所有领域开放"
   },
   "zellenliste": {
-    "neue_zelle_titel": "在你所在的地方建立新细胞",
-    "neue_zelle_text": "你不住在Freiburg？请联系我们。只要一个地方有三个人聚在一起，就可以在那里长出自己的萌芽，之后成为同一家合作社的细胞。",
+    "neue_zelle_titel": "在你所在地的新本地小组",
+    "neue_zelle_text": "不住在弗莱堡？联系我们。一旦某地有三人聚到一起，就可以在那里形成启动小组，随后形成同一合作社的本地小组。",
     "neue_zelle_button": "参与"
   },
   "info": {
-    "titel": "细胞如何运作？",
-    "text1": "细胞应当是BtMM成员的本地社区：大家一起工作，共享资源并交换服务。以分散方式组织，但通过共同的价值观和系统相连。",
-    "text2": "细胞向所有职业和领域开放。关键在于：人们为更公正的经济而共同努力。"
+    "titel": "本地小组如何运作？",
+    "text1": "本地小组应是现场 BtMM 成员的共同体，一起工作、共享资源并交换服务。去中心化组织——但由共同价值观与系统相连。",
+    "text2": "本地小组对所有职业开放。关键是：人们为更公平的经济一起工作。"
   }
 }

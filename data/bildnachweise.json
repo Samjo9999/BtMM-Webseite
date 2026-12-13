@@ -1,5 +1,5 @@
 {
-  "stand": "05.12.2026",
+  "stand": "12.12.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -97,6 +97,14 @@
     {
       "datei": "public/images/app/aufgaben.webp",
       "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/arbeitskreis-neu.jpg",
+      "hinweis": "Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite"
+    },
+    {
+      "datei": "public/images/arbeitskreis-neu.webp",
+      "hinweis": "Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite"
     }
   ],
   "fotos": [
@@ -184,7 +192,7 @@
         "public/images/oekosystem-wald.jpg",
         "public/images/oekosystem-wald.webp"
       ],
-      "verwendung": "Kopfbild: Startseite (und „Für dich“: Ruhestand)",
+      "verwendung": "Kopfbild: „Für dich“ Ruhestand (früher Startseite)",
       "fotograf": "Peter Herrmann",
       "quelle": "https://unsplash.com/photos/a-lush-green-hillside-covered-in-lots-of-trees-0xlHdDTo0SY",
       "lizenz": "Unsplash-Lizenz",

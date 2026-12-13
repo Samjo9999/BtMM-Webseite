@@ -39,7 +39,12 @@ export default async function ZellenPage({ params: { locale } }: P) {
         position: 'relative',
         overflow: 'hidden',
         background: '#1a1505',
-        padding: '5rem 1.5rem 4rem', textAlign: 'center',
+        padding: '0 1.5rem 1.75rem',
+        minHeight: 'clamp(18rem, 42vh, 28rem)',
+        display: 'flex',
+        alignItems: 'flex-end',
+        justifyContent: 'center',
+        textAlign: 'center',
       }}>
         <Image
           src={HERO_BILD}
@@ -52,7 +57,7 @@ export default async function ZellenPage({ params: { locale } }: P) {
           src={HERO_BILD}
           alt={t('hero.bild_alt')}
         />
-        <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
+        <div className="hero-text" style={{ maxWidth: 680, width: '100%', position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <h1 style={{
               fontFamily: 'var(--font-garamond)',

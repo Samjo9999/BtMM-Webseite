@@ -12,7 +12,7 @@ export function generateMetadata({ params }: P): Metadata {
   return seitenMeta('wasDuSparst', params.locale, seiteMetaText(params.locale, 'wasDuSparst'))
 }
 
-// Zahlen: ANGEBOT.md (26.10.2026), Rechner 09 v2.13.0, realistisches Szenario
+// Zahlen: ANGEBOT.md (26.10.2026), Rechner 09 v2.14.2, realistisches Szenario
 const BEISPIELE = [
   { leute: '3 Leute', betrag: 'rund 240 €', text: 'gemeinsam einkaufen, Auto, Raum und Werkzeug teilen' },
   { leute: '5 Leute', betrag: 'rund 290 €', text: 'gleiches Teilen, mehr Köpfe' },

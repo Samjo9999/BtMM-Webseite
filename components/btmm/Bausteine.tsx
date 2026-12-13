@@ -82,7 +82,7 @@ export function Rechnung({ children }: { children?: ReactNode }) {
   return (
     <div className="btmm-hinweis btmm-hinweis--rechnung">
       <strong>Rechnung, keine Zusage:</strong>{' '}
-      {children ?? 'Die Zahlen stammen aus dem BtMM-Rechner (v2.13.0, realistisches Szenario). Was du wirklich sparst, hängt von deinen Ausgaben ab.'}
+      {children ?? 'Die Zahlen stammen aus dem BtMM-Rechner (v2.14.2, realistisches Szenario). Was du wirklich sparst, hängt von deinen Ausgaben ab.'}
     </div>
   )
 }

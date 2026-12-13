@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 05.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 12.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -48,7 +48,7 @@ Verwendung und Bearbeitung:
 - social-tag06: Social-Bild tag06, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2024. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag08: Social-Bild tag08, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 28.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag09: Social-Bild tag09, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 08.12.2020. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- oekosystem-wald: Kopfbild: Startseite (und „Für dich“: Ruhestand). Veröffentlicht auf Unsplash am 23.11.2024. Zuschnitt auf 1600×900, komprimiert.
+- oekosystem-wald: Kopfbild: „Für dich“ Ruhestand (früher Startseite). Veröffentlicht auf Unsplash am 23.11.2024. Zuschnitt auf 1600×900, komprimiert.
 - social-tag01: Social-Bild tag01, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 29.03.2021. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
 - social-tag03: Social-Bild tag03, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2025. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
 - social-tag07: Social-Bild tag07, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 19.06.2021. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
@@ -155,3 +155,5 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/app/entscheidungen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 | `public/images/app/wissen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 | `public/images/app/aufgaben.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
+| `public/images/arbeitskreis-neu.jpg` | Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite |
+| `public/images/arbeitskreis-neu.webp` | Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite |

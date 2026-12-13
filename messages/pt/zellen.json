@@ -4,7 +4,7 @@
     "description": "A BtMM planeia comunidades locais e está em preparação para fundar a cooperativa. Primeiro local: Freiburg im Breisgau."
   },
   "hero": {
-    "titel": "Células",
+    "titel": "Grupos locais",
     "untertitel": "Comunidades locais planeadas, em preparação para a fundação – um sistema comum, organizado de forma descentralizada.",
     "bild_alt": "Vizinhos planeiam juntos numa mesa redonda de madeira"
   },
@@ -14,24 +14,24 @@
     "standort_wert": "Freiburg im Breisgau",
     "standort_label": "Primeiro local em constituição",
     "keim_wert": "A partir de 3 pessoas",
-    "keim_label": "um novo germe pode nascer em qualquer lugar"
+    "keim_label": "um novo grupo inicial pode surgir em qualquer lugar"
   },
   "freiburg": {
     "titel": "Freiburg im Breisgau (local de fundação)",
     "ort": "Freiburg im Breisgau, Alemanha",
     "status": "Em preparação",
-    "text": "Procuramos cerca de 13 membros fundadores. A cooperativa será fundada o mais depressa possível, assim que houver pelo menos três membros (§ 4 GenG).",
+    "text": "A partir de três pessoas começa o primeiro grupo local (mínimo legal para fundar uma cooperativa, § 4 GenG). Tamanho-alvo de um grupo completo: cerca de 13 membros fundadores. A fundação ocorre assim que possível quando houver pelo menos três.",
     "fachbereiche_label": "Áreas",
     "fachbereiche": "Aberta a todas as áreas"
   },
   "zellenliste": {
-    "neue_zelle_titel": "Uma nova célula no teu lugar",
-    "neue_zelle_text": "Não vives em Freiburg? Contacta-nos. Assim que três pessoas se juntarem num mesmo lugar, pode nascer ali um germe próprio e, mais tarde, uma célula da mesma cooperativa.",
+    "neue_zelle_titel": "Novo grupo local no teu lugar",
+    "neue_zelle_text": "Não vives em Freiburg? Contacta-nos. Assim que três pessoas se reunirem num lugar, pode nascer ali um grupo inicial e depois um grupo local da mesma cooperativa.",
     "neue_zelle_button": "Participar"
   },
   "info": {
-    "titel": "Como funcionam as células?",
-    "text1": "Uma célula deve ser uma comunidade local de membros da BtMM que trabalham em conjunto, partilham recursos e trocam serviços. Organizada de forma descentralizada — mas ligada por valores e sistemas comuns.",
-    "text2": "As células estão abertas a todas as profissões e áreas. O que conta: as pessoas trabalham em conjunto por uma economia mais justa."
+    "titel": "Como funcionam os grupos locais?",
+    "text1": "Um grupo local deve ser uma comunidade de membros BtMM no terreno que trabalham em conjunto, partilham recursos e trocam serviços. Organizado de forma descentralizada — mas ligado por valores e sistemas comuns.",
+    "text2": "Os grupos locais estão abertos a todas as profissões. O que conta: trabalhar em conjunto por uma economia mais justa."
   }
 }
