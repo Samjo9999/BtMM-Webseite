@@ -28,10 +28,12 @@ const nextConfig = {
         { source, destination: `/pdf/${slug}.pdf`, permanent: false }
       ))
     )
-    // So funktioniert's ist im Lernpfad aufgegangen (4.12.2026).
+    // So funktioniert's und der frühere Lernpfad führen auf „Einfach erklärt“.
     const lernpfad = [
-      { source: '/so-funktionierts', destination: '/de/lernpfad', permanent: false },
-      { source: '/:locale/so-funktionierts', destination: '/:locale/lernpfad', permanent: false },
+      { source: '/so-funktionierts', destination: '/de/einfach-erklaert', permanent: false },
+      { source: '/:locale/so-funktionierts', destination: '/:locale/einfach-erklaert', permanent: false },
+      { source: '/lernpfad', destination: '/de/einfach-erklaert', permanent: true },
+      { source: '/:locale/lernpfad', destination: '/:locale/einfach-erklaert', permanent: true },
     ]
     // Editorial-Fusion: alte Konzept-/FAQ-URLs → neue Seiten. /faq bleibt erreichbar (Redirect).
     const editorial = [

@@ -37,7 +37,7 @@ export function EditorialFooter() {
         </nav>
         <nav aria-label={t('aria.kontakt')}>
           <a href={`mailto:${KONTAKT_MAIL}`}>{KONTAKT_MAIL}</a>
-          <Link href={l('/lernpfad')}>{t('footer.lernpfad')}</Link>
+          <Link href={l('/einfach-erklaert')}>{t('footer.lernpfad')}</Link>
           <Link href={l('/btmm-ki')}>{t('footer.btmmKi')}</Link>
           <Link href={l('/rechner')}>{tc('nav.rechner')}</Link>
           <a href="https://app.b-t-m-m.com/" target="_blank" rel="noopener noreferrer">

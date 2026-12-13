@@ -17,7 +17,7 @@ export const EDITORIAL_TOP_NAV = [
 ] as const
 
 export const EDITORIAL_EXTRA_NAV = [
-  { href: '/lernpfad', key: 'lernpfad' },
+  { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
   { href: '/impressum', key: 'impressum' },

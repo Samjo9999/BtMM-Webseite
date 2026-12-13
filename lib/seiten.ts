@@ -130,11 +130,11 @@ export const SEITEN = {
     bereich: 'kern',
   },
   lernpfad: {
-    pfad: '/lernpfad',
-    titel: 'Lernpfad – BtMM in neun Schritten verstehen',
+    pfad: '/einfach-erklaert',
+    titel: 'Einfach erklärt – Das Konzept in kurzen Videos',
     beschreibung:
-      'Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet.',
-    kurz: 'Lernpfad',
+      'Das BtMM-Konzept in kurzen Videos: einundzwanzig Kapitel in der Reihenfolge des Vollkonzepts, jeweils mit Kernaussage. Die Kapitel-Videos sind in Produktion. BtMM ist noch nicht gegründet.',
+    kurz: 'Einfach erklärt',
     bereich: 'wissen',
   },
   rechner: {

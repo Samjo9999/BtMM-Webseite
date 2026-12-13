@@ -5,7 +5,7 @@
     "koerperarbeit": "Body Work",
     "angebote": "Offerings",
     "mitmachen": "Join",
-    "lernpfad": "Learning path",
+    "lernpfad": "Simply explained",
     "ueberSamjo": "About Samjo",
     "rechner": "Calculators",
     "app": "App",
@@ -147,8 +147,8 @@
       "beschreibung": "Samjo, initiator of Back to Meaning Maximization: grew up on the Happy Farm at the edge of the Black Forest, craftsman, open about his diagnosis. How the idea for BtMM came about."
     },
     "lernpfad": {
-      "kurz": "Learning path",
-      "beschreibung": "Nine short videos with examples: sharing, founding, equal hourly pay, surplus, coins, deciding together, consequences and absence. BtMM is not founded yet."
+      "kurz": "Simply explained",
+      "beschreibung": "The BtMM concept in short videos: twenty-one chapters in the order of the full concept, each with its core idea. The chapter videos are in production. BtMM has not been founded yet."
     },
     "rechner": {
       "kurz": "Calculators",
@@ -181,8 +181,8 @@
       "unterzeile": "Guides on cooperatives, sharing and community. This section is growing."
     },
     "lernpfad": {
-      "titel": "Learning path",
-      "unterzeile": "In nine steps from the first sentence to the hardest rules"
+      "titel": "Simply explained",
+      "unterzeile": "The concept in short videos"
     },
     "ueberSamjo": {
       "titel": "About Samjo",

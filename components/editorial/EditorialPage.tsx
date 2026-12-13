@@ -11,7 +11,7 @@ import {
 type Props = { params: { locale: string }; page: string; seitenKey?: Parameters<typeof seitenMeta>[0] }
 
 export function editorialMetadata(page: string, locale: string, seitenKey?: Parameters<typeof seitenMeta>[0]): Metadata {
-  const meta = loadEditorialMeta(page)
+  const meta = loadEditorialMeta(page, locale)
   if (seitenKey) {
     return seitenMeta(seitenKey, locale, { titel: meta.titel, beschreibung: meta.beschreibung })
   }

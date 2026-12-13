@@ -5,7 +5,7 @@
     "koerperarbeit": "ボディワーク",
     "angebote": "サービス",
     "mitmachen": "参加する",
-    "lernpfad": "学びの道",
+    "lernpfad": "わかりやすく",
     "ueberSamjo": "Samjoについて",
     "rechner": "計算ツール",
     "app": "アプリ",
@@ -147,8 +147,8 @@
       "beschreibung": "Samjo、Back to Meaning Maximization の発起人：黒い森のふもとの Happy Farm で育った職人で、自分の診断についても率直に語ります。BtMMのアイデアが生まれた経緯。"
     },
     "lernpfad": {
-      "kurz": "学びの道",
-      "beschreibung": "例つきの短い動画9本：共有、設立、同じ時給、余剰、コイン、共に決めること、結果、働けないとき。BtMMはまだ設立されていません。"
+      "kurz": "わかりやすく",
+      "beschreibung": "短い動画で見る BtMM の構想。全構想の順に二十一章、それぞれに核となる一文。章の動画は制作中です。BtMM はまだ設立されていません。"
     },
     "rechner": {
       "kurz": "計算ツール",
@@ -181,8 +181,8 @@
       "unterzeile": "協同組合、共有、コミュニティについてのガイド。このコーナーは増えていきます。"
     },
     "lernpfad": {
-      "titel": "学びの道",
-      "unterzeile": "最初のひと言から最も難しいルールまで、9つのステップで"
+      "titel": "わかりやすく",
+      "unterzeile": "短い動画で見る構想"
     },
     "ueberSamjo": {
       "titel": "Samjoについて",

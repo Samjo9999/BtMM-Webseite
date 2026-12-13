@@ -20,7 +20,7 @@ export function LernVideoBlock({ nr, locale, ohneWeiter = false }: { nr: number;
   const s = STATIONEN[nr - 1]
   const de = locale === 'de'
   const naechste = STATIONEN[nr]
-  const pfad = `/${locale}/lernpfad`
+  const pfad = `/${locale}/einfach-erklaert`
   return (
     <section className="btmm-lernblock" aria-labelledby={`lernvideo-${nr}`}>
       <p className="lb-dach">{lernvideoText(locale, 'dach', { nr, n: STATIONEN.length })}</p>
@@ -28,9 +28,9 @@ export function LernVideoBlock({ nr, locale, ohneWeiter = false }: { nr: number;
       {de && <p className="lb-satz">{s.satz}</p>}
       <LernVideo nr={nr} locale={locale} />
       <p className="lb-wege">
-        <Link href={`${pfad}#station-${nr}`}>{lernvideoText(locale, 'beispiel')}</Link>
+        <Link href={pfad}>{lernvideoText(locale, 'beispiel')}</Link>
         {!ohneWeiter && (naechste
-          ? <Link href={`${pfad}#station-${nr + 1}`}>{de ? `Weiter: ${naechste.titel}` : lernvideoText(locale, 'weiter')}</Link>
+          ? <Link href={pfad}>{de ? `Weiter: ${naechste.titel}` : lernvideoText(locale, 'weiter')}</Link>
           : <Link href={pfad}>{lernvideoText(locale, 'alle')}</Link>)}
       </p>
     </section>

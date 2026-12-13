@@ -26,8 +26,10 @@ export function loadEditorialHtml(page: string, locale: Locale): string {
   return rewriteLocaleLinks(raw, locale)
 }
 
-export function loadEditorialMeta(page: string): { titel: string; beschreibung: string } {
-  const path = join(ROOT, `${page}.meta.json`)
+export function loadEditorialMeta(page: string, locale?: string): { titel: string; beschreibung: string } {
+  const localized = locale ? join(ROOT, locale, `${page}.meta.json`) : ''
+  const fallback = join(ROOT, `${page}.meta.json`)
+  const path = localized && existsSync(localized) ? localized : fallback
   if (!existsSync(path)) return { titel: 'BtMM', beschreibung: '' }
   return JSON.parse(readFileSync(path, 'utf8')) as { titel: string; beschreibung: string }
 }

@@ -42,7 +42,7 @@ export const TUER_KI_SEITEN = [
   '/dokumente',
   '/mitmachen',
   '/wissen',
-  '/lernpfad',
+  '/einfach-erklaert',
   '/was-du-sparst',
   '/konzept',
   '/konzept/wirtschaft',

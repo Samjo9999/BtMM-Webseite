@@ -5,7 +5,7 @@
     "koerperarbeit": "Trabalho Corporal",
     "angebote": "Ofertas",
     "mitmachen": "Participar",
-    "lernpfad": "Percurso",
+    "lernpfad": "Explicado com clareza",
     "ueberSamjo": "Sobre Samjo",
     "rechner": "Calculadoras",
     "app": "App",
@@ -147,8 +147,8 @@
       "beschreibung": "Samjo, idealizador do Back to Meaning Maximization: cresceu na Happy Farm junto à Floresta Negra, artesão, aberto sobre o seu diagnóstico. Como surgiu a ideia do BtMM."
     },
     "lernpfad": {
-      "kurz": "Trilha de aprendizagem",
-      "beschreibung": "Nove vídeos curtos com exemplos: partilhar, fundar, mesmo salário por hora, excedente, coins, decidir juntos, consequências e ausência. O BtMM ainda não foi fundado."
+      "kurz": "Explicado com clareza",
+      "beschreibung": "O conceito BtMM em vídeos curtos: vinte e um capítulos na ordem do conceito completo, cada um com a sua ideia central. Os vídeos de capítulo estão em produção. A BtMM ainda não foi fundada."
     },
     "rechner": {
       "kurz": "Calculadoras",
@@ -181,8 +181,8 @@
       "unterzeile": "Guias sobre cooperativa, partilha e comunidade. Esta seção está crescendo."
     },
     "lernpfad": {
-      "titel": "Trilha de aprendizagem",
-      "unterzeile": "Em nove passos, da primeira frase às regras mais difíceis"
+      "titel": "Explicado com clareza",
+      "unterzeile": "O conceito em vídeos curtos"
     },
     "ueberSamjo": {
       "titel": "Sobre Samjo",
