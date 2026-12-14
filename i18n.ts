@@ -53,11 +53,14 @@ export default getRequestConfig(async ({ requestLocale }) => {
   // Interessenliste: alle Sprachen in einer Datei (messages/interesse.json), Fallback Englisch
   const interesseAlle = (await import('./messages/interesse.json')).default as Record<string, Record<string, string>>
   const interesse = interesseAlle[locale] ?? interesseAlle.en
+  // Vormerken und Shop-Warteliste: vorerst nur Deutsch, Fallback Deutsch
+  const vormerkenAlle = (await import('./messages/vormerken.json')).default as Record<string, Record<string, string>>
+  const vormerken = vormerkenAlle[locale] ?? vormerkenAlle.de
 
   return {
     locale,
     messages: {
-      common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, zellen, rechner, heroBilder,
+      common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, vormerken, zellen, rechner, heroBilder,
       editorial, idee, 'so-funktioniert-es': soFunktioniertEs, gemeinschaft, 'der-weg': derWeg,
       mitmachen, 'ehrlich-gesagt': ehrlichGesagt, shop, 'ueber-samjo': ueberSamjo, dokumenteSeite,
     },

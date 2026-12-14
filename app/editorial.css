@@ -353,3 +353,21 @@ footer.ed-footer .ed-fine{grid-column:1/-1;border-top:1px solid var(--line);padd
 .ed-wrap.ed-form{max-width:40rem;padding-bottom:var(--band)}
 @media(max-width:599px){.ed-wrap.ed-form{padding-inline:var(--gut)}}
 .ed-wrap.ed-form .ed-btn{margin-top:8px}
+
+/* Vormerken und Shop-Warteliste (Papier und Tinte) */
+.vm-form{display:flex;flex-direction:column;gap:20px;margin-top:32px;max-width:46em}
+.vm-felder{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:20px;min-width:0}
+.vm-raster{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.vm-form label{display:block;font-weight:500;margin-bottom:6px}
+.vm-form input[type=email],.vm-form input[type=text]{width:100%;padding:12px 14px;border:1px solid var(--ink);border-radius:0;background:var(--paper);color:var(--ink);font:inherit}
+.vm-art{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
+.vm-art label,.vm-check{display:flex;gap:10px;align-items:flex-start;font-weight:400;margin:0}
+.vm-art input,.vm-check input{margin-top:6px;accent-color:var(--ink)}
+.vm-hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+.vm-klein{font-size:15px;color:var(--soft);margin:0}
+.vm-klein a{text-decoration:underline}
+.vm-note{border-left:0;border-top:2px solid #9e57a4;border-bottom:2px solid #9e57a4;border-radius:0;padding:12px 0}
+.vm-fehler{display:flex;align-items:center;gap:8px;margin:0}
+.vm-senden{align-self:flex-start;cursor:pointer}
+.vm-senden:disabled{opacity:.55;cursor:not-allowed}
+.vm-danke{display:flex;gap:16px;margin-top:32px;border-top:2px solid #9e57a4;border-bottom:2px solid #9e57a4;padding:16px 0}

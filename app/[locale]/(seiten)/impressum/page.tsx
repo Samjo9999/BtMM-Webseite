@@ -392,6 +392,9 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                       längstens 7 Tage. Die Eintragung gilt erst, wenn Sie sie über den Link in der
                       Bestätigungsmail bestätigen. Die Bestätigungsmail enthält keine Werbung.
                     </p>
+                    <p id="vormerken">
+                      <strong>Vormerken und Shop-Warteliste:</strong> Du kannst dich zusätzlich unverbindlich vormerken (z. B. für eine Beteiligung oder einen Artikel) oder auf die Warteliste für unseren Shop setzen. Dafür nutzen wir deine E-Mail-Adresse, optional deinen Vornamen sowie Zeitpunkt und Fassung deiner Einwilligung, und zwar nur, um dich zu benachrichtigen, sobald die Genossenschaft eingetragen ist bzw. der Shop öffnet. Eine Vormerkung ist unverbindlich und begründet keine Zahlungspflicht. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), Widerruf jederzeit über den Abmeldelink oder per Mail. Nicht bestätigte Einträge löschen wir nach 7 Tagen. Alle anderen löschen wir nach Versand der Benachrichtigung, spätestens 12 Monate nach deinem Eintrag; wir fragen dich vorher, ob du weiter auf der Liste bleiben willst.
+                    </p>
                     <p>
                       Verantwortlicher ist bis zur Eintragung der Genossenschaft Johannes-Samuel Gartzke
                       (Kleingewerbe), {contact.adresse.strasse}, {contact.adresse.plz} {contact.adresse.ort},
