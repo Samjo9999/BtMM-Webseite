@@ -335,7 +335,10 @@ footer.ed-footer .ed-fine{grid-column:1/-1;border-top:1px solid var(--line);padd
 .ed-kapitel .ed-kapitel-text p{color:var(--soft);max-width:40em}
 .ed-video-platz{margin:0;aspect-ratio:16/9;min-height:148px;border:1px solid var(--line);background:var(--paper2);display:flex;align-items:flex-end;padding:20px 22px}
 .ed-video-platz span{font:italic 18px/1.45 var(--serif);color:var(--soft);max-width:16em}
-@media(max-width:800px){.ed-kapitel>li{grid-template-columns:minmax(0,1fr);padding:32px 0}.ed-video-platz{max-width:520px}}
+.ed-video{margin:0;aspect-ratio:16/9;border:1px solid var(--line);background:var(--paper2)}
+.ed-video video{display:block;width:100%;height:100%;object-fit:contain;background:var(--paper2)}
+.ed-urheber{font-size:.95em}
+@media(max-width:800px){.ed-kapitel>li{grid-template-columns:minmax(0,1fr);padding:32px 0}.ed-video-platz,.ed-video{max-width:520px}}
 
 #urheberrecht{scroll-margin-top:96px}
 /* Urheberrecht: voller Hinweis und Fußzeile */

@@ -13,13 +13,28 @@ function h1Text(html) {
   return match ? match[1].replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim() : ''
 }
 
-test('Einfach erklärt folgt den 21 Konzept-Kapiteln und bindet keine alten Videos ein', () => {
+test('Einfach erklärt zeigt die 22 Kapitelvideos mit Poster, ohne Download und mit Urhebervermerk', () => {
   const html = readFileSync(join(htmlRoot, 'einfach-erklaert.html'), 'utf8')
   assert.match(html, /<h1>Einfach <em>erklärt<\/em><\/h1>/)
   assert.match(html, /Das Konzept in kurzen Videos/)
-  assert.equal((html.match(/id="kapitel-\d+"/g) || []).length, 21)
-  assert.equal((html.match(/Kurzes Kapitel-Video in Produktion/g) || []).length, 21)
-  assert.doesNotMatch(html, /<video|video\/lernpfad|LernVideo/)
+  assert.equal((html.match(/id="kapitel-\d+"/g) || []).length, 22)
+  assert.doesNotMatch(html, /Kurzes Kapitel-Video in Produktion/)
+  assert.doesNotMatch(html, /video\/lernpfad|LernVideo/)
+  const videos = html.match(/<video [^>]*>/g) || []
+  assert.equal(videos.length, 22)
+  for (const v of videos) {
+    assert.match(v, /preload="none"/)
+    assert.match(v, /controlsList="nodownload"/)
+    assert.match(v, /poster="\/video\/einfach-erklaert\/kapitel-\d{2}\.jpg"/)
+  }
+  assert.doesNotMatch(html, /<a [^>]*href="[^"]*\.mp4"/)
+  assert.doesNotMatch(html, /\sdownload[\s>=]/)
+  for (let n = 1; n <= 22; n++) {
+    const nn = String(n).padStart(2, '0')
+    assert.ok(existsSync(join(root, 'public/video/einfach-erklaert', 'kapitel-' + nn + '.mp4')), 'Video ' + nn)
+    assert.ok(existsSync(join(root, 'public/video/einfach-erklaert', 'kapitel-' + nn + '.jpg')), 'Poster ' + nn)
+  }
+  assert.match(html, /© 2026 Johannes-Samuel Gartzke \(BtMM – Back to Meaning Maximization\)\. Alle Rechte vorbehalten\. Ansehen und Teilen des Links erwünscht\. Vervielfältigung, Bearbeitung oder kommerzielle Nutzung nur mit schriftlicher Zustimmung\./)
   const nav = readFileSync(join(root, 'lib/editorial-nav.ts'), 'utf8')
   assert.match(nav, /href: '\/einfach-erklaert'/)
   const cfg = readFileSync(join(root, 'next.config.mjs'), 'utf8')
