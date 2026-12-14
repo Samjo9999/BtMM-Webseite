@@ -222,6 +222,22 @@ test('Texte: Tabuwoerter kommen nicht vor (eigene Pruefung dieser Dateien)', asy
   assert.doesNotMatch(JSON.stringify(msgs.de), /Hildastr/i)
 })
 
+// Sorgeberechtigte je Sprache: geforderter Begriff und Tabu fuer reine Eltern-Begriffe
+const ELTERN_ERSETZT = {
+  de: /Sorgeberechtigte/,
+  en: /parent or legal guardian/i,
+  zh: /法定监护人/,
+  es: /tutores legales/i,
+  hi: /कानूनी अभिभावक/,
+  ar: /ولي أمر/,
+  bn: /আইনগত অভিভাবক/,
+  pt: /representantes legais/i,
+  ru: /законн\p{L}* представител/iu,
+  ja: /法定代理人/,
+  fr: /représentants légaux/i,
+}
+const NUR_ELTERN = /\beltern\b|\bparents?\b(?! or legal guardian)|\bpadres\b|\bpais\b|父母|ご両親|両親|родител|والد|माता-पिता|বাবা-মা/iu
+
 test('Mindestalter 16: Hinweis ab 16 in allen Sprachen, Pflicht-Haekchen, kein Geburtsdatum', () => {
   assert.equal(msgs.de.volljaehrig, 'Eintragen ab 16 Jahren. Bist du jünger, frag bitte deine Sorgeberechtigten, ob sie sich für dich eintragen.')
   assert.equal(msgs.de.alter_bestaetigen, 'Ich bin mindestens 16 Jahre alt')
@@ -230,6 +246,9 @@ test('Mindestalter 16: Hinweis ab 16 in allen Sprachen, Pflicht-Haekchen, kein G
     assert.ok(msgs[l].alter_bestaetigen.includes('16'), l)
     assert.ok(msgs[l].fehler_alter.includes('16'), l)
     assert.doesNotMatch(msgs[l].volljaehrig, /volljährig|legal age|18/, l)
+    // Nutzerregel: immer Sorgeberechtigte, nie nur Eltern (auch in Uebersetzungen)
+    assert.match(msgs[l].volljaehrig, ELTERN_ERSETZT[l], l + ' Sorgeberechtigte')
+    assert.doesNotMatch(msgs[l].volljaehrig, NUR_ELTERN, l + ' nur Eltern')
   }
   const f = lies('components/Interesse.tsx')
   // Haekchen startet leer, wird vor dem Senden geprueft und mitgesendet
