@@ -225,7 +225,7 @@ test('Texte: Tabuwoerter kommen nicht vor (eigene Pruefung dieser Dateien)', asy
 // Sorgeberechtigte je Sprache: geforderter Begriff und Tabu fuer reine Eltern-Begriffe
 const ELTERN_ERSETZT = {
   de: /Sorgeberechtigte/,
-  en: /parent or legal guardian/i,
+  en: /legal guardians/i,
   zh: /法定监护人/,
   es: /tutores legales/i,
   hi: /कानूनी अभिभावक/,
