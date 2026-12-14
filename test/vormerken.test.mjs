@@ -125,7 +125,7 @@ test('Shop-Hinweis ohne "dort" in allen Sprachen; kein Anbietername in Doku und 
 
 test('DSE: Brevo-Satz in allen 11 Sprachen, deutscher Wortlaut exakt, Name und Anschrift unuebersetzt', () => {
   const alle = JSON.parse(lies('messages/vormerken.json'))
-  assert.equal(alle.de.dse_brevo, 'Die Bestätigungs- und Benachrichtigungsmails versenden wir über die Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, als Auftragsverarbeiterin (Art. 28 DSGVO). Brevo verarbeitet dafür Ihre E-Mail-Adresse, gegebenenfalls Ihren Vornamen und den Inhalt der E-Mail auf Servern in der EU; soweit einzelne Unterauftragsverarbeiter außerhalb der EU tätig sind, geschieht dies auf Grundlage eines Angemessenheitsbeschlusses oder von EU-Standardvertragsklauseln. Wir verwenden in diesen E-Mails keine Öffnungs- oder Klickverfolgung.')
+  assert.equal(alle.de.dse_brevo, 'Die Bestätigungs- und Benachrichtigungsmails versenden wir über die Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, als Auftragsverarbeiterin (Art. 28 DSGVO). Brevo verarbeitet dafür deine E-Mail-Adresse, gegebenenfalls deinen Vornamen und den Inhalt der E-Mail auf Servern in der EU; soweit einzelne Unterauftragsverarbeiter außerhalb der EU tätig sind, geschieht dies auf Grundlage eines Angemessenheitsbeschlusses oder von EU-Standardvertragsklauseln. Wir verwenden in diesen E-Mails keine Öffnungs- oder Klickverfolgung.')
   for (const l of SPRACHEN) assert.ok(alle[l].dse_brevo.includes('Brevo GmbH, Köpenicker Str. 126, 10179 Berlin'), l)
   assert.ok(lies('docs/vormerken.md').includes('bevor `VORMERKEN_MAIL_AKTIV`'))
 })
