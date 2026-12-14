@@ -45,7 +45,7 @@ a:focus-visible,.ed-btn:focus-visible,summary:focus-visible{outline:2px solid va
 .ed-more{font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid currentColor;display:inline-block;padding:6px 0 4px}
 .ed-more:hover{color:var(--plum)}
 .ed-ctas{display:flex;flex-wrap:wrap;gap:14px}
-.ed-note{font-size:16px;color:var(--soft);border-top:2px solid var(--violet);border-bottom:2px solid var(--violet);border-left:0;border-radius:0;padding:12px 0;margin-top:24px;max-width:46em}
+.ed-note{font-size:16px;color:var(--soft);border-top:2px solid var(--violet);border-bottom:2px solid var(--violet);border-left:0;border-radius:0;padding:14px 0;margin-top:24px;max-width:46em}
 
 /* Kopf */
 .ed-top{background:var(--night);color:#f1e9ee;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.12em;padding:6px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;align-items:center}
