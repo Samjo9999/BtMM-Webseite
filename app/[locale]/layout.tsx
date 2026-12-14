@@ -18,7 +18,7 @@ import '../editorial.css'
 
 const garamond = EB_Garamond({
   subsets: ['latin', 'latin-ext'],
-  variable: '--font-garamond',
+  variable: '--font-eb-garamond',
   weight: ['400', '500', '600', '700'],
   style: ['normal', 'italic'],
   display: 'swap',
