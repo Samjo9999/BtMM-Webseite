@@ -1,6 +1,6 @@
 # Vollkonzept
 
-**Dokument 07 · Version 22.70.0 · Stand 26. November 2026**
+**Dokument 07 · Version 22.71.0 · Stand 14. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -1828,6 +1828,16 @@ Die App enthält einen KI-gestützten Modul-Generator. Ein Mitglied nennt sein V
 ## Technik-Pate — Resilienz durch Weitergabe
 
 Jede Zelle die einen eigenen technischen Stack betreibt benennt einen Technik-Paten. Das ist ein externer Freelancer mit assoziiertem Mitgliedsstatus. Ein monatlicher Übergabe-Call von 30–60 Minuten hält das Wissen aktuell. Kein kritisches Wissen darf in einer einzigen Person konzentriert sein.
+
+## Zugang und Alltag in der App
+
+Die App ist im Aufbau, und dieser Abschnitt beschreibt, was sie heute schon kann.
+
+**Zugang.** Du meldest dich mit E-Mail und Passwort oder mit deinem Google-Konto an, und wenn dein Gerät das kann, auch mit einem Passkey. Bei der Registrierung in der App wird ein Zugangscode abgefragt, den die Koordination vergibt. In der Android-App kannst du nach der Anmeldung zusätzlich die Entsperrung mit Biometrie oder der Gerätesperre einschalten. Das ist freiwillig, und die Prüfung bleibt auf deinem Gerät.
+
+**Termine und Wissen.** Treffen und Termine planst du im Kalender der App. Er ist der Hauptkalender, mit dem Angebot verbunden und auf BtMM zugeschnitten. Eine Synchronisierung mit dem Google-Kalender ist vorbereitet. Im Wissensbereich findest du Beiträge mit Suche, im Wiki hält die Gemeinschaft ihr Wissen fest, und du kannst Fragen stellen, die aus den vorhandenen Dokumenten beantwortet werden.
+
+**Rückmeldung.** Über eine Schaltfläche in der App meldest du Fehler, stellst Fragen an den Support und schlägst neue Funktionen vor. Für die Verwaltung gibt es dort zusätzlich den Bereich Guardian, ein internes Werkzeug zur Prüfung der App. Es ist noch nicht scharfgeschaltet.
 
 # 20. International — vom Länderverbund zum Horizont
 
