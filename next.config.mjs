@@ -52,7 +52,13 @@ const nextConfig = {
       { source: '/:locale/tuer', destination: '/:locale/btmm-ki', permanent: false },
       { source: '/:locale/tuer/', destination: '/:locale/btmm-ki', permanent: false },
     ]
-    return [...datenschutz, ...alt, ...lernpfad, ...editorial]
+    // Alter PDF-Pfad /dokumente/<slug>.pdf -> heutiger Ablageort /pdf/<slug>.pdf (permanent).
+    // Steht nach den Umbenennungen oben, damit alte Slugs weiter auf ihre Dokumentseite fuehren.
+    const pdfAlt = [
+      { source: '/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
+      { source: '/:locale/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
+    ]
+    return [...datenschutz, ...alt, ...pdfAlt, ...lernpfad, ...editorial]
   },
   async rewrites() {
     return [

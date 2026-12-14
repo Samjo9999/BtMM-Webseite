@@ -380,7 +380,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                       Genossenschaft BtMM zu informieren und Sie später, nach der Eintragung, auf eine mögliche
                       Unterstützungskampagne der Genossenschaft hinzuweisen. Rechtsgrundlage ist Ihre
                       Einwilligung (Art. 6 Abs. 1 lit. a DSGVO); für diese E-Mails holen wir zudem Ihre
-                      Einwilligung nach § 7 UWG ein. Nach dem Absenden speichern wir Ihre Angaben vorläufig,
+                      Einwilligung nach § 7 UWG ein. Eintragen können sich Personen ab 16 Jahren mit eigener Einwilligung (Art. 6 Abs. 1 lit. a i. V. m. Art. 8 DSGVO). Unter 16 Jahren speichern wir nichts; das Formular verlangt dafür die Bestätigung „Ich bin mindestens 16 Jahre alt“, und ohne diese Bestätigung wird nichts gespeichert. Nach dem Absenden speichern wir Ihre Angaben vorläufig,
                       längstens 7 Tage. Die Eintragung gilt erst, wenn Sie sie über den Link in der
                       Bestätigungsmail bestätigen. Die Bestätigungsmail enthält keine Werbung.
                     </p>
