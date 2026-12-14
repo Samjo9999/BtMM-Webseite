@@ -28,3 +28,9 @@ Ohne Bestaetigungsmail koennte niemand bestaetigen, und die Loeschfrist fuer unb
 
 Der DSE-Unterpunkt "Vormerken und Shop-Warteliste" im Impressum haengt an `VORMERKEN_AKTIV`,
 nicht an `INTERESSENLISTE_AKTIV`.
+
+## Tracking bei Transaktionsmails
+
+In Brevo muessen Oeffnungs- und Klick-Tracking fuer Transaktionsmails aus sein, bevor `VORMERKEN_MAIL_AKTIV`
+eingeschaltet wird. Der DSE-Unterpunkt "Vormerken und Shop-Warteliste" nennt Brevo als Auftragsverarbeiterin;
+der Code selbst bleibt anbieterneutral (`SMTP_*`).

@@ -32,7 +32,8 @@
     "fehler_allgemein": "Das hat nicht geklappt. Bitte versuche es später noch einmal.",
     "dse_titel": "Vormerken und Shop-Warteliste",
     "dse_text": "Du kannst dich zusätzlich unverbindlich vormerken (z. B. für eine Beteiligung oder einen Artikel) oder auf die Warteliste für unseren Shop setzen. Dafür nutzen wir deine E-Mail-Adresse, optional deinen Vornamen sowie Zeitpunkt und Fassung deiner Einwilligung, und zwar nur, um dich zu benachrichtigen, sobald die Genossenschaft eingetragen ist bzw. der Shop öffnet. Eine Vormerkung ist unverbindlich und begründet keine Zahlungspflicht. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), Widerruf jederzeit über den Abmeldelink oder per Mail.",
-    "dse_loeschen": "Nicht bestätigte Einträge löschen wir 7 Tage nach Versand der Bestätigungsmail, alle Einträge spätestens 12 Monate nach dem Eintrag."
+    "dse_loeschen": "Nicht bestätigte Einträge löschen wir 7 Tage nach Versand der Bestätigungsmail, alle Einträge spätestens 12 Monate nach dem Eintrag.",
+    "dse_brevo": "Die Bestätigungs- und Benachrichtigungsmails versenden wir über die Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, als Auftragsverarbeiterin (Art. 28 DSGVO). Brevo verarbeitet dafür Ihre E-Mail-Adresse, gegebenenfalls Ihren Vornamen und den Inhalt der E-Mail auf Servern in der EU; soweit einzelne Unterauftragsverarbeiter außerhalb der EU tätig sind, geschieht dies auf Grundlage eines Angemessenheitsbeschlusses oder von EU-Standardvertragsklauseln. Wir verwenden in diesen E-Mails keine Öffnungs- oder Klickverfolgung."
   },
   "en": {
     "meta_vormerken": "Reserve – non-binding, no payment",
@@ -67,7 +68,8 @@
     "fehler_allgemein": "That did not work. Please try again later.",
     "dse_titel": "Reservation and shop waiting list",
     "dse_text": "You can also reserve something without obligation (e.g. a share or an item) or join the waiting list for our shop. For this we use your email address, optionally your first name, and the time and version of your consent, solely to notify you once the cooperative is registered or the shop opens. A reservation is non-binding and does not create any obligation to pay. The legal basis is your consent (Art. 6(1)(a) GDPR), which you can withdraw at any time via the unsubscribe link or by email.",
-    "dse_loeschen": "We delete unconfirmed entries 7 days after the confirmation email was sent, and all entries no later than 12 months after the entry."
+    "dse_loeschen": "We delete unconfirmed entries 7 days after the confirmation email was sent, and all entries no later than 12 months after the entry.",
+    "dse_brevo": "We send the confirmation and notification emails via Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, as a processor (Art. 28 GDPR). For this purpose, Brevo processes your email address, your first name where provided, and the content of the email on servers in the EU; where individual sub-processors operate outside the EU, this takes place on the basis of an adequacy decision or EU standard contractual clauses. We do not use open or click tracking in these emails."
   },
   "fr": {
     "meta_vormerken": "Réserver – sans engagement, sans paiement",
@@ -102,7 +104,8 @@
     "fehler_allgemein": "Cela n'a pas fonctionné. Merci de réessayer plus tard.",
     "dse_titel": "Réservation et liste d'attente de la boutique",
     "dse_text": "Tu peux en outre réserver quelque chose sans engagement (par exemple une participation ou un article) ou t'inscrire sur la liste d'attente de notre boutique. Pour cela, nous utilisons ton adresse e-mail, éventuellement ton prénom ainsi que la date et la version de ton consentement, uniquement pour te prévenir dès que la coopérative est immatriculée ou que la boutique ouvre. Une réservation est sans engagement et ne crée aucune obligation de paiement. La base juridique est ton consentement (art. 6, par. 1, point a RGPD), que tu peux retirer à tout moment via le lien de désinscription ou par e-mail.",
-    "dse_loeschen": "Nous supprimons les inscriptions non confirmées 7 jours après l'envoi de l'e-mail de confirmation, et toutes les inscriptions au plus tard 12 mois après l'inscription."
+    "dse_loeschen": "Nous supprimons les inscriptions non confirmées 7 jours après l'envoi de l'e-mail de confirmation, et toutes les inscriptions au plus tard 12 mois après l'inscription.",
+    "dse_brevo": "Nous envoyons les e-mails de confirmation et de notification par l'intermédiaire de Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, en tant que sous-traitante (art. 28 RGPD). Brevo traite pour cela ton adresse e-mail, le cas échéant ton prénom et le contenu de l'e-mail sur des serveurs situés dans l'UE ; si certains sous-traitants ultérieurs opèrent hors de l'UE, cela se fait sur la base d'une décision d'adéquation ou de clauses contractuelles types de l'UE. Nous n'utilisons aucun suivi d'ouverture ou de clic dans ces e-mails."
   },
   "es": {
     "meta_vormerken": "Reservar – sin compromiso, sin pago",
@@ -137,7 +140,8 @@
     "fehler_allgemein": "No ha funcionado. Inténtalo de nuevo más tarde.",
     "dse_titel": "Reserva y lista de espera de la tienda",
     "dse_text": "Además, puedes reservar algo sin compromiso (por ejemplo, una participación o un artículo) o apuntarte a la lista de espera de nuestra tienda. Para ello utilizamos tu dirección de correo electrónico, opcionalmente tu nombre, así como la fecha y la versión de tu consentimiento, únicamente para avisarte cuando la cooperativa esté inscrita o la tienda abra. Una reserva no es vinculante y no genera ninguna obligación de pago. La base jurídica es tu consentimiento (art. 6, apartado 1, letra a del RGPD), que puedes retirar en cualquier momento mediante el enlace de baja o por correo electrónico.",
-    "dse_loeschen": "Eliminamos las inscripciones no confirmadas 7 días después del envío del correo de confirmación, y todas las inscripciones a más tardar 12 meses después de la inscripción."
+    "dse_loeschen": "Eliminamos las inscripciones no confirmadas 7 días después del envío del correo de confirmación, y todas las inscripciones a más tardar 12 meses después de la inscripción.",
+    "dse_brevo": "Enviamos los correos de confirmación y de notificación a través de Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, como encargada del tratamiento (art. 28 RGPD). Para ello, Brevo trata tu dirección de correo electrónico, en su caso tu nombre y el contenido del correo en servidores de la UE; si algún subencargado opera fuera de la UE, lo hace sobre la base de una decisión de adecuación o de cláusulas contractuales tipo de la UE. En estos correos no utilizamos seguimiento de aperturas ni de clics."
   },
   "pt": {
     "meta_vormerken": "Reservar – sem compromisso, sem pagamento",
@@ -172,7 +176,8 @@
     "fehler_allgemein": "Não funcionou. Tenta novamente mais tarde.",
     "dse_titel": "Reserva e lista de espera da loja",
     "dse_text": "Podes ainda reservar algo sem compromisso (por exemplo, uma participação ou um artigo) ou inscrever-te na lista de espera da nossa loja. Para isso usamos o teu endereço de e-mail, opcionalmente o teu nome próprio, bem como a data e a versão do teu consentimento, apenas para te avisar quando a cooperativa estiver registada ou a loja abrir. Uma reserva não é vinculativa e não cria qualquer obrigação de pagamento. A base jurídica é o teu consentimento (art. 6.º, n.º 1, alínea a) do RGPD), que podes retirar a qualquer momento através do link de cancelamento ou por e-mail.",
-    "dse_loeschen": "Eliminamos as inscrições não confirmadas 7 dias após o envio do e-mail de confirmação, e todas as inscrições o mais tardar 12 meses após a inscrição."
+    "dse_loeschen": "Eliminamos as inscrições não confirmadas 7 dias após o envio do e-mail de confirmação, e todas as inscrições o mais tardar 12 meses após a inscrição.",
+    "dse_brevo": "Enviamos os e-mails de confirmação e de notificação através da Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, enquanto subcontratante (art. 28.º RGPD). Para isso, a Brevo trata o teu endereço de e-mail, eventualmente o teu nome próprio e o conteúdo do e-mail em servidores na UE; se alguns subcontratantes ulteriores operarem fora da UE, isso acontece com base numa decisão de adequação ou em cláusulas contratuais-tipo da UE. Não usamos rastreio de abertura ou de cliques nestes e-mails."
   },
   "ru": {
     "meta_vormerken": "Зарезервировать – без обязательств, без оплаты",
@@ -207,7 +212,8 @@
     "fehler_allgemein": "Не получилось. Пожалуйста, попробуй позже.",
     "dse_titel": "Резервирование и лист ожидания магазина",
     "dse_text": "Ты можешь также без обязательств что-то зарезервировать (например, участие или товар) или записаться в лист ожидания нашего магазина. Для этого мы используем твой адрес электронной почты, по желанию твоё имя, а также время и версию твоего согласия, исключительно чтобы сообщить тебе, когда кооператив будет зарегистрирован или магазин откроется. Резервирование ни к чему не обязывает и не создаёт обязанности платить. Правовое основание — твоё согласие (ст. 6 п. 1 лит. a GDPR), которое ты можешь отозвать в любой момент по ссылке для отписки или по электронной почте.",
-    "dse_loeschen": "Неподтверждённые записи мы удаляем через 7 дней после отправки письма с подтверждением, а все записи — не позднее чем через 12 месяцев после записи."
+    "dse_loeschen": "Неподтверждённые записи мы удаляем через 7 дней после отправки письма с подтверждением, а все записи — не позднее чем через 12 месяцев после записи.",
+    "dse_brevo": "Письма с подтверждением и уведомления мы отправляем через Brevo GmbH, Köpenicker Str. 126, 10179 Berlin как обработчика (ст. 28 GDPR). Для этого Brevo обрабатывает твой адрес электронной почты, при наличии твоё имя и содержание письма на серверах в ЕС; если отдельные субобработчики работают за пределами ЕС, это происходит на основании решения об адекватности или стандартных договорных положений ЕС. В этих письмах мы не используем отслеживание открытий и кликов."
   },
   "zh": {
     "meta_vormerken": "预约 – 无约束，无需付款",
@@ -242,7 +248,8 @@
     "fehler_allgemein": "没有成功。请稍后再试。",
     "dse_titel": "预约和商店候补名单",
     "dse_text": "你还可以无约束地预约（例如参与或某件商品），或加入我们商店的候补名单。为此我们使用你的电子邮箱、可选的名字以及你同意的时间和版本，仅用于在合作社登记完成或商店开业时通知你。预约没有约束力，也不会产生付款义务。法律依据是你的同意（《通用数据保护条例》第 6 条第 1 款 a 项），你可以随时通过退订链接或电子邮件撤回。",
-    "dse_loeschen": "未确认的登记，我们会在确认邮件发出 7 天后删除；所有登记最迟在登记后 12 个月删除。"
+    "dse_loeschen": "未确认的登记，我们会在确认邮件发出 7 天后删除；所有登记最迟在登记后 12 个月删除。",
+    "dse_brevo": "确认邮件和通知邮件由我们通过Brevo GmbH, Köpenicker Str. 126, 10179 Berlin作为受托处理方（GDPR 第 28 条）发送。为此，Brevo 在欧盟境内的服务器上处理你的电子邮箱、可能提供的名字以及邮件内容；如个别次级受托处理方在欧盟境外运营，则依据充分性认定或欧盟标准合同条款进行。我们在这些邮件中不使用打开或点击跟踪。"
   },
   "ja": {
     "meta_vormerken": "予約 – 拘束なし、支払いなし",
@@ -277,7 +284,8 @@
     "fehler_allgemein": "うまくいきませんでした。しばらくしてからもう一度お試しください。",
     "dse_titel": "予約とショップの順番待ち",
     "dse_text": "さらに、拘束なしで何かを予約したり（例：出資や商品）、当ショップの順番待ちに登録したりできます。そのために、メールアドレス、任意で名前、同意の日時と版を使用します。目的は、協同組合が登記されたとき、またはショップが開いたときに知らせることだけです。予約に拘束力はなく、支払い義務も生じません。法的根拠はあなたの同意（GDPR第6条第1項a号）で、配信停止リンクまたはメールでいつでも撤回できます。",
-    "dse_loeschen": "確認されていない登録は確認メールの送信から7日後に、すべての登録は登録から遅くとも12か月後に削除します。"
+    "dse_loeschen": "確認されていない登録は確認メールの送信から7日後に、すべての登録は登録から遅くとも12か月後に削除します。",
+    "dse_brevo": "確認メールと通知メールは、処理業者（GDPR第28条）であるBrevo GmbH, Köpenicker Str. 126, 10179 Berlinを通じて送信します。そのためにBrevoは、メールアドレス、任意で入力された名前、メールの内容をEU域内のサーバーで処理します。一部の再委託先がEU域外で業務を行う場合は、十分性認定またはEU標準契約条項に基づいて行われます。これらのメールでは、開封やクリックの追跡は使用しません。"
   },
   "ar": {
     "meta_vormerken": "الحجز المسبق – غير ملزم، دون دفع",
@@ -312,7 +320,8 @@
     "fehler_allgemein": "لم ينجح ذلك. يرجى المحاولة لاحقاً.",
     "dse_titel": "الحجز المسبق وقائمة انتظار المتجر",
     "dse_text": "يمكنك أيضاً حجز شيء مسبقاً دون التزام (مثلاً مشاركة أو منتج) أو الانضمام إلى قائمة انتظار متجرنا. نستخدم لذلك بريدك الإلكتروني، واختيارياً اسمك الأول، إضافة إلى وقت موافقتك ونسختها، فقط لإعلامك عندما تُسجَّل الجمعية التعاونية أو يفتح المتجر. الحجز المسبق غير ملزم ولا ينشئ أي التزام بالدفع. الأساس القانوني هو موافقتك (المادة 6 الفقرة 1 البند a من اللائحة العامة لحماية البيانات)، ويمكنك سحبها في أي وقت عبر رابط إلغاء الاشتراك أو بالبريد الإلكتروني.",
-    "dse_loeschen": "نحذف التسجيلات غير المؤكدة بعد 7 أيام من إرسال رسالة التأكيد، وجميع التسجيلات بعد 12 شهراً كحد أقصى من التسجيل."
+    "dse_loeschen": "نحذف التسجيلات غير المؤكدة بعد 7 أيام من إرسال رسالة التأكيد، وجميع التسجيلات بعد 12 شهراً كحد أقصى من التسجيل.",
+    "dse_brevo": "نرسل رسائل التأكيد والإشعارات عبر Brevo GmbH, Köpenicker Str. 126, 10179 Berlin بصفتها معالِجاً للبيانات (المادة 28 من اللائحة العامة لحماية البيانات). تعالج Brevo لهذا الغرض بريدك الإلكتروني، واسمك الأول إن وُجد، ومحتوى الرسالة على خوادم في الاتحاد الأوروبي؛ وإذا عمل بعض المعالِجين الفرعيين خارج الاتحاد الأوروبي، فيتم ذلك استناداً إلى قرار كفاية أو إلى البنود التعاقدية النموذجية للاتحاد الأوروبي. لا نستخدم في هذه الرسائل تتبّع الفتح أو النقر."
   },
   "hi": {
     "meta_vormerken": "पहले से दर्ज करें – बिना बाध्यता, बिना भुगतान",
@@ -347,7 +356,8 @@
     "fehler_allgemein": "यह नहीं हो सका। कृपया बाद में फिर कोशिश करें।",
     "dse_titel": "पहले से दर्ज करना और दुकान की प्रतीक्षा सूची",
     "dse_text": "आप इसके अलावा बिना बाध्यता के कुछ पहले से दर्ज कर सकते हैं (जैसे भागीदारी या कोई वस्तु) या हमारी दुकान की प्रतीक्षा सूची में शामिल हो सकते हैं। इसके लिए हम आपका ईमेल पता, वैकल्पिक रूप से आपका पहला नाम, तथा आपकी सहमति का समय और संस्करण इस्तेमाल करते हैं, केवल इसलिए कि सहकारी संस्था के पंजीकृत होने या दुकान खुलने पर आपको सूचना दें। पहले से दर्ज करना बाध्यकारी नहीं है और इससे भुगतान की कोई बाध्यता नहीं बनती। कानूनी आधार आपकी सहमति है (GDPR अनुच्छेद 6(1)(a)), जिसे आप सदस्यता रद्द करने के लिंक या ईमेल से कभी भी वापस ले सकते हैं।",
-    "dse_loeschen": "जिन प्रविष्टियों की पुष्टि नहीं हुई है, उन्हें हम पुष्टि ईमेल भेजने के 7 दिन बाद हटा देते हैं, और सभी प्रविष्टियाँ प्रविष्टि के अधिकतम 12 महीने बाद हटा देते हैं।"
+    "dse_loeschen": "जिन प्रविष्टियों की पुष्टि नहीं हुई है, उन्हें हम पुष्टि ईमेल भेजने के 7 दिन बाद हटा देते हैं, और सभी प्रविष्टियाँ प्रविष्टि के अधिकतम 12 महीने बाद हटा देते हैं।",
+    "dse_brevo": "पुष्टि और सूचना ईमेल हम Brevo GmbH, Köpenicker Str. 126, 10179 Berlin के माध्यम से भेजते हैं, जो डेटा प्रोसेसर है (GDPR अनुच्छेद 28)। इसके लिए Brevo आपका ईमेल पता, वैकल्पिक रूप से आपका पहला नाम और ईमेल की सामग्री EU के सर्वरों पर संसाधित करता है; यदि कुछ उप-प्रोसेसर EU के बाहर काम करते हैं, तो यह पर्याप्तता निर्णय या EU मानक संविदा खंडों के आधार पर होता है। इन ईमेल में हम खुलने या क्लिक का ट्रैकिंग इस्तेमाल नहीं करते।"
   },
   "bn": {
     "meta_vormerken": "আগে থেকে নথিভুক্ত করুন – বাধ্যবাধকতা ছাড়া, পেমেন্ট ছাড়া",
@@ -382,6 +392,7 @@
     "fehler_allgemein": "এটি কাজ করেনি। অনুগ্রহ করে পরে আবার চেষ্টা করুন।",
     "dse_titel": "আগে থেকে নথিভুক্ত করা এবং দোকানের অপেক্ষমাণ তালিকা",
     "dse_text": "আপনি এছাড়াও বাধ্যবাধকতা ছাড়া কিছু আগে থেকে নথিভুক্ত করতে পারেন (যেমন অংশগ্রহণ বা কোনো পণ্য) অথবা আমাদের দোকানের অপেক্ষমাণ তালিকায় নাম লেখাতে পারেন। এর জন্য আমরা আপনার ইমেইল ঠিকানা, ঐচ্ছিকভাবে আপনার নামের প্রথম অংশ, এবং আপনার সম্মতির সময় ও সংস্করণ ব্যবহার করি, শুধু সমবায় নিবন্ধিত হলে বা দোকান খুললে আপনাকে জানানোর জন্য। আগে থেকে নথিভুক্ত করা বাধ্যতামূলক নয় এবং এতে পেমেন্টের কোনো বাধ্যবাধকতা তৈরি হয় না। আইনি ভিত্তি আপনার সম্মতি (GDPR অনুচ্ছেদ 6(1)(a)), যা আপনি সদস্যতা বাতিলের লিংক বা ইমেইলের মাধ্যমে যেকোনো সময় প্রত্যাহার করতে পারেন।",
-    "dse_loeschen": "যেসব নথিভুক্তি নিশ্চিত হয়নি, সেগুলো আমরা নিশ্চিতকরণ ইমেইল পাঠানোর 7 দিন পরে মুছে ফেলি, আর সব নথিভুক্তি নথিভুক্তির সর্বোচ্চ 12 মাস পরে মুছে ফেলি।"
+    "dse_loeschen": "যেসব নথিভুক্তি নিশ্চিত হয়নি, সেগুলো আমরা নিশ্চিতকরণ ইমেইল পাঠানোর 7 দিন পরে মুছে ফেলি, আর সব নথিভুক্তি নথিভুক্তির সর্বোচ্চ 12 মাস পরে মুছে ফেলি।",
+    "dse_brevo": "নিশ্চিতকরণ ও বিজ্ঞপ্তির ইমেইল আমরা Brevo GmbH, Köpenicker Str. 126, 10179 Berlin-এর মাধ্যমে পাঠাই, যারা ডেটা প্রসেসর (GDPR অনুচ্ছেদ 28)। এর জন্য Brevo আপনার ইমেইল ঠিকানা, ঐচ্ছিকভাবে আপনার নামের প্রথম অংশ এবং ইমেইলের বিষয়বস্তু EU-এর সার্ভারে প্রক্রিয়া করে; কিছু উপ-প্রসেসর EU-এর বাইরে কাজ করলে তা পর্যাপ্ততা সিদ্ধান্ত বা EU স্ট্যান্ডার্ড চুক্তি ধারার ভিত্তিতে হয়। এই ইমেইলগুলোতে আমরা খোলা বা ক্লিক ট্র্যাকিং ব্যবহার করি না।"
   }
 }

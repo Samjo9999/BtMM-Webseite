@@ -113,11 +113,19 @@ test('DSE-Unterpunkt haengt an VORMERKEN_AKTIV und nutzt die Sprache der Seite',
   assert.ok(s.indexOf('id="vormerken"') > i)
   const ilEnde = s.indexOf('                )}', s.indexOf('{interessenlisteAktiv() && ('))
   assert.ok(i > ilEnde, 'Unterpunkt liegt ausserhalb des Interessenlisten-Blocks')
-  assert.ok(s.includes('{dseVormerken.dse_text} {dseVormerken.dse_loeschen}'))
+  assert.ok(s.includes('{dseVormerken.dse_text} {dseVormerken.dse_loeschen} {dseVormerken.dse_brevo}'))
 })
 
 test('Shop-Hinweis ohne "dort" in allen Sprachen; kein Anbietername in Doku und Env-Beispiel', () => {
   for (const f of html('shop')) assert.ok(!/\bDort\b|\bthere\b|\bAllí\b/.test(lies(f)), f)
-  for (const f of ['docs/vormerken.md', '.env.example', 'lib/vormerken.mjs']) assert.ok(!/migadu|brevo/i.test(lies(f)), f)
+  for (const f of ['docs/vormerken.md', '.env.example', 'lib/vormerken.mjs']) assert.ok(!/migadu/i.test(lies(f)), f)
+  for (const f of ['.env.example', 'lib/vormerken.mjs', 'components/vormerken/VormerkenForm.tsx']) assert.ok(!/brevo/i.test(lies(f)), f)
   assert.ok(lies('docs/vormerken.md').includes('erst einschalten, wenn der Mailversand laeuft'))
+})
+
+test('DSE: Brevo-Satz in allen 11 Sprachen, deutscher Wortlaut exakt, Name und Anschrift unuebersetzt', () => {
+  const alle = JSON.parse(lies('messages/vormerken.json'))
+  assert.equal(alle.de.dse_brevo, 'Die Bestätigungs- und Benachrichtigungsmails versenden wir über die Brevo GmbH, Köpenicker Str. 126, 10179 Berlin, als Auftragsverarbeiterin (Art. 28 DSGVO). Brevo verarbeitet dafür Ihre E-Mail-Adresse, gegebenenfalls Ihren Vornamen und den Inhalt der E-Mail auf Servern in der EU; soweit einzelne Unterauftragsverarbeiter außerhalb der EU tätig sind, geschieht dies auf Grundlage eines Angemessenheitsbeschlusses oder von EU-Standardvertragsklauseln. Wir verwenden in diesen E-Mails keine Öffnungs- oder Klickverfolgung.')
+  for (const l of SPRACHEN) assert.ok(alle[l].dse_brevo.includes('Brevo GmbH, Köpenicker Str. 126, 10179 Berlin'), l)
+  assert.ok(lies('docs/vormerken.md').includes('bevor `VORMERKEN_MAIL_AKTIV`'))
 })

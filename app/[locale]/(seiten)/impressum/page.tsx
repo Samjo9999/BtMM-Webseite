@@ -461,7 +461,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 {vormerkenAktiv() && (
                   <div id="vormerken-datenschutz">
                       <p id="vormerken">
-                        <strong>{dseVormerken.dse_titel}:</strong> {dseVormerken.dse_text} {dseVormerken.dse_loeschen}
+                        <strong>{dseVormerken.dse_titel}:</strong> {dseVormerken.dse_text} {dseVormerken.dse_loeschen} {dseVormerken.dse_brevo}
                       </p>
                   </div>
                 )}
