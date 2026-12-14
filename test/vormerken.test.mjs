@@ -76,7 +76,7 @@ test('Nutzlast: nur festgelegte Felder, Angabe nur bei shop_artikel, Schalter st
 
 test('DSE: Unterpunkt im Interessenlisten-Absatz, ohne Mailversand-Satz', () => {
   const s = lies('app/[locale]/(seiten)/impressum/page.tsx')
-  assert.ok(s.includes('Vormerken und Shop-Warteliste:</strong> Du kannst dich zusätzlich unverbindlich vormerken'))
+  assert.ok(s.includes('{dseVormerken.dse_titel}'))
   assert.ok(!s.includes('[Dienst]'))
 })
 
@@ -88,4 +88,36 @@ test('Mailversand: nur mit Schalter und allen SMTP_*-Namen, sonst aus; kein Rese
   assert.equal(vormerkenMailAktiv({ ...voll, SMTP_PASS: '' }), false)
   assert.equal(vormerkenMailAktiv(voll), true)
   for (const f of ['lib/vormerken.mjs', 'components/vormerken/VormerkenForm.tsx', 'docs/vormerken.md']) assert.ok(!/resend/i.test(lies(f)), f)
+})
+
+const SPRACHEN = ['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']
+
+test('Texte in allen 11 Sprachen vollstaendig, Recht-Bot-Texte uebersetzt, kein Anbietername', () => {
+  const alle = JSON.parse(lies('messages/vormerken.json'))
+  const de = Object.keys(alle.de).sort()
+  assert.deepEqual(Object.keys(alle).sort(), [...SPRACHEN].sort())
+  for (const l of SPRACHEN) {
+    assert.deepEqual(Object.keys(alle[l]).sort(), de, l)
+    for (const k of de) assert.ok(String(alle[l][k]).trim(), `${l}.${k}`)
+    assert.ok(alle[l].alter.includes('16'), l)
+    if (l !== 'de') assert.notEqual(alle[l].text_vormerken, alle.de.text_vormerken, l)
+    for (const w of ['kostenlos', 'nicht kommerziell', 'unentgeltlich']) assert.ok(!JSON.stringify(alle[l]).includes(w), `${l}: ${w}`)
+  }
+  assert.equal(alle.de.dse_loeschen, 'Nicht bestätigte Einträge löschen wir 7 Tage nach Versand der Bestätigungsmail, alle Einträge spätestens 12 Monate nach dem Eintrag.')
+})
+
+test('DSE-Unterpunkt haengt an VORMERKEN_AKTIV und nutzt die Sprache der Seite', () => {
+  const s = lies('app/[locale]/(seiten)/impressum/page.tsx')
+  const i = s.indexOf('{vormerkenAktiv() && (')
+  assert.ok(i > 0)
+  assert.ok(s.indexOf('id="vormerken"') > i)
+  const ilEnde = s.indexOf('                )}', s.indexOf('{interessenlisteAktiv() && ('))
+  assert.ok(i > ilEnde, 'Unterpunkt liegt ausserhalb des Interessenlisten-Blocks')
+  assert.ok(s.includes('{dseVormerken.dse_text} {dseVormerken.dse_loeschen}'))
+})
+
+test('Shop-Hinweis ohne "dort" in allen Sprachen; kein Anbietername in Doku und Env-Beispiel', () => {
+  for (const f of html('shop')) assert.ok(!/\bDort\b|\bthere\b|\bAllí\b/.test(lies(f)), f)
+  for (const f of ['docs/vormerken.md', '.env.example', 'lib/vormerken.mjs']) assert.ok(!/migadu|brevo/i.test(lies(f)), f)
+  assert.ok(lies('docs/vormerken.md').includes('erst einschalten, wenn der Mailversand laeuft'))
 })

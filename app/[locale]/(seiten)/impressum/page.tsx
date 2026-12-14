@@ -6,6 +6,8 @@ import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import contact from '@/data/contact.json'
 import { interessenlisteAktiv } from '@/lib/interessenliste.mjs'
+import { vormerkenAktiv } from '@/lib/vormerken.mjs'
+import vormerkenTexte from '@/messages/vormerken.json'
 import bildnachweise from '@/data/bildnachweise.json'
 
 // §19 UStG-Satz: nur sichtbar, wenn impressum_kleinunternehmer in data/contact.json true ist.
@@ -77,6 +79,9 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
 export default async function ImpressumPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   const bildHinweis = BILD_HINWEIS[locale] ?? BILD_HINWEIS.de
+  // DSE-Unterpunkt nur, wenn die Vormerken-Formulare aktiv sind (unabhaengig von der Interessenliste)
+  const vm = vormerkenTexte as Record<string, Record<string, string>>
+  const dseVormerken = vm[locale] ?? vm.de
   return (
     <>
       <AnkerSprung />
@@ -392,9 +397,6 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                       längstens 7 Tage. Die Eintragung gilt erst, wenn Sie sie über den Link in der
                       Bestätigungsmail bestätigen. Die Bestätigungsmail enthält keine Werbung.
                     </p>
-                    <p id="vormerken">
-                      <strong>Vormerken und Shop-Warteliste:</strong> Du kannst dich zusätzlich unverbindlich vormerken (z. B. für eine Beteiligung oder einen Artikel) oder auf die Warteliste für unseren Shop setzen. Dafür nutzen wir deine E-Mail-Adresse, optional deinen Vornamen sowie Zeitpunkt und Fassung deiner Einwilligung, und zwar nur, um dich zu benachrichtigen, sobald die Genossenschaft eingetragen ist bzw. der Shop öffnet. Eine Vormerkung ist unverbindlich und begründet keine Zahlungspflicht. Rechtsgrundlage ist deine Einwilligung (Art. 6 Abs. 1 lit. a DSGVO), Widerruf jederzeit über den Abmeldelink oder per Mail. Nicht bestätigte Einträge löschen wir nach 7 Tagen. Alle anderen löschen wir nach Versand der Benachrichtigung, spätestens 12 Monate nach deinem Eintrag; wir fragen dich vorher, ob du weiter auf der Liste bleiben willst.
-                    </p>
                     <p>
                       Verantwortlicher ist bis zur Eintragung der Genossenschaft Johannes-Samuel Gartzke
                       (Kleingewerbe), {contact.adresse.strasse}, {contact.adresse.plz} {contact.adresse.ort},
@@ -453,6 +455,14 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                       die Abmeldung an. Es gibt kein Tracking und keine Tracking-Pixel in diesen E-Mails.
                       Die E-Mails senden wir auf Deutsch oder Englisch.
                     </p>
+                  </div>
+                )}
+
+                {vormerkenAktiv() && (
+                  <div id="vormerken-datenschutz">
+                      <p id="vormerken">
+                        <strong>{dseVormerken.dse_titel}:</strong> {dseVormerken.dse_text} {dseVormerken.dse_loeschen}
+                      </p>
                   </div>
                 )}
 
