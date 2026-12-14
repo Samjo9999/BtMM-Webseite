@@ -16,7 +16,7 @@ test('--font-garamond verweist auf die next/font-Variable, nicht auf sich selbst
   assert.match(layout, /variable: '--font-eb-garamond'/)
   assert.doesNotMatch(globals, /--font-garamond:\s*var\(--font-garamond\)/)
   assert.match(globals, /--font-garamond:\s*var\(--font-eb-garamond\)/)
-  assert.match(lies('app/editorial.css'), /--serif:var\(--font-garamond\)/)
+  assert.match(lies('app/tokens.css'), /--serif:var\(--font-garamond\)/)
 })
 
 test('Notizen .ed-note haben Rahmen oben und unten, keinen Rahmen links, eckig', () => {
