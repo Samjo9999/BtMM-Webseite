@@ -332,10 +332,23 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 <h3>4. Datenerfassung auf dieser Website</h3>
                 <h4>Cookies</h4>
                 <p>
-                  Diese Website setzt keine Cookies und nutzt kein Analytics und kein Tracking. Im Browser
-                  werden beim Besuch keine Informationen gespeichert oder ausgelesen. Die verwendeten
+                  Diese Website setzt keine Cookies und nutzt kein Analytics und kein Tracking. Auf der Website
+                  selbst werden beim Besuch keine Informationen gespeichert oder ausgelesen. Die verwendeten
                   Schriften sind selbst gehostet; es wird keine Verbindung zu Servern von Google
                   aufgebaut. Technisch notwendige Server-Log-Dateien beschreibt der nächste Abschnitt.
+                </p>
+                <p>
+                  Eine Ausnahme ist die Vorschau des Wissens-Assistenten für Mitmachende unter
+                  /vorschau/wissen-mitmacher. Wenn Sie dort ein Zugangstoken eingeben, legt die Seite es
+                  zusammen mit dem Zeitpunkt der Eingabe im sessionStorage Ihres Browsers ab, damit Sie es
+                  beim erneuten Laden nicht noch einmal eingeben müssen. Dieser Eintrag wird nach
+                  12 Stunden nicht mehr verwendet und gelöscht, sobald die Seite das erkennt; spätestens
+                  endet er mit dem Schließen des Tabs. Leeren Sie das Eingabefeld, wird der Eintrag sofort
+                  gelöscht. Außerdem entfernt die Seite bei jedem Laden und bei jeder Frage einen
+                  gleichnamigen Eintrag aus dem localStorage, falls dort aus einer früheren Fassung noch
+                  ein Zugangstoken liegt. Diese Speicherung und dieses Auslesen sind unbedingt
+                  erforderlich, damit Sie die von Ihnen aufgerufene Vorschau mit Ihrem Zugangstoken nutzen
+                  können; Rechtsgrundlage ist § 25 Abs. 2 Nr. 2 TDDDG.
                 </p>
 
                 <h4>Server-Log-Dateien</h4>
