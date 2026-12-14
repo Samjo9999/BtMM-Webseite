@@ -1,6 +1,6 @@
 # Vollkonzept
 
-**Dokument 07 · Version 22.71.0 · Stand 14. Dezember 2026**
+**Dokument 07 · Version 22.72.0 · Stand 14. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -817,7 +817,7 @@ Stunden, die vor dem Betriebsstart oder freiwillig und unbezahlt für den Aufbau
 
 - Aufbaustunden werden nie in Coins umgewandelt. Menschen in der Kennenlernzeit arbeiten ausschließlich ehrenamtlich, ohne Tausch-Coins und ohne Aussicht auf Lohn, damit die Mitarbeit als Ehrenamt gilt und nicht auf die Grundsicherung angerechnet wird (offen – Fachleute fragen).
 
-- **Eintrittsbonus.** Wird jemand als Mitglied aufgenommen, kann die Zellversammlung nach freiem Ermessen einen einmaligen Bonus in BtMM-Coins beschließen; nötig ist die Zustimmung von mindestens 40 % der Mitglieder der Zelle. In die Kennenlernzeit werden vorläufig erst Menschen ab 18 Jahren aufgenommen, bis Fachleute die Mitarbeit Minderjähriger geklärt haben. Er wird vorher weder zugesagt noch in Aussicht gestellt, ist nicht an die Stundenzahl gekoppelt und begründet keinen Anspruch (Konzept, noch nicht in der Satzung). Ob ein regelmäßig gezahlter Bonus faktisch doch zur Aussicht auf Lohn wird, ist offen – Fachleute fragen.
+- **Eintrittsbonus.** Wird jemand als Mitglied aufgenommen, kann die Zellversammlung nach freiem Ermessen einen einmaligen Bonus in BtMM-Coins beschließen; nötig ist die Zustimmung von mindestens 40 % der Mitglieder der Zelle. In die Kennenlernzeit können Menschen ab 16 Jahren aufgenommen werden; wer 16 oder 17 Jahre alt ist, nur mit Zustimmung der Sorgeberechtigten. Bis zur Klärung bleiben 16- und 17-Jährige im Umfang der Kennenlernzeit: ohne Wallet, ohne Markt, ohne Coins und ohne Beitritt. Offen ist, ob zusätzlich das Familiengericht zustimmen muss, und wer in der Generalversammlung abstimmt, das minderjährige Mitglied oder die Sorgeberechtigten. Er wird vorher weder zugesagt noch in Aussicht gestellt, ist nicht an die Stundenzahl gekoppelt und begründet keinen Anspruch (Konzept, noch nicht in der Satzung). Ob ein regelmäßig gezahlter Bonus faktisch doch zur Aussicht auf Lohn wird, ist offen – Fachleute fragen.
 
 - **Vorteile ohne Geldwert.** Die Zelle kann Menschen in der Kennenlernzeit Vorrang beim Wohnplatz, Weiterbildung und Mitsprache mit beratender Stimme einräumen (Konzept, noch nicht in der Satzung).
 

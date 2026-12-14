@@ -95,7 +95,7 @@
       ]
     }
   ],
-  "allowlistNote": "Strikte Allowlist laut E1-WISSENSINVENTAR (Zugriffsstufe). public: nur ausdrücklich öffentlich. mitmacher: public plus Gremien-Ja (07 v22.70.0, Satzung außen v9.1.4, 08a v2.0.3, Normen-Kurz). Satzung schlank v9.0.5, 11_BWGV, Steuer-Briefing, Dok 15, Förderung, Annahmen, INTERN_*, ROTH-*, BUSINESSPLAN intern. Vorrang bei gleicher Version: DOKUMENTE/ und Root-Finanzen vor DRIVE/MDs. Alte Satzung v7.51–7.54, v8.3 und unversionierte 08a werden nicht indexiert.",
+  "allowlistNote": "Strikte Allowlist laut E1-WISSENSINVENTAR (Zugriffsstufe). public: nur ausdrücklich öffentlich. mitmacher: public plus Gremien-Ja (07 v22.72.0, Satzung außen v9.1.4, 08a v2.0.3, Normen-Kurz). Satzung schlank v9.0.5, 11_BWGV, Steuer-Briefing, Dok 15, Förderung, Annahmen, INTERN_*, ROTH-*, BUSINESSPLAN intern. Vorrang bei gleicher Version: DOKUMENTE/ und Root-Finanzen vor DRIVE/MDs. Alte Satzung v7.51–7.54, v8.3 und unversionierte 08a werden nicht indexiert.",
   "publicAllowlist": [
     {
       "rel": "DRIVE/MDs/01-aussenkontakt/BtMM_00-einfach-erklaert-start-hier_v1.18.0_2026-11-26.md",

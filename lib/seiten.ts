@@ -85,7 +85,7 @@ export const SEITEN = {
     pfad: '/faq',
     titel: 'FAQ – Häufige Fragen zu BtMM',
     beschreibung:
-      'Kurze Antworten zu BtMM: Haftung, Anteil und Kündigung, BtMM-Coin, Mitmachen ab 18 und was noch offen ist.',
+      'Kurze Antworten zu BtMM: Haftung, Anteil und Kündigung, BtMM-Coin, Mitmachen ab 16 und was noch offen ist.',
     kurz: 'FAQ',
     bereich: 'kern',
   },
