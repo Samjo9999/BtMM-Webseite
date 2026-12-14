@@ -45,7 +45,7 @@ a:focus-visible,.ed-btn:focus-visible,summary:focus-visible{outline:2px solid va
 .ed-more{font:400 13px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid currentColor;display:inline-block;padding:6px 0 4px}
 .ed-more:hover{color:var(--plum)}
 .ed-ctas{display:flex;flex-wrap:wrap;gap:14px}
-.ed-note{font-size:16px;color:var(--soft);border-left:2px solid var(--violet);padding:4px 0 4px 16px;margin-top:24px;max-width:46em}
+.ed-note{font-size:16px;color:var(--soft);border-top:2px solid var(--violet);border-bottom:2px solid var(--violet);border-left:0;border-radius:0;padding:14px 0;margin-top:24px;max-width:46em}
 
 /* Kopf */
 .ed-top{background:var(--night);color:#f1e9ee;font:400 12px/1.4 var(--mono);text-transform:uppercase;letter-spacing:.12em;padding:6px var(--gut);display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;align-items:center}
@@ -277,6 +277,8 @@ footer.ed-footer .ed-fine{grid-column:1/-1;border-top:1px solid var(--line);padd
 .ed-hero.ed-full .ed-copy{max-width:640px}
 .ed-hero.ed-full .ed-logo{width:112px;height:112px;margin:0 0 16px -12px}
 .ed-hero.ed-full h1{color:#f7f4ef}
+/* globals.css setzt main h1 { … !important } (Pflaume). Auf dem dunklen Hero-Overlay muss die H1 hell bleiben. */
+body.ed-body main .ed-hero.ed-full h1{color:#f7f4ef!important}
 .ed-hero.ed-full h1 em{color:#d49ad7}
 .ed-hero.ed-full .ed-lead{color:#e6dbe7}
 .ed-hero.ed-full .ed-hint{color:#d6c6d8}

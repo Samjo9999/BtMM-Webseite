@@ -26,7 +26,8 @@
   --btb-dunkel: #2b1630;
   --btb-weiss:  #ffffff;
 
-  --font-garamond: var(--font-garamond), 'EB Garamond', Garamond, Georgia, serif;
+  /* next/font setzt --font-eb-garamond auf <html>; kein Selbstbezug, sonst ist die Variable ungültig. */
+  --font-garamond: var(--font-eb-garamond), 'EB Garamond', Garamond, Georgia, serif;
 }
 
 * {
