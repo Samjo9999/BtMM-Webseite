@@ -1,0 +1,131 @@
+{
+  "skip": "К содержанию",
+  "topBar": {
+    "status": "Кооператив в создании · ещё не основан · Старт в Freiburg, цель — весь мир",
+    "ariaWeitere": "Weitere Seiten"
+  },
+  "brand": {
+    "aria": "BtMM, zur Startseite",
+    "nameLine1": "Back to Meaning",
+    "nameLine2": "Maximization",
+    "full": "Back to Meaning Maximization"
+  },
+  "nav": {
+    "ariaMain": "Hauptnavigation",
+    "ariaMenu": "Menü",
+    "menuSummary": "Menü",
+    "start": "Главная",
+    "idee": "Идея",
+    "soFunktioniertEs": "Как это работает",
+    "gemeinschaft": "Сообщество",
+    "derWeg": "Путь",
+    "mitmachen": "Участвовать",
+    "ehrlichGesagt": "Честно говоря",
+    "app": "Приложение",
+    "shop": "Магазин",
+    "ueberSamjo": "О Samjo",
+    "dokumente": "Документы",
+    "lernpfad": "Простыми словами",
+    "rechner": "Калькулятор",
+    "btmmKi": "ИИ BtMM",
+    "impressum": "Выходные данные",
+    "presse": "Пресса",
+    "kontakt": "Контакт"
+  },
+  "cta": {
+    "kennenlernen": "Познакомиться",
+    "menue": "Меню",
+    "offenAbend": "Zum offenen Abend",
+    "offenAbendSubject": "Offener Abend",
+    "terminAnfragen": "Termin anfragen",
+    "mehrMitmachen": "Mehr zum Mitmachen",
+    "zurApp": "Zur App",
+    "zumShop": "Zum Shop",
+    "zugangscodeAnfragen": "Zugangscode anfragen",
+    "zugangscodeSubject": "Zugangscode für die App"
+  },
+  "aria": {
+    "weitereSeiten": "Другие страницы",
+    "zurStartseite": "BtMM, на главную",
+    "hauptnavigation": "Основная навигация",
+    "menue": "Меню",
+    "seiten": "Страницы",
+    "kontakt": "Контакт и ещё"
+  },
+  "contact": {
+    "email": "office@b-t-m-m.com",
+    "mailOr": "Или напишите напрямую на",
+    "fragenAnKi": "Вопросы к ИИ BtMM",
+    "lernpfadVideos": "Концепция в коротких видео",
+    "loginApp": "Login zur BtMM-App",
+    "impressumDatenschutz": "Impressum und Datenschutz"
+  },
+  "footer": {
+    "disclaimer": "BtMM – Back to Meaning Maximization — планируемый зарегистрированный кооператив. Он ещё не основан. Все сведения — черновики и модельные расчёты, не юридическая или налоговая консультация.",
+    "ariaSeiten": "Seiten",
+    "ariaKontakt": "Kontakt und mehr",
+    "dieIdee": "Die Idee",
+    "dieApp": "Die App",
+    "lernpfad": "Концепция в коротких видео",
+    "btmmKi": "Вопросы к ИИ BtMM",
+    "appLogin": "Вход в приложение BtMM",
+    "fine": "По состоянию на декабрь 2026 · Цифры из калькулятора BtMM, реалистичный сценарий, округлено · Фото: Unsplash и Pexels (свободная лицензия), фото Freiburg — Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), экраны приложения и логотип: BtMM",
+    "links": {
+      "idee": "Die Idee",
+      "soFunktioniertEs": "So funktioniert es",
+      "gemeinschaft": "Gemeinschaft",
+      "derWeg": "Der Weg",
+      "mitmachen": "Mitmachen",
+      "ehrlichGesagt": "Ehrlich gesagt",
+      "app": "Die App",
+      "shop": "Shop",
+      "ueberSamjo": "Über Samjo",
+      "dokumente": "Dokumente"
+    }
+  },
+  "tocAria": "На этой странице",
+  "weiter": "Далее",
+  "images": {
+    "logo": "/images/editorial/btmm-logo.webp",
+    "logoHell": "/images/editorial/btmm-logo-hell.webp",
+    "logoAlt": "Логотип BtMM"
+  },
+  "ki": {
+    "label": "ИИ BtMM",
+    "titel": "Задать вопросы о BtMM",
+    "lead": "ИИ BtMM знает публичные документы и страницы. Отвечает кратко, по фактам и на вашем языке — без выдуманных цифр.",
+    "begruessung": "Здравствуйте. Спросите меня всё о BtMM: идея, участие, деньги, сообщество или открытые вопросы.",
+    "frageLabel": "Ваш вопрос",
+    "placeholder": "напр. Что такое BtMM-coin?",
+    "senden": "Спросить",
+    "warten": "Минуту …",
+    "du": "Вы",
+    "bot": "ИИ BtMM",
+    "hinweis": "Это не консультация. Ответы могут содержать ошибки. При неясности ИИ отсылает к документам и страницам. Ограничено для каждого посетителя.",
+    "statusAus": "ИИ BtMM сейчас здесь недоступен. Смотрите документы или напишите на office@b-t-m-m.com.",
+    "statusLimit": "На сейчас достаточно вопросов. Загляните позже или читайте документы.",
+    "statusDeckel": "Дневной лимит ИИ BtMM исчерпан. Попробуйте завтра или читайте документы.",
+    "statusZuLang": "Вопрос слишком длинный. Сократите его до 600 символов.",
+    "statusSensibel": "На это я не могу ответить. Спросите что-то другое о BtMM.",
+    "statusEnde": "Для этого разговора достаточно. Продолжайте на страницах или в документах.",
+    "statusUngueltig": "Запрос был недействителен. Переформулируйте вопрос.",
+    "statusFehler": "Возникла техническая проблема. Попробуйте ещё раз чуть позже."
+  },
+  "next": {
+    "weiter": "Далее"
+  },
+  "dokumenteSeite": {
+    "teilen": "Поделиться ссылкой",
+    "kopiert": "Ссылка скопирована",
+    "fehler": "Сейчас скопировать не удалось"
+  },
+  "urheber": {
+    "titel": "Авторское право и условия использования",
+    "rechte": "© 2026 Johannes-Samuel Gartzke (BtMM – Back to Meaning Maximization). Все права защищены.",
+    "lesen": "Содержание и документы на этой странице охраняются авторским правом и предназначены исключительно для личного чтения на этом сайте.",
+    "zustimmung": "Делиться ссылкой на эту страницу явно приветствуется. Любое воспроизведение, распространение, доведение до всеобщего сведения, переработка или коммерческое использование — в том числе частичное — требует предварительного письменного согласия. Законные ограничения (например право цитирования по § 51 UrhG с указанием источника) сохраняются.",
+    "anfragen": "Запросы:",
+    "kurz": "© 2026 Johannes-Samuel Gartzke (BtMM). Все права защищены. Только для личного чтения на этом сайте. Делиться ссылкой приветствуется.",
+    "mehr": "Полный текст"
+  }
+}

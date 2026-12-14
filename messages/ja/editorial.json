@@ -1,0 +1,131 @@
+{
+  "skip": "本文へ",
+  "topBar": {
+    "status": "協同組合の準備中 · まだ設立されていません · Freiburg から始め、世界を目指します",
+    "ariaWeitere": "Weitere Seiten"
+  },
+  "brand": {
+    "aria": "BtMM, zur Startseite",
+    "nameLine1": "Back to Meaning",
+    "nameLine2": "Maximization",
+    "full": "Back to Meaning Maximization"
+  },
+  "nav": {
+    "ariaMain": "Hauptnavigation",
+    "ariaMenu": "Menü",
+    "menuSummary": "Menü",
+    "start": "ホーム",
+    "idee": "理念",
+    "soFunktioniertEs": "仕組み",
+    "gemeinschaft": "共同体",
+    "derWeg": "道のり",
+    "mitmachen": "参加する",
+    "ehrlichGesagt": "率直に言うと",
+    "app": "アプリ",
+    "shop": "ショップ",
+    "ueberSamjo": "Samjo について",
+    "dokumente": "書類",
+    "lernpfad": "わかりやすく",
+    "rechner": "計算機",
+    "btmmKi": "BtMM AI",
+    "impressum": "特定商取引・法的情報",
+    "presse": "プレス",
+    "kontakt": "お問い合わせ"
+  },
+  "cta": {
+    "kennenlernen": "知り合う",
+    "menue": "メニュー",
+    "offenAbend": "Zum offenen Abend",
+    "offenAbendSubject": "Offener Abend",
+    "terminAnfragen": "Termin anfragen",
+    "mehrMitmachen": "Mehr zum Mitmachen",
+    "zurApp": "Zur App",
+    "zumShop": "Zum Shop",
+    "zugangscodeAnfragen": "Zugangscode anfragen",
+    "zugangscodeSubject": "Zugangscode für die App"
+  },
+  "aria": {
+    "weitereSeiten": "その他のページ",
+    "zurStartseite": "BtMM、ホームへ",
+    "hauptnavigation": "メインナビ",
+    "menue": "メニュー",
+    "seiten": "ページ",
+    "kontakt": "連絡先とその他"
+  },
+  "contact": {
+    "email": "office@b-t-m-m.com",
+    "mailOr": "または直接メール",
+    "fragenAnKi": "BtMM AI に質問",
+    "lernpfadVideos": "短い動画で見る構想",
+    "loginApp": "Login zur BtMM-App",
+    "impressumDatenschutz": "Impressum und Datenschutz"
+  },
+  "footer": {
+    "disclaimer": "BtMM – Back to Meaning Maximization は計画中の登記協同組合です。まだ設立されていません。記載は草案とモデル計算であり、法務・税務の助言ではありません。",
+    "ariaSeiten": "Seiten",
+    "ariaKontakt": "Kontakt und mehr",
+    "dieIdee": "Die Idee",
+    "dieApp": "Die App",
+    "lernpfad": "短い動画で見る構想",
+    "btmmKi": "BtMM AI に質問",
+    "appLogin": "BtMM アプリにログイン",
+    "fine": "2026年12月時点 · BtMM計算機の数値（現実的シナリオ、四捨五入） · 写真：Unsplash / Pexels（フリーライセンス）、Freiburg写真：Ozkantarik（Wikimedia Commons、CC BY-SA 4.0）、アプリ画面とロゴ：BtMM",
+    "links": {
+      "idee": "Die Idee",
+      "soFunktioniertEs": "So funktioniert es",
+      "gemeinschaft": "Gemeinschaft",
+      "derWeg": "Der Weg",
+      "mitmachen": "Mitmachen",
+      "ehrlichGesagt": "Ehrlich gesagt",
+      "app": "Die App",
+      "shop": "Shop",
+      "ueberSamjo": "Über Samjo",
+      "dokumente": "Dokumente"
+    }
+  },
+  "tocAria": "このページで",
+  "weiter": "次へ",
+  "images": {
+    "logo": "/images/editorial/btmm-logo.webp",
+    "logoHell": "/images/editorial/btmm-logo-hell.webp",
+    "logoAlt": "BtMM ロゴ"
+  },
+  "ki": {
+    "label": "BtMM AI",
+    "titel": "BtMM について質問する",
+    "lead": "BtMM AI は公開書類とページを把握しています。短く事実に沿い、あなたの言語で答えます。数字の捏造はしません。",
+    "begruessung": "こんにちは。BtMM について何でも聞いてください：理念、参加、お金、共同体、未解決の点。",
+    "frageLabel": "あなたの質問",
+    "placeholder": "例：BtMMコインとは？",
+    "senden": "質問する",
+    "warten": "少々お待ちください …",
+    "du": "あなた",
+    "bot": "BtMM AI",
+    "hinweis": "助言ではありません。回答に誤りがある場合があります。不明な点は書類とページを案内します。訪問者ごとに制限があります。",
+    "statusAus": "いまここでは BtMM AI を使えません。書類を見るか office@b-t-m-m.com へ書いてください。",
+    "statusLimit": "当面の質問回数に達しました。後でもう一度来るか、書類を続けてください。",
+    "statusDeckel": "本日の BtMM AI 枠を使い切りました。明日また試すか、書類を読んでください。",
+    "statusZuLang": "質問が長すぎます。600文字以内に短くしてください。",
+    "statusSensibel": "それには答えられません。BtMM について別の質問をしてください。",
+    "statusEnde": "この会話は十分です。ページや書類で続けてください。",
+    "statusUngueltig": "リクエストが無効でした。質問を言い換えてください。",
+    "statusFehler": "技術的な問題がありました。しばらくしてからもう一度お試しください。"
+  },
+  "next": {
+    "weiter": "次へ"
+  },
+  "dokumenteSeite": {
+    "teilen": "リンクを共有",
+    "kopiert": "リンクをコピーしました",
+    "fehler": "いまはコピーできません"
+  },
+  "urheber": {
+    "titel": "著作権と利用上の注意",
+    "rechte": "© 2026 Johannes-Samuel Gartzke（BtMM – Back to Meaning Maximization）。不許複製。",
+    "lesen": "このページの内容と文書は著作権で保護され、このウェブサイトでの個人的な閲覧に限られます。",
+    "zustimmung": "このページへのリンクを共有することは、はっきりと歓迎します。複製、頒布、公衆への提供、改変、商用利用は、一部であっても、事前の書面による同意が必要です。法定の制限（たとえばドイツ著作権法第51条の引用。出典の表示を含む）は影響を受けません。",
+    "anfragen": "問い合わせ：",
+    "kurz": "© 2026 Johannes-Samuel Gartzke（BtMM）。不許複製。このサイトでの個人的な閲覧に限ります。リンクの共有は歓迎します。",
+    "mehr": "全文"
+  }
+}

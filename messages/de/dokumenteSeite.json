@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "titel": "Dokumente – BtMM",
+    "beschreibung": "Öffentliche BtMM-Dokumente als PDF, nach Themen geordnet: Einstieg, Konzept und Gründung, Satzung und Ordnungen, Wirtschaft und Finanzen, Gemeinschaft und Vorsorge, Handwerk und Berufe, Ideen."
+  },
+  "hero": {
+    "label": "Dokumente",
+    "h1": "Alles offen",
+    "h1Em": "nachzulesen",
+    "lead": "Rund 30 Dokumente als PDF, vom einfachen Einstieg bis zum Vollkonzept. Alles sind Entwürfe, keine Rechts- oder Steuerberatung. Die Nummern zeigen eine sinnvolle Lesereihenfolge.",
+    "toc": [
+      {
+        "href": "#einstieg",
+        "label": "Einstieg"
+      },
+      {
+        "href": "#konzept",
+        "label": "Konzept"
+      },
+      {
+        "href": "#satzung",
+        "label": "Satzung"
+      },
+      {
+        "href": "#wirtschaft",
+        "label": "Wirtschaft"
+      },
+      {
+        "href": "#gemeinschaft",
+        "label": "Gemeinschaft"
+      },
+      {
+        "href": "#handwerk",
+        "label": "Handwerk"
+      }
+    ],
+    "highlights": [
+      {
+        "wert": "00",
+        "titel": "Neu hier?",
+        "text": "Fang mit „BtMM einfach erklärt“ an. Es zeigt am Ende, welches Dokument für dich das nächste ist."
+      },
+      {
+        "wert": "07",
+        "titel": "Alles genau wissen?",
+        "text": "Das Vollkonzept rechnet jeden Posten nach und zeigt bei jeder Aussage, ob sie belegt oder gesetzt ist."
+      }
+    ]
+  },
+  "gruppen": [
+    {
+      "id": "einstieg",
+      "label": "Einstieg",
+      "titel": "Wer BtMM ist und wie du reinkommst",
+      "docs": [
+        {
+          "code": "00",
+          "href": "/pdf/00-einfach-erklaert.pdf",
+          "titel": "BtMM einfach erklärt",
+          "text": "Das Ganze in einfacher Sprache, mit Wegweiser",
+          "badge": "PDF"
+        },
+        {
+          "code": "01",
+          "href": "/pdf/01-einfuehrung.pdf",
+          "titel": "Einführung",
+          "text": "Der Kern in zehn Minuten",
+          "badge": "PDF"
+        },
+        {
+          "code": "02",
+          "href": "/pdf/02-aufruf-beteiligung.pdf",
+          "titel": "Aufruf zur Beteiligung",
+          "text": "Wie du mitmachen kannst, je nachdem, wie nah du bist",
+          "badge": "PDF"
+        },
+        {
+          "code": "06",
+          "href": "/pdf/06-gute-gruende.pdf",
+          "titel": "Gute Gründe",
+          "text": "Zum Weitersagen, mit dem Haken immer dabei",
+          "badge": "PDF"
+        },
+        {
+          "code": "28",
+          "href": "/pdf/28-aufnahme-kurz-erklaert.pdf",
+          "titel": "So wirst du Mitglied",
+          "text": "Der Weg in fünf Schritten",
+          "badge": "PDF"
+        },
+        {
+          "code": "29",
+          "href": "/pdf/29-der-keim.pdf",
+          "titel": "Der Keim",
+          "text": "Was die ersten drei tun, bevor gegründet wird",
+          "badge": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "konzept",
+      "label": "Konzept und Gründung",
+      "titel": "Das Gesamtkonzept und der Weg zur Gründung",
+      "docs": [
+        {
+          "code": "07",
+          "href": "/pdf/07-konzept.pdf",
+          "titel": "Vollkonzept",
+          "text": "Alles im Detail, mit Rechnungen und Quellen",
+          "badge": "PDF"
+        },
+        {
+          "code": "03",
+          "href": "/pdf/03-einladung-gruendung.pdf",
+          "titel": "Einladung zur Gründung",
+          "text": "Was es heißt, Gründungsmitglied zu sein",
+          "badge": "PDF"
+        },
+        {
+          "code": "17",
+          "href": "/pdf/17-grosser-fahrplan.pdf",
+          "titel": "Der große Fahrplan",
+          "text": "Die Treppe der Meilensteine",
+          "badge": "PDF"
+        },
+        {
+          "code": "15",
+          "href": "/pdf/15-geschaeftsmodell.pdf",
+          "titel": "Geschäftsmodell",
+          "text": "Planung der ersten fünf Jahre für den Prüfungsverband",
+          "badge": "PDF"
+        },
+        {
+          "code": "25",
+          "href": "/pdf/25-ehrliche-bilanz.pdf",
+          "titel": "Ehrliche Bilanz",
+          "text": "Wo es am dünnsten ist",
+          "badge": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "satzung",
+      "label": "Satzung und Ordnungen",
+      "titel": "Entwürfe, noch nicht beschlossen",
+      "docs": [
+        {
+          "code": "08",
+          "href": "/pdf/08-satzung.pdf",
+          "titel": "Satzung der geplanten BtMM eG",
+          "text": "Zur Vorabprüfung durch den Prüfungsverband",
+          "badge": "PDF"
+        },
+        {
+          "code": "08a",
+          "href": "/pdf/08a-ordnungen.pdf",
+          "titel": "Ordnungen",
+          "text": "Regeln, die die Generalversammlung beschließt",
+          "badge": "PDF"
+        },
+        {
+          "code": "31",
+          "href": "/pdf/31-coin-ordnung.pdf",
+          "titel": "Coin-Ordnung",
+          "text": "Willkommens-, Bonus- und Tausch-Coins",
+          "badge": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "wirtschaft",
+      "label": "Wirtschaft und Finanzen",
+      "titel": "Wie in BtMM gewirtschaftet wird",
+      "docs": [
+        {
+          "code": "04",
+          "href": "/pdf/04-wirtschaften-anleitung.pdf",
+          "titel": "Wirtschaften im System",
+          "text": "Stunden, Coins und Überschuss Schritt für Schritt",
+          "badge": "PDF"
+        },
+        {
+          "code": "19",
+          "href": "/pdf/19-soziale-zahlen.pdf",
+          "titel": "Soziale Zahlen",
+          "text": "Beiträge, Solidarfonds, Rente und Krankenversicherung",
+          "badge": "PDF"
+        },
+        {
+          "code": "16",
+          "href": "/pdf/16-schnelle-einnahmen.pdf",
+          "titel": "Schnelle Einnahmen",
+          "text": "35 Möglichkeiten, von, bis und ab wann",
+          "badge": "PDF"
+        },
+        {
+          "code": "21",
+          "href": "/pdf/21-bildung-finanzieren.pdf",
+          "titel": "Bildung finanzieren",
+          "text": "Der Qualifizierungsfonds",
+          "badge": "PDF"
+        },
+        {
+          "code": "26",
+          "href": "/pdf/26-fairer-handel.pdf",
+          "titel": "Fairer Handel",
+          "text": "Innen Selbstkosten, außen fairer Marktpreis",
+          "badge": "PDF"
+        },
+        {
+          "code": "27",
+          "href": "/pdf/27-kreislauf.pdf",
+          "titel": "Kreislauf",
+          "text": "Reparieren, Tauschen, Weitergeben",
+          "badge": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "gemeinschaft",
+      "label": "Gemeinschaft und Vorsorge",
+      "titel": "Zusammenleben, Mitbestimmung, Absicherung",
+      "docs": [
+        {
+          "code": "05",
+          "href": "/pdf/05-gemeinschaftskultur.pdf",
+          "titel": "Leben im System",
+          "text": "Die gelebte Haltung",
+          "badge": "PDF"
+        },
+        {
+          "code": "18",
+          "href": "/pdf/18-demokratie-schluessel.pdf",
+          "titel": "Der Demokratie-Schlüssel",
+          "text": "Wer was entscheidet",
+          "badge": "PDF"
+        },
+        {
+          "code": "22",
+          "href": "/pdf/22-heilen-schuetzen-vorbeugen.pdf",
+          "titel": "Heilen, Schützen, Vorbeugen",
+          "text": "Das Immunsystem der Gemeinschaft",
+          "badge": "PDF"
+        },
+        {
+          "code": "23",
+          "href": "/pdf/23-ausfall-versorgung.pdf",
+          "titel": "Wenn jemand ausfällt",
+          "text": "Ausfall-Plan, Vertretungen, Notfallkarte",
+          "badge": "PDF"
+        },
+        {
+          "code": "24",
+          "href": "/pdf/24-partner-werden.pdf",
+          "titel": "Partner werden",
+          "text": "Fünf Stufen, auch für Unternehmen",
+          "badge": "PDF"
+        }
+      ]
+    },
+    {
+      "id": "handwerk",
+      "label": "Handwerk, Berufe, Ideen",
+      "titel": "Was du darfst und was noch kommen kann",
+      "docs": [
+        {
+          "code": "11",
+          "href": "/pdf/11-handwerk-ergaenzung.pdf",
+          "titel": "Handwerk und Zulassungen",
+          "text": "Gewerbe, Eigenleistung, Gäste und Sicherheit",
+          "badge": "PDF"
+        },
+        {
+          "code": "12",
+          "href": "/pdf/12-handwerk-zulassungen.pdf",
+          "titel": "Meisterpflicht im Detail",
+          "text": "Wege zum Meister, auch mit wenig Geld",
+          "badge": "PDF"
+        },
+        {
+          "code": "20",
+          "href": "/pdf/20-berufe-ohne-abschluss.pdf",
+          "titel": "Berufe ohne Abschluss",
+          "text": "83 Tätigkeiten in fünf Stufen",
+          "badge": "PDF"
+        },
+        {
+          "code": "30",
+          "href": "/pdf/30-gewerbe-katalog.pdf",
+          "titel": "Gewerbe-Katalog",
+          "text": "Welche Gewerbe zu BtMM passen",
+          "badge": "PDF"
+        },
+        {
+          "code": "13",
+          "href": "/pdf/13-ideen-horizonte.pdf",
+          "titel": "Ideen und Horizonte",
+          "text": "Was später kommen kann",
+          "badge": "PDF"
+        }
+      ]
+    }
+  ],
+  "note": "Die Rechner zu den Dokumenten (Excel) stehen auf der Seite Rechner. Neue Entwürfe, etwa zu Direktkrediten und zum Jahreskreis-Abo, erscheinen hier, sobald sie geprüft sind.",
+  "noteRechnerHref": "/rechner",
+  "noteRechnerLabel": "Rechner"
+}

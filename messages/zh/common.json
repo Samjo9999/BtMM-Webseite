@@ -5,7 +5,7 @@
     "koerperarbeit": "身体放松",
     "angebote": "服务",
     "mitmachen": "参与",
-    "lernpfad": "学习路径",
+    "lernpfad": "简明讲解",
     "ueberSamjo": "关于 Samjo",
     "rechner": "计算器",
     "app": "应用",
@@ -57,7 +57,16 @@
     "pflichtfeld": "必填项",
     "senden": "发送留言",
     "erfolg": "留言发送成功！我们将尽快回复您。",
-    "fehler": "发送失败。请重试或直接写信给我们。"
+    "fehler": "发送失败。请重试或直接写信给我们。",
+    "datenschutz": "提交后，您的信息会通过电子邮件发给我们，以便回复。详见<link>隐私声明</link>。",
+    "fehlerName": "姓名至少需要 2 个字符",
+    "fehlerNameLang": "姓名过长",
+    "fehlerEmail": "请输入有效的电子邮件地址",
+    "fehlerEmailLang": "电子邮件地址过长",
+    "fehlerNachricht": "留言至少需要 10 个字符",
+    "fehlerNachrichtLang": "留言过长（最多 5000 个字符）",
+    "fehlerTelefon": "电话号码过长",
+    "fehlerBetreff": "主题过长"
   },
   "language": {
     "de": "Deutsch",
@@ -147,8 +156,8 @@
       "beschreibung": "Samjo，Back to Meaning Maximization 的发起人：在黑森林边的 Happy Farm 长大，手艺人，坦然谈及自己的诊断。BtMM 的想法是如何产生的。"
     },
     "lernpfad": {
-      "kurz": "学习路径",
-      "beschreibung": "九个带示例的短视频：共享、创立、同等时薪、盈余、Coins、共同决策、后果和缺勤。BtMM 尚未成立。"
+      "kurz": "简明讲解",
+      "beschreibung": "用短片讲解 BtMM 构想：依照完整构想的顺序共二十一章，每章有一句核心意思。章节短片正在制作。BtMM 尚未成立。"
     },
     "rechner": {
       "kurz": "计算器",
@@ -181,8 +190,8 @@
       "unterzeile": "关于合作社、共享和共同体的指南。本栏目正在扩充。"
     },
     "lernpfad": {
-      "titel": "学习路径",
-      "unterzeile": "九个步骤：从第一句话到最难的规则"
+      "titel": "简明讲解",
+      "unterzeile": "用短片讲解这一构想"
     },
     "ueberSamjo": {
       "titel": "关于 Samjo",

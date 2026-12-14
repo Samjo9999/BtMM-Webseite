@@ -23,7 +23,10 @@ export default getRequestConfig(async ({ requestLocale }) => {
     }
   }
 
-  const [common, home, konzept, koerperarbeit, faq, presse, angebote, app, zellen, rechner, heroBilder] = await Promise.all([
+  const [
+    common, home, konzept, koerperarbeit, faq, presse, angebote, app, zellen, rechner, heroBilder,
+    editorial, idee, soFunktioniertEs, gemeinschaft, derWeg, mitmachen, ehrlichGesagt, shop, ueberSamjo, dokumenteSeite,
+  ] = await Promise.all([
     loadMessages('common'),
     loadMessages('home'),
     loadMessages('konzept'),
@@ -35,6 +38,16 @@ export default getRequestConfig(async ({ requestLocale }) => {
     loadMessages('zellen'),
     loadMessages('rechner'),
     loadMessages('heroBilder'),
+    loadMessages('editorial'),
+    loadMessages('idee'),
+    loadMessages('so-funktioniert-es'),
+    loadMessages('gemeinschaft'),
+    loadMessages('der-weg'),
+    loadMessages('mitmachen'),
+    loadMessages('ehrlich-gesagt'),
+    loadMessages('shop'),
+    loadMessages('ueber-samjo'),
+    loadMessages('dokumenteSeite'),
   ])
 
   // Interessenliste: alle Sprachen in einer Datei (messages/interesse.json), Fallback Englisch
@@ -43,6 +56,10 @@ export default getRequestConfig(async ({ requestLocale }) => {
 
   return {
     locale,
-    messages: { common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, zellen, rechner, heroBilder },
+    messages: {
+      common, home, konzept, koerperarbeit, faq, presse, angebote, app, interesse, zellen, rechner, heroBilder,
+      editorial, idee, 'so-funktioniert-es': soFunktioniertEs, gemeinschaft, 'der-weg': derWeg,
+      mitmachen, 'ehrlich-gesagt': ehrlichGesagt, shop, 'ueber-samjo': ueberSamjo, dokumenteSeite,
+    },
   }
 })

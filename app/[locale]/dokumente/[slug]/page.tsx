@@ -2,11 +2,11 @@ import { BildKopf } from '@/components/btmm/BildKopf'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
-import { Download } from 'lucide-react'
+import { DokumenteLeiste } from '@/components/editorial/DokumenteLeiste'
 import { DokumentInhalt } from '@/components/DokumentInhalt'
 import { BRAND_FULL } from '@/lib/brand'
 import { openGraphFuer, twitterFuer } from '@/lib/seiten'
-import { lesen, slugs, gruppiert, beschreibung, pfad, downloadName, SITE } from '@/lib/dokumente-web.mjs'
+import { lesen, slugs, gruppiert, beschreibung, pfad, SITE } from '@/lib/dokumente-web.mjs'
 
 // Die Dokumente gibt es nur auf Deutsch. Andere Sprachen zeigen einen Hinweis und verweisen auf den deutschen Text.
 export const dynamic = 'force-static'
@@ -41,15 +41,12 @@ export default function DokumentSeite({ params }: { params: { locale: string; sl
     <BildKopf h="h12" />
     <section className="section" style={{ background: 'var(--btb-weiss)' }}>
       <div className="container-btb" style={{ maxWidth: 900 }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.75rem', margin: '0 0 1.5rem', paddingBottom: '1rem', borderBottom: '2px solid var(--btb-creme)' }}>
-          <nav aria-label="Brotkrumen" style={{ fontSize: '0.9rem', display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-            <Link href={`/${params.locale}/dokumente`} style={{ color: 'var(--btb-oliv)' }}>Alle Dokumente</Link>
-            {gruppe && <span style={{ opacity: 0.6 }}>/ {gruppe.titel}</span>}
-          </nav>
-          <a href={`/dokumente/${d.slug}.md`} download={downloadName(d)} className="btn-secondary" style={knopf}>
-            <Download size={16} aria-hidden="true" />
-            Markdown herunterladen
-          </a>
+        <nav aria-label="Brotkrumen" style={{ fontSize: '0.9rem', display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '1.25rem' }}>
+          <Link href={`/${params.locale}/dokumente`} style={{ color: 'var(--btb-oliv)' }}>Alle Dokumente</Link>
+          {gruppe && <span style={{ opacity: 0.6 }}>/ {gruppe.titel}</span>}
+        </nav>
+        <div style={{ margin: '0 0 1.75rem' }}>
+          <DokumenteLeiste />
         </div>
 
         {deutsch ? (

@@ -31,10 +31,10 @@ def css(titel, version, stand):
     rechts = f"{titel} · Version {version}".replace('"', '\\"')
     unten = f"Stand {stand} – Seite ".replace('"', '\\"')
     return f"""
-@page {{ size: A4; margin: 24mm 20mm 22mm 20mm;
+@page {{ size: A4; margin: 24mm 20mm 28mm 20mm;
   @top-left {{ content: "Back to Meaning Maximization"; font: 8pt 'Liberation Serif'; color: {LILA}; }}
   @top-right {{ content: "{rechts}"; font: 8pt 'Liberation Serif'; color: {LILA}; }}
-  @bottom-center {{ content: "{unten}" counter(page) " von " counter(pages); font: 7.5pt 'Liberation Serif'; color: #666; }} }}
+  @bottom-center {{ content: "© 2026 Johannes-Samuel Gartzke (BtMM) · Alle Rechte vorbehalten · Nur zum Lesen auf b-t-m-m.com\\A{unten}" counter(page) " von " counter(pages); white-space: pre; font: 7pt 'Liberation Serif'; color: #666; }} }}
 html {{ font-family: 'Liberation Serif', 'DejaVu Serif', serif; font-size: 10pt; line-height: 1.45; color: #111; }}
 h1, h2, h3, h4 {{ color: {LILA}; line-height: 1.2; page-break-after: avoid; }}
 h1 {{ font-size: 17pt; margin: 6mm 0 3mm; bookmark-level: 1 }}

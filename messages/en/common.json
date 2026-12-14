@@ -5,7 +5,7 @@
     "koerperarbeit": "Body Work",
     "angebote": "Offerings",
     "mitmachen": "Join",
-    "lernpfad": "Learning path",
+    "lernpfad": "Simply explained",
     "ueberSamjo": "About Samjo",
     "rechner": "Calculators",
     "app": "App",
@@ -57,7 +57,16 @@
     "pflichtfeld": "Required field",
     "senden": "Send message",
     "erfolg": "Message sent successfully! We will get back to you shortly.",
-    "fehler": "Error sending message. Please try again or write to us directly."
+    "fehler": "Error sending message. Please try again or write to us directly.",
+    "datenschutz": "Sending the form emails your details to us so we can answer your enquiry. More is in the <link>privacy notice</link>.",
+    "fehlerName": "Name needs at least 2 characters",
+    "fehlerNameLang": "Name is too long",
+    "fehlerEmail": "Please enter a valid email address",
+    "fehlerEmailLang": "Email address is too long",
+    "fehlerNachricht": "Message needs at least 10 characters",
+    "fehlerNachrichtLang": "Message is too long (5000 characters at most)",
+    "fehlerTelefon": "Phone number is too long",
+    "fehlerBetreff": "Subject is too long"
   },
   "language": {
     "de": "Deutsch",
@@ -147,8 +156,8 @@
       "beschreibung": "Samjo, initiator of Back to Meaning Maximization: grew up on the Happy Farm at the edge of the Black Forest, craftsman, open about his diagnosis. How the idea for BtMM came about."
     },
     "lernpfad": {
-      "kurz": "Learning path",
-      "beschreibung": "Nine short videos with examples: sharing, founding, equal hourly pay, surplus, coins, deciding together, consequences and absence. BtMM is not founded yet."
+      "kurz": "Simply explained",
+      "beschreibung": "The BtMM concept in short videos: twenty-one chapters in the order of the full concept, each with its core idea. The chapter videos are in production. BtMM has not been founded yet."
     },
     "rechner": {
       "kurz": "Calculators",
@@ -181,8 +190,8 @@
       "unterzeile": "Guides on cooperatives, sharing and community. This section is growing."
     },
     "lernpfad": {
-      "titel": "Learning path",
-      "unterzeile": "In nine steps from the first sentence to the hardest rules"
+      "titel": "Simply explained",
+      "unterzeile": "The concept in short videos"
     },
     "ueberSamjo": {
       "titel": "About Samjo",

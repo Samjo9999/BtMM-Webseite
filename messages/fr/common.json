@@ -5,7 +5,7 @@
     "koerperarbeit": "Travail corporel",
     "angebote": "Offres",
     "mitmachen": "Participer",
-    "lernpfad": "Parcours",
+    "lernpfad": "Simplement expliqué",
     "ueberSamjo": "À propos de Samjo",
     "rechner": "Calculateurs",
     "app": "Appli",
@@ -57,7 +57,16 @@
     "pflichtfeld": "Champ obligatoire",
     "senden": "Envoyer le message",
     "erfolg": "Message envoyé avec succès ! Nous vous recontacterons sous peu.",
-    "fehler": "Erreur lors de l'envoi. Veuillez réessayer ou nous écrire directement."
+    "fehler": "Erreur lors de l'envoi. Veuillez réessayer ou nous écrire directement.",
+    "datenschutz": "L’envoi transmet vos informations par courriel afin que nous puissions répondre à votre demande. Plus de détails dans la <link>déclaration de confidentialité</link>.",
+    "fehlerName": "Le nom doit compter au moins 2 caractères",
+    "fehlerNameLang": "Le nom est trop long",
+    "fehlerEmail": "Veuillez saisir une adresse e-mail valide",
+    "fehlerEmailLang": "L’adresse e-mail est trop longue",
+    "fehlerNachricht": "Le message doit compter au moins 10 caractères",
+    "fehlerNachrichtLang": "Le message est trop long (5000 caractères au plus)",
+    "fehlerTelefon": "Le numéro de téléphone est trop long",
+    "fehlerBetreff": "L’objet est trop long"
   },
   "language": {
     "de": "Deutsch",
@@ -147,8 +156,8 @@
       "beschreibung": "Samjo, initiateur de Back to Meaning Maximization : a grandi à la Happy Farm, au bord de la Forêt-Noire, artisan, ouvert sur son diagnostic. Comment l'idée de BtMM est née."
     },
     "lernpfad": {
-      "kurz": "Parcours d'apprentissage",
-      "beschreibung": "Neuf courtes vidéos avec des exemples : partager, fonder, même salaire horaire, excédent, coins, décider ensemble, conséquences et absence. BtMM n'est pas encore fondée."
+      "kurz": "Simplement expliqué",
+      "beschreibung": "Le concept BtMM en courtes vidéos : vingt-et-un chapitres dans l’ordre du concept complet, chacun avec son idée centrale. Les vidéos de chapitre sont en préparation. BtMM n’est pas encore fondée."
     },
     "rechner": {
       "kurz": "Calculateurs",
@@ -181,8 +190,8 @@
       "unterzeile": "Des guides sur la coopérative, le partage et la communauté. Cette rubrique grandit."
     },
     "lernpfad": {
-      "titel": "Parcours d'apprentissage",
-      "unterzeile": "En neuf étapes, de la première phrase aux règles les plus difficiles"
+      "titel": "Simplement expliqué",
+      "unterzeile": "Le concept en courtes vidéos"
     },
     "ueberSamjo": {
       "titel": "À propos de Samjo",

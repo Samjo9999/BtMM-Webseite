@@ -5,7 +5,7 @@
     "koerperarbeit": "ボディワーク",
     "angebote": "サービス",
     "mitmachen": "参加する",
-    "lernpfad": "学びの道",
+    "lernpfad": "わかりやすく",
     "ueberSamjo": "Samjoについて",
     "rechner": "計算ツール",
     "app": "アプリ",
@@ -57,7 +57,16 @@
     "pflichtfeld": "必須項目",
     "senden": "メッセージを送信",
     "erfolg": "メッセージが正常に送信されました！まもなくご連絡いたします。",
-    "fehler": "送信エラーが発生しました。もう一度お試しいただくか、直接ご連絡ください。"
+    "fehler": "送信エラーが発生しました。もう一度お試しいただくか、直接ご連絡ください。",
+    "datenschutz": "送信すると、お問い合わせへの返信のため、入力内容がメールで届きます。詳しくは<link>プライバシーに関する記載</link>をご覧ください。",
+    "fehlerName": "名前は2文字以上にしてください",
+    "fehlerNameLang": "名前が長すぎます",
+    "fehlerEmail": "有効なメールアドレスを入力してください",
+    "fehlerEmailLang": "メールアドレスが長すぎます",
+    "fehlerNachricht": "メッセージは10文字以上にしてください",
+    "fehlerNachrichtLang": "メッセージが長すぎます（5000文字まで）",
+    "fehlerTelefon": "電話番号が長すぎます",
+    "fehlerBetreff": "件名が長すぎます"
   },
   "language": {
     "de": "Deutsch",
@@ -147,8 +156,8 @@
       "beschreibung": "Samjo、Back to Meaning Maximization の発起人：黒い森のふもとの Happy Farm で育った職人で、自分の診断についても率直に語ります。BtMMのアイデアが生まれた経緯。"
     },
     "lernpfad": {
-      "kurz": "学びの道",
-      "beschreibung": "例つきの短い動画9本：共有、設立、同じ時給、余剰、コイン、共に決めること、結果、働けないとき。BtMMはまだ設立されていません。"
+      "kurz": "わかりやすく",
+      "beschreibung": "短い動画で見る BtMM の構想。全構想の順に二十一章、それぞれに核となる一文。章の動画は制作中です。BtMM はまだ設立されていません。"
     },
     "rechner": {
       "kurz": "計算ツール",
@@ -181,8 +190,8 @@
       "unterzeile": "協同組合、共有、コミュニティについてのガイド。このコーナーは増えていきます。"
     },
     "lernpfad": {
-      "titel": "学びの道",
-      "unterzeile": "最初のひと言から最も難しいルールまで、9つのステップで"
+      "titel": "わかりやすく",
+      "unterzeile": "短い動画で見る構想"
     },
     "ueberSamjo": {
       "titel": "Samjoについて",

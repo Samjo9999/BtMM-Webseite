@@ -1,0 +1,131 @@
+{
+  "skip": "Aller au contenu",
+  "topBar": {
+    "status": "Coopérative en construction · pas encore fondée · Départ à Fribourg, horizon mondial",
+    "ariaWeitere": "Weitere Seiten"
+  },
+  "brand": {
+    "aria": "BtMM, zur Startseite",
+    "nameLine1": "Back to Meaning",
+    "nameLine2": "Maximization",
+    "full": "Back to Meaning Maximization"
+  },
+  "nav": {
+    "ariaMain": "Hauptnavigation",
+    "ariaMenu": "Menü",
+    "menuSummary": "Menü",
+    "start": "Accueil",
+    "idee": "Idée",
+    "soFunktioniertEs": "Comment ça marche",
+    "gemeinschaft": "Communauté",
+    "derWeg": "Le chemin",
+    "mitmachen": "Participer",
+    "ehrlichGesagt": "En toute honnêteté",
+    "app": "App",
+    "shop": "Boutique",
+    "ueberSamjo": "À propos de Samjo",
+    "dokumente": "Documents",
+    "lernpfad": "Simplement expliqué",
+    "rechner": "Calculateur",
+    "btmmKi": "IA BtMM",
+    "impressum": "Mentions légales",
+    "presse": "Presse",
+    "kontakt": "Contact"
+  },
+  "cta": {
+    "kennenlernen": "Faire connaissance",
+    "menue": "Menu",
+    "offenAbend": "Zum offenen Abend",
+    "offenAbendSubject": "Offener Abend",
+    "terminAnfragen": "Termin anfragen",
+    "mehrMitmachen": "Mehr zum Mitmachen",
+    "zurApp": "Zur App",
+    "zumShop": "Zum Shop",
+    "zugangscodeAnfragen": "Zugangscode anfragen",
+    "zugangscodeSubject": "Zugangscode für die App"
+  },
+  "aria": {
+    "weitereSeiten": "Autres pages",
+    "zurStartseite": "BtMM, vers l’accueil",
+    "hauptnavigation": "Navigation principale",
+    "menue": "Menu",
+    "seiten": "Pages",
+    "kontakt": "Contact et plus"
+  },
+  "contact": {
+    "email": "office@b-t-m-m.com",
+    "mailOr": "Ou écrivez directement à",
+    "fragenAnKi": "Questions à l’IA BtMM",
+    "lernpfadVideos": "Le concept en courtes vidéos",
+    "loginApp": "Login zur BtMM-App",
+    "impressumDatenschutz": "Impressum und Datenschutz"
+  },
+  "footer": {
+    "disclaimer": "BtMM – Back to Meaning Maximization est une coopérative enregistrée prévue. Elle n’est pas encore fondée. Toutes les informations sont des projets et des calculs modèles, pas un conseil juridique ou fiscal.",
+    "ariaSeiten": "Seiten",
+    "ariaKontakt": "Kontakt und mehr",
+    "dieIdee": "Die Idee",
+    "dieApp": "Die App",
+    "lernpfad": "Le concept en courtes vidéos",
+    "btmmKi": "Questions à l’IA BtMM",
+    "appLogin": "Connexion à l’app BtMM",
+    "fine": "État décembre 2026 · Chiffres du calculateur BtMM, scénario réaliste, arrondis · Photos : Unsplash et Pexels (licence libre), photo de Fribourg par Ozkantarik (Wikimedia Commons, CC BY-SA 4.0), écrans d’app et logo : BtMM",
+    "links": {
+      "idee": "Die Idee",
+      "soFunktioniertEs": "So funktioniert es",
+      "gemeinschaft": "Gemeinschaft",
+      "derWeg": "Der Weg",
+      "mitmachen": "Mitmachen",
+      "ehrlichGesagt": "Ehrlich gesagt",
+      "app": "Die App",
+      "shop": "Shop",
+      "ueberSamjo": "Über Samjo",
+      "dokumente": "Dokumente"
+    }
+  },
+  "tocAria": "Sur cette page",
+  "weiter": "Suite",
+  "images": {
+    "logo": "/images/editorial/btmm-logo.webp",
+    "logoHell": "/images/editorial/btmm-logo-hell.webp",
+    "logoAlt": "Logo BtMM"
+  },
+  "ki": {
+    "label": "IA BtMM",
+    "titel": "Poser des questions sur BtMM",
+    "lead": "L’IA BtMM connaît les documents et pages publics. Elle répond brièvement, factuellement et dans votre langue – sans inventer de chiffres.",
+    "begruessung": "Bonjour. Demandez-moi tout sur BtMM : idée, participation, argent, communauté ou points ouverts.",
+    "frageLabel": "Votre question",
+    "placeholder": "p. ex. Qu’est-ce qu’un coin BtMM ?",
+    "senden": "Demander",
+    "warten": "Un instant …",
+    "du": "Vous",
+    "bot": "IA BtMM",
+    "hinweis": "Pas un conseil. Les réponses peuvent contenir des erreurs. En cas de doute, l’IA renvoie aux documents et pages. Limité par visiteur.",
+    "statusAus": "L’IA BtMM n’est pas disponible ici pour le moment. Consultez les documents ou écrivez à office@b-t-m-m.com.",
+    "statusLimit": "Vous avez posé assez de questions pour l’instant. Revenez plus tard ou poursuivez dans les documents.",
+    "statusDeckel": "Le contingent quotidien de l’IA BtMM est épuisé. Réessayez demain ou lisez les documents.",
+    "statusZuLang": "La question est trop longue. Veuillez la raccourcir à 600 caractères maximum.",
+    "statusSensibel": "Je ne peux pas répondre à cela. Posez une autre question sur BtMM.",
+    "statusEnde": "C’est assez pour cette conversation. Continuez sur les pages ou dans les documents.",
+    "statusUngueltig": "La demande était invalide. Veuillez reformuler la question.",
+    "statusFehler": "Un problème technique est survenu. Veuillez réessayer dans un instant."
+  },
+  "next": {
+    "weiter": "Suite"
+  },
+  "dokumenteSeite": {
+    "teilen": "Partager le lien",
+    "kopiert": "Lien copié",
+    "fehler": "Copie impossible pour le moment"
+  },
+  "urheber": {
+    "titel": "Droit d’auteur et conditions d’utilisation",
+    "rechte": "© 2026 Johannes-Samuel Gartzke (BtMM – Back to Meaning Maximization). Tous droits réservés.",
+    "lesen": "Les contenus et documents de cette page sont protégés par le droit d’auteur et destinés exclusivement à la lecture personnelle sur ce site.",
+    "zustimmung": "Partager le lien de cette page est expressément souhaité. Toute reproduction, diffusion, mise à la disposition du public, modification ou utilisation commerciale — même partielle — nécessite un accord écrit préalable. Les limites légales (par exemple le droit de citation selon le § 51 UrhG, avec indication de la source) demeurent intactes.",
+    "anfragen": "Demandes :",
+    "kurz": "© 2026 Johannes-Samuel Gartzke (BtMM). Tous droits réservés. Lecture personnelle sur ce site uniquement. Partager le lien est souhaité.",
+    "mehr": "Mention complète"
+  }
+}

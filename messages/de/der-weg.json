@@ -1,0 +1,187 @@
+{
+  "meta": {
+    "titel": "Der Weg – BtMM",
+    "beschreibung": "Vom Keim zur Genossenschaft: was die ersten drei tun, wann und wie gegründet wird, der erste Betrieb Jahreskreis, die Treppe der Meilensteine bis zu Häusern und einem Netz von Zellen."
+  },
+  "hero": {
+    "label": "Der Weg",
+    "h1": "Erst leben,",
+    "h1Em": "dann gründen",
+    "lead": "BtMM fängt klein an: mit drei Menschen in Freiburg, gemeinsamem Einkauf und getauschten Stunden. Die Genossenschaft wird gegründet, sobald der erste Betrieb Menschen anstellen will und auch die festen Kosten trägt.",
+    "image": "/images/editorial/freiburg-schlossberg.jpg",
+    "imageAlt": "Blick vom Schlossberg über Freiburg, Weinberge und die Hügel des Schwarzwalds",
+    "credit": "Foto: Ozkantarik, CC BY-SA 4.0, zugeschnitten",
+    "toc": [
+      {
+        "href": "#keim",
+        "label": "Der Keim"
+      },
+      {
+        "href": "#gruendung",
+        "label": "Gründung"
+      },
+      {
+        "href": "#jahreskreis",
+        "label": "Erster Betrieb"
+      },
+      {
+        "href": "#treppe",
+        "label": "Meilensteine"
+      },
+      {
+        "href": "#horizont",
+        "label": "Horizont"
+      }
+    ]
+  },
+  "keim": {
+    "label": "Jetzt · Die Keim-Phase",
+    "titel": "Drei Menschen, keine Rechtsform",
+    "p1": "Die ersten drei leben am selben Ort, kaufen gemeinsam ein und tauschen Stunden auf einer Strichliste. Jede Person kauft auf eigene Rechnung, alle bleiben selbstständig, niemand ist angestellt. Ohne die festen Kosten einer Genossenschaft bleiben so schon rund 240 € je Person und Monat.",
+    "p2Lead": "Verabredung, keine Gesellschaft",
+    "p2": "Der Keim ist eine Verabredung, keine Gesellschaft: Eine kurze Keim-Absprache hält fest, dass es kein gemeinsames Vermögen und keine Pflichtbeiträge gibt und nach außen nur das Kleingewerbe eines Mitglieds handelt.",
+    "cards": [
+      {
+        "label": "Aufbauzeit",
+        "titel": "Rund 8 Stunden die Woche",
+        "text": "Wer eine volle Stelle hat, gibt nicht mehr, damit niemand über 48 Wochenstunden kommt."
+      },
+      {
+        "label": "Dauer",
+        "titel": "14 Monate zu dritt",
+        "text": "Zu fünft sind es rund acht Monate, weil sich die Arbeit verteilt."
+      },
+      {
+        "label": "Geld",
+        "titel": "Hängt an niemandem allein",
+        "text": "Ein eigenes Konto mit zweiter Vollmacht, die Hälfte jedes Vorverkaufs als Rücklage."
+      },
+      {
+        "label": "Erst das Gerät",
+        "titel": "Dann der Vorverkauf",
+        "text": "Sauna-Wochenenden werden erst verkauft, wenn das Saunafass steht."
+      }
+    ]
+  },
+  "gruendung": {
+    "label": "Bald · Die Gründung",
+    "titel": "Das Gründungs-Barometer",
+    "lead": "Wann aus dem Keim eine Genossenschaft wird, soll niemand nach Gefühl entscheiden. Alle sehen, was noch fehlt.",
+    "tiers": [
+      {
+        "wert": "3",
+        "titel": "Menschen vor Ort",
+        "text": "die im ersten Betrieb arbeiten wollen. Gesucht werden rund 13 Gründungsmitglieder, als Ziel, nicht als Bedingung."
+      },
+      {
+        "wert": "Plan",
+        "titel": "Ein Betriebsplan, der den Mindestlohn trägt",
+        "text": "auch bei 10 % weniger Aufträgen, zusammen mit den festen Kosten der Genossenschaft."
+      },
+      {
+        "wert": "1.392,50 €",
+        "titel": "Gründungsaufwand",
+        "text": "Gründungsprüfung beim Prüfungsverband und Notar, privat vorfinanziert. Obergrenze 1.550 €."
+      },
+      {
+        "wert": "6.600 €",
+        "titel": "Zusagen",
+        "text": "zählen zur Hälfte und decken die Gründungsreserve von sechs Monaten fester Kosten."
+      }
+    ],
+    "note": "Der Weg von der Erstberatung bis zur Eintragung dauert in der Regel drei bis sechs Monate."
+  },
+  "jahreskreis": {
+    "label": "Der erste Betrieb",
+    "titel": "Der Jahreskreis",
+    "p1": "Im Sommer Garten- und Landschaftspflege, im Winter selbst gebaute mobile Saunen und Werkstatt, das ganze Jahr Retreats und Körperarbeit als Wellness-Sitzung. Wer mitarbeitet, ist angestellt, ohne Vorgesetzte, zum gleichen Lohn für jede Stunde.",
+    "p2Lead": "Ehrlich gesagt:",
+    "p2": "In seiner geplanten Form trägt der Jahreskreis einen Lohn von rund 15 €, knapp über dem Mindestlohn. Bezahlt werden nur so viele Stunden, wie die Aufträge brauchen; wer über die Stelle versichert sein muss, bekommt mindestens 11 Stunden in der Woche.",
+    "image": "/images/editorial/werkstatt.jpg",
+    "imageAlt": "Ein junger Schreiner arbeitet in einer Holzwerkstatt"
+  },
+  "treppe": {
+    "label": "Der große Fahrplan",
+    "titel": "Die Treppe der Meilensteine",
+    "lead": "Mitgliederzahlen und Jahre sind Setzungen, die zeigen, wie schnell es gehen könnte, nicht wie schnell es geht.",
+    "tableHeads": [
+      "Meilenstein",
+      "ab Mitgliedern",
+      "typisches Jahr"
+    ],
+    "rows": [
+      {
+        "meilenstein": "Keim: gemeinsamer Einkauf, Carsharing, erste Einnahmen",
+        "mitglieder": "2",
+        "jahr": "1",
+        "highlight": true
+      },
+      {
+        "meilenstein": "Genossenschaft gründen, sobald der erste Betrieb anstellt",
+        "mitglieder": "3",
+        "jahr": "1",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Der Mindestlohn trägt den ersten Betrieb",
+        "mitglieder": "5",
+        "jahr": "2",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Grundlohn 20 €, erster Bonus, eine Meisterin oder ein Meister im Team",
+        "mitglieder": "10",
+        "jahr": "3",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Aufsichtsrat",
+        "mitglieder": "21",
+        "jahr": "4",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Das erste eigene Haus, rund 250 m²",
+        "mitglieder": "rund 30",
+        "jahr": "4 bis 5",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Eigener Gemüsebau",
+        "mitglieder": "rund 200",
+        "jahr": "später",
+        "highlight": false
+      },
+      {
+        "meilenstein": "Energie, Schule, Krankenkasse, Ausland, Länderverbund",
+        "mitglieder": "bis 1 Mio.",
+        "jahr": "Horizont",
+        "highlight": false
+      }
+    ]
+  },
+  "horizont": {
+    "label": "Langfristig",
+    "titel": "Ein Netz von Zellen, weltweit",
+    "lead": "Wächst eine Zelle über sich hinaus, teilt sie sich. Alle Zellen arbeiten unter derselben Satzung und mit derselben App.",
+    "items": [
+      {
+        "titel": "Knospung",
+        "text": "Aus einer großen Zelle werden zwei. So bleiben Zellen klein genug, dass sich alle kennen."
+      },
+      {
+        "titel": "Partner-Netz",
+        "text": "Höfe, Werkstätten, Vereine und Genossenschaften machen mit, ohne sich aufzulösen, vom Tandem bis zum Gemeinschaftsbetrieb."
+      },
+      {
+        "titel": "Von weitem",
+        "text": "Wer woanders wohnt, trägt sich in die Keim-Karte ein. Sobald es an einem Ort drei sind, entsteht dort ein eigener Keim."
+      }
+    ]
+  },
+  "next": {
+    "label": "Weiter",
+    "href": "/mitmachen",
+    "text": "Mitmachen →"
+  }
+}

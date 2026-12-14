@@ -1,46 +1,43 @@
 import type { Metadata } from 'next'
-import { EB_Garamond } from 'next/font/google'
+import { EB_Garamond, Space_Mono } from 'next/font/google'
 import { NextIntlClientProvider } from 'next-intl'
 import { getMessages } from 'next-intl/server'
 import { setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { locales, rtlLocales, type Locale } from '@/i18n'
-import dynamic from 'next/dynamic'
-import { Header } from '@/components/Header'
-import { Footer } from '@/components/Footer'
-import { ScrollHint } from '@/components/ScrollHint'
+import { EditorialHeader } from '@/components/editorial/EditorialHeader'
+import { EditorialFooter } from '@/components/editorial/EditorialFooter'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { BRAND_FULL } from '@/lib/brand'
-import { PfadLeiste } from '@/components/btmm/PfadLeiste'
 import { ZumInhalt } from '@/components/btmm/ZumInhalt'
 import { HreflangLinks } from '@/components/btmm/HreflangLinks'
 import { OG_BILD, SITE_ICONS, twitterFuer } from '@/lib/seiten'
 
-const ChatWidget = dynamic(
-  () => import('@/components/ChatWidget').then(mod => ({ default: mod.ChatWidget })),
-  { ssr: false },
-)
-
-const BookingAgent = dynamic(
-  () => import('@/components/BookingAgent').then(mod => ({ default: mod.BookingAgent })),
-  { ssr: false },
-)
 import '../globals.css'
+import '../editorial.css'
 
 const garamond = EB_Garamond({
   subsets: ['latin', 'latin-ext'],
   variable: '--font-garamond',
   weight: ['400', '500', '600', '700'],
+  style: ['normal', 'italic'],
+  display: 'swap',
+})
+
+const spaceMono = Space_Mono({
+  subsets: ['latin', 'latin-ext'],
+  variable: '--font-mono',
+  weight: ['400', '700'],
   display: 'swap',
 })
 
 export const metadata: Metadata = {
   title: {
-    default: `${BRAND_FULL} – Wirtschaft, die trägt.`,
+    default: `${BRAND_FULL} – Wirtschaften auf Augenhöhe`,
     template: `%s | ${BRAND_FULL}`,
   },
   description:
-    'BtMM – Back to Meaning Maximization: Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment.',
+    'BtMM – Back to Meaning Maximization: Wirtschaften auf Augenhöhe. Geplante Genossenschaft mit Start in Freiburg. Teilen, gleiche Stundenlöhne, gemeinsame Entscheidungen.',
   metadataBase: new URL('https://b-t-m-m.com'),
   icons: SITE_ICONS,
   openGraph: {
@@ -65,7 +62,6 @@ export default async function LocaleLayout({
 }) {
   if (!locales.includes(locale as Locale)) notFound()
 
-  // Enable static rendering for all locales
   setRequestLocale(locale)
 
   const messages = await getMessages()
@@ -75,22 +71,20 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={isRtl ? 'rtl' : 'ltr'}
-      className={garamond.variable}
+      className={`${garamond.variable} ${spaceMono.variable}`}
     >
       <head>
         <HreflangLinks />
       </head>
-      <body>
+      <body className="ed-body">
         <NextIntlClientProvider messages={messages}>
           <ZumInhalt locale={locale} />
-          <Header locale={locale as Locale} />
+          <EditorialHeader locale={locale as Locale} />
           <ScrollToTop />
-          <main id="inhalt" tabIndex={-1}>{children}</main>
-          <ScrollHint />
-          <Footer />
-          <PfadLeiste locale={locale} />
-          <ChatWidget />
-          <BookingAgent />
+          <main id="inhalt" tabIndex={-1}>
+            {children}
+          </main>
+          <EditorialFooter />
         </NextIntlClientProvider>
       </body>
     </html>

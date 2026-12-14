@@ -97,6 +97,70 @@
     {
       "datei": "public/images/app/aufgaben.webp",
       "hinweis": "Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten)"
+    },
+    {
+      "datei": "public/images/editorial/btmm-logo.webp",
+      "hinweis": "BtMM-Logo"
+    },
+    {
+      "datei": "public/images/editorial/btmm-logo-hell.webp",
+      "hinweis": "BtMM-Logo (helle Variante)"
+    },
+    {
+      "datei": "public/images/editorial/unendlichkeitsschleife.webp",
+      "hinweis": "BtMM-Grafik Unendlichkeitsschleife"
+    },
+    {
+      "datei": "public/images/editorial/app-aufgaben.webp",
+      "hinweis": "Screenshot BtMM-App Aufgaben"
+    },
+    {
+      "datei": "public/images/editorial/app-dashboard-sidebar.webp",
+      "hinweis": "Screenshot BtMM-App Dashboard"
+    },
+    {
+      "datei": "public/images/editorial/app-entscheidungen.webp",
+      "hinweis": "Screenshot BtMM-App Entscheidungen"
+    },
+    {
+      "datei": "public/images/editorial/app-wissen.webp",
+      "hinweis": "Screenshot BtMM-App Wissen"
+    },
+    {
+      "datei": "public/images/editorial/freiburg-schlossberg.jpg",
+      "hinweis": "Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten"
+    },
+    {
+      "datei": "public/images/editorial/wald-licht.jpg",
+      "hinweis": "Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf)"
+    },
+    {
+      "datei": "public/images/editorial/schwarzwald.jpg",
+      "hinweis": "Stockfoto Schwarzwaldtal (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/markt.jpg",
+      "hinweis": "Stockfoto Marktstand (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/gemeinsam-essen.jpg",
+      "hinweis": "Stockfoto gemeinsames Essen (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/huehner-versorgen.jpg",
+      "hinweis": "Stockfoto Hof/Hühner (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/runde-am-tisch.jpg",
+      "hinweis": "Stockfoto Besprechung am Tisch (freie Lizenz)"
+    },
+    {
+      "datei": "public/images/editorial/unterlagen.jpg",
+      "hinweis": "Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv"
+    },
+    {
+      "datei": "public/images/editorial/werkstatt.jpg",
+      "hinweis": "Stockfoto Werkstatt (freie Lizenz)"
     }
   ],
   "fotos": [
@@ -883,6 +947,57 @@
       ],
       "verwendung": "Lernpfad: neun Videos mit Vorschaubildern (Seite Lernpfad und Themenseiten)",
       "hinweis": "Avatar von Johannes-Samuel Gartzke und gesprochene Stimme mit KI erstellt. Eingeblendete Szenenfotos (Symbolbilder) von Unsplash: Barn Images, Land O'Lakes, Lucas Gallone, Annie Spratt, Douglas Fehr, Christer Lässman, Dylan Gillis, Owen Hartley, Leonie Clough, Apartment Life, Anton Savinov, Bohdan Kadun, Beth Macdonald, Zhen Yao, Priscilla Du Preez, Merih Tasli, Erwin Bosman, Evija Martina, Sixteen Miles Out."
+    },
+    {
+      "id": "einfach-erklaert",
+      "dateien": [
+        "public/video/einfach-erklaert/kapitel-01.mp4",
+        "public/video/einfach-erklaert/kapitel-01.jpg",
+        "public/video/einfach-erklaert/kapitel-02.mp4",
+        "public/video/einfach-erklaert/kapitel-02.jpg",
+        "public/video/einfach-erklaert/kapitel-03.mp4",
+        "public/video/einfach-erklaert/kapitel-03.jpg",
+        "public/video/einfach-erklaert/kapitel-04.mp4",
+        "public/video/einfach-erklaert/kapitel-04.jpg",
+        "public/video/einfach-erklaert/kapitel-05.mp4",
+        "public/video/einfach-erklaert/kapitel-05.jpg",
+        "public/video/einfach-erklaert/kapitel-06.mp4",
+        "public/video/einfach-erklaert/kapitel-06.jpg",
+        "public/video/einfach-erklaert/kapitel-07.mp4",
+        "public/video/einfach-erklaert/kapitel-07.jpg",
+        "public/video/einfach-erklaert/kapitel-08.mp4",
+        "public/video/einfach-erklaert/kapitel-08.jpg",
+        "public/video/einfach-erklaert/kapitel-09.mp4",
+        "public/video/einfach-erklaert/kapitel-09.jpg",
+        "public/video/einfach-erklaert/kapitel-10.mp4",
+        "public/video/einfach-erklaert/kapitel-10.jpg",
+        "public/video/einfach-erklaert/kapitel-11.mp4",
+        "public/video/einfach-erklaert/kapitel-11.jpg",
+        "public/video/einfach-erklaert/kapitel-12.mp4",
+        "public/video/einfach-erklaert/kapitel-12.jpg",
+        "public/video/einfach-erklaert/kapitel-13.mp4",
+        "public/video/einfach-erklaert/kapitel-13.jpg",
+        "public/video/einfach-erklaert/kapitel-14.mp4",
+        "public/video/einfach-erklaert/kapitel-14.jpg",
+        "public/video/einfach-erklaert/kapitel-15.mp4",
+        "public/video/einfach-erklaert/kapitel-15.jpg",
+        "public/video/einfach-erklaert/kapitel-16.mp4",
+        "public/video/einfach-erklaert/kapitel-16.jpg",
+        "public/video/einfach-erklaert/kapitel-17.mp4",
+        "public/video/einfach-erklaert/kapitel-17.jpg",
+        "public/video/einfach-erklaert/kapitel-18.mp4",
+        "public/video/einfach-erklaert/kapitel-18.jpg",
+        "public/video/einfach-erklaert/kapitel-19.mp4",
+        "public/video/einfach-erklaert/kapitel-19.jpg",
+        "public/video/einfach-erklaert/kapitel-20.mp4",
+        "public/video/einfach-erklaert/kapitel-20.jpg",
+        "public/video/einfach-erklaert/kapitel-21.mp4",
+        "public/video/einfach-erklaert/kapitel-21.jpg",
+        "public/video/einfach-erklaert/kapitel-22.mp4",
+        "public/video/einfach-erklaert/kapitel-22.jpg"
+      ],
+      "verwendung": "Einfach erklärt: 22 Kapitelvideos mit Vorschaubildern",
+      "hinweis": "Gesprochene Stimme synthetisch mit KI erstellt. Folien und Animation selbst gestaltet. Eingeblendete Szenenfotos (Symbolbilder, echte Fotos, keine KI-Bilder) unter CC0 bzw. gemeinfrei über Wikimedia Commons, Quellenliste im Repo der Videoproduktion: Markus Spiske, U.S. Air Force (Staff Sgt. Sadie Colbert), Daderot, Alexis Brown, Igor Ovsyannykov, Jarosław Ceborski, Ali Inay, Nathan Dumlao, Dan Gold, Alejandro Escamilla, m0851, Julian Hanslmaier, Rob Bye, Sanah Suvarna, leonie wise, Joanna Malinowska, Tanja Heffner, Alexander Dummer, Jon Flobrant, Grant Lemons, Naomi Hébert, Jake Hawkes, Samuel Zeller, Toa Heftiba, Todd Quackenbush, Jason Blackeye, Drew Hays, Roman Kraft, Drew Coffman, Jake Gard, Austin D, Matthew Henry, Andressa Voltolini, Taylor Swayze, Ryan Riggins, Oliur Rahman, delfi de la Rua, Clem Onojeghuo, Fabian Irsara, Daniel Hjalmarsson, Huy Phan, David Cohen. Ein Bildschirmfoto der öffentlichen Login-Seite der BtMM-App ohne personenbezogene Daten."
     }
   ]
 }
