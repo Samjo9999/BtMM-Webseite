@@ -6,6 +6,8 @@ import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import contact from '@/data/contact.json'
 import { interessenlisteAktiv } from '@/lib/interessenliste.mjs'
+import { vormerkenAktiv } from '@/lib/vormerken.mjs'
+import vormerkenTexte from '@/messages/vormerken.json'
 import bildnachweise from '@/data/bildnachweise.json'
 
 // §19 UStG-Satz: nur sichtbar, wenn impressum_kleinunternehmer in data/contact.json true ist.
@@ -77,6 +79,9 @@ export function generateMetadata({ params }: { params: { locale: string } }): Me
 export default async function ImpressumPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params
   const bildHinweis = BILD_HINWEIS[locale] ?? BILD_HINWEIS.de
+  // DSE-Unterpunkt nur, wenn die Vormerken-Formulare aktiv sind (unabhaengig von der Interessenliste)
+  const vm = vormerkenTexte as Record<string, Record<string, string>>
+  const dseVormerken = vm[locale] ?? vm.de
   return (
     <>
       <AnkerSprung />
@@ -453,6 +458,14 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   </div>
                 )}
 
+                {vormerkenAktiv() && (
+                  <div id="vormerken-datenschutz">
+                      <p id="vormerken">
+                        <strong>{dseVormerken.dse_titel}:</strong> {dseVormerken.dse_text} {dseVormerken.dse_loeschen} {dseVormerken.dse_brevo}
+                      </p>
+                  </div>
+                )}
+
                 <h4>Terminbuchung</h4>
                 <p>
                   Bei der Online-Terminbuchung werden folgende Daten erhoben: Name, E-Mail-Adresse,
@@ -506,7 +519,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 <h4>Brevo (E-Mail-Versand)</h4>
                 <p>
                   Für den Versand von Buchungsbestätigungen und Erinnerungs-E-Mails nutzen wir den
-                  Dienst Brevo (Sendinblue GmbH, Köln). Dabei wird Ihre E-Mail-Adresse und Ihr Name
+                  Dienst Brevo (Brevo GmbH, Köpenicker Str. 126, 10179 Berlin). Dabei wird Ihre E-Mail-Adresse und Ihr Name
                   an Brevo übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO
                   (Vertragserfüllung). Brevo ist Auftragsverarbeiter gemäß Art. 28 DSGVO. Weitere
                   Informationen:{' '}
