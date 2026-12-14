@@ -35,7 +35,7 @@ test('DSE: neuer Supabase-Abschnitt für Angebote und Bewertungen nennt Region u
   const a = src.indexOf('<h4>Supabase beim Laden von Angeboten und Bewertungen</h4>')
   assert.ok(a > 0)
   const abschnitt = src.slice(a, src.indexOf('<h4>Wissens-Assistent', a)).replace(/\s+/g, ' ')
-  for (const muss of ['Supabase Pte. Ltd.', 'Art. 28 DSGVO', 'IP-Adresse', 'Art. 6 Abs. 1 lit. f DSGVO', 'eu-central-1', 'Frankfurt am Main', 'Standardvertragsklauseln']) {
+  for (const muss of ['Supabase Pte. Ltd.', 'Art. 28 DSGVO', 'IP-Adresse', 'Art. 6 Abs. 1 lit. f DSGVO', 'eu-central-1', 'Frankfurt', 'Standardvertragsklauseln', 'Vertragspartner ist Supabase Pte. Ltd.', 'Art. 46 Abs. 2 lit. c DSGVO', 'höchstens 7 Tage']) {
     assert.ok(abschnitt.includes(muss), muss)
   }
 })

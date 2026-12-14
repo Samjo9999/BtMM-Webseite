@@ -474,11 +474,11 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 </p>
                 <p>
                   Auftragsverarbeiter gemäß Art. 28 DSGVO ist Supabase Pte. Ltd., 65 Chulia Street
-                  #38-02/03, OCBC Centre, Singapur 049513. Das Projekt liegt in der Region eu-central-1
-                  (Frankfurt am Main). Singapur ist ein Drittland außerhalb der EU; außerdem kann Supabase
-                  für Betrieb und Support Unterauftragsverarbeiter in den USA einsetzen, etwa Supabase, Inc.
-                  Für diese Übermittlungen gelten die EU-Standardvertragsklauseln im
-                  Auftragsverarbeitungsvertrag mit Supabase.
+                  #38-02/03, OCBC Centre, Singapur 049513. Vertragspartner ist Supabase Pte. Ltd.
+                  (Singapur). Die Daten werden in Frankfurt (eu-central-1) gespeichert. Zugriffe aus
+                  Drittländern (Singapur, USA über den Unterauftragsverarbeiter Supabase, Inc.) sind
+                  möglich und über Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO) im DPA
+                  abgesichert. Supabase speichert technische Protokolle mit IP-Adresse höchstens 7 Tage.
                 </p>
 
                 <h4>Wissens-Assistent (KI) für Mitmachende</h4>
