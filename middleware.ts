@@ -9,6 +9,8 @@ const intl = createMiddleware({
   defaultLocale,
   localePrefix: 'always',
   localeDetection: false,
+  // Kein NEXT_LOCALE-Cookie setzen: die Sprache steht immer in der URL (localePrefix 'always').
+  localeCookie: false,
   // Link-Alternates setzen wir unten selbst (alle 11 Sprachen + x-default auf Deutsch).
   alternateLinks: false,
 })

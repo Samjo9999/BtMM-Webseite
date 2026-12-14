@@ -5,7 +5,6 @@ import type { Metadata } from 'next'
 import { SITE_URL, openGraphFuer, twitterFuer } from '@/lib/seiten'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import contact from '@/data/contact.json'
-import { dseIpSatz } from '@/lib/tuerKi/dse-ip-satz.ts'
 import { interessenlisteAktiv } from '@/lib/interessenliste.mjs'
 import bildnachweise from '@/data/bildnachweise.json'
 
@@ -61,12 +60,6 @@ const BILD_HINWEIS: Record<string, { titel: string; text: string }> = {
 }
 
 export const dynamic = 'force-dynamic'
-
-/** Tür-KI live: beide Schalter an (Default aus). Laufzeit-Env, da die Seite dynamisch ist. */
-function tuerKiLive(): boolean {
-  const an = (v: string | undefined) => ['1', 'true', 'on', 'yes'].includes(String(v || '').trim().toLowerCase())
-  return an(process.env.TUER_KI_ENABLED) && an(process.env.WISSEN_LLM_ENABLED)
-}
 
 export function generateMetadata({ params }: { params: { locale: string } }): Metadata {
   const url = `${SITE_URL}/${params.locale}/impressum`
@@ -339,8 +332,10 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 <h3>4. Datenerfassung auf dieser Website</h3>
                 <h4>Cookies</h4>
                 <p>
-                  Diese Website verwendet keine Tracking-Cookies und kein Analytics-Tracking. Es werden
-                  ausschließlich technisch notwendige Daten verarbeitet (z. B. Sprachpräferenz).
+                  Diese Website setzt keine Cookies und nutzt kein Analytics und kein Tracking. Im Browser
+                  werden beim Besuch keine Informationen gespeichert oder ausgelesen. Die verwendeten
+                  Schriften sind selbst gehostet; es wird keine Verbindung zu Servern von Google
+                  aufgebaut. Technisch notwendige Server-Log-Dateien beschreibt der nächste Abschnitt.
                 </p>
 
                 <h4>Server-Log-Dateien</h4>
@@ -469,6 +464,23 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   </a>
                 </p>
 
+                <h4>Supabase beim Laden von Angeboten und Bewertungen</h4>
+                <p>
+                  Auf den Seiten zu Angeboten, Erfahrungen, Bewertungen und Körperarbeit sowie in den
+                  Buchungsbedingungen lädt Ihr Browser Angebote, freie Termine und Bewertungen direkt von
+                  Supabase. Dabei werden Ihre IP-Adresse und technische Anfragedaten (z. B. Browsertyp und
+                  Zeitpunkt der Anfrage) an Supabase übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f
+                  DSGVO; unser berechtigtes Interesse ist, Ihnen die angeforderten Inhalte auszuliefern.
+                </p>
+                <p>
+                  Auftragsverarbeiter gemäß Art. 28 DSGVO ist Supabase Pte. Ltd., 65 Chulia Street
+                  #38-02/03, OCBC Centre, Singapur 049513. Das Projekt liegt in der Region eu-central-1
+                  (Frankfurt am Main). Singapur ist ein Drittland außerhalb der EU; außerdem kann Supabase
+                  für Betrieb und Support Unterauftragsverarbeiter in den USA einsetzen, etwa Supabase, Inc.
+                  Für diese Übermittlungen gelten die EU-Standardvertragsklauseln im
+                  Auftragsverarbeitungsvertrag mit Supabase.
+                </p>
+
                 <h4>Wissens-Assistent (KI) für Mitmachende</h4>
                 <p>
                   Wenn Sie angemeldet eine Frage an den Wissens-Assistenten stellen, senden wir Ihre Frage zusammen mit passenden Textauszügen aus unseren Dokumenten an Scaleway SAS, 8 rue de la Ville l&apos;Évêque, 75008 Paris, Frankreich, um eine Antwort zu erzeugen. Scaleway ist Auftragsverarbeiter gemäß Art. 28 DSGVO; die Verarbeitung erfolgt in der EU (Paris). Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO (Nutzung des angebotenen Dienstes). Wir speichern Ihre Fragen nicht. Scaleway speichert Inhalte von Fragen und Antworten grundsätzlich nicht und nutzt sie nicht zum Training; nur bei technischen Fehlern oder Missbrauch kann Scaleway eine Anfrage bis zu zwei Wochen zur Fehleranalyse speichern. Zur Missbrauchsvermeidung zählen wir die Anzahl Ihrer Anfragen pro Stunde. Bitte geben Sie keine persönlichen Daten oder Gesundheitsangaben ein. Die Antworten werden maschinell erzeugt und können Fehler enthalten. Details:{' '}
@@ -477,23 +489,6 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   </a>
                   .
                 </p>
-
-                {/* Tür-KI (Plan 25.11.2026 §6, DS-Leitplanken 25.11.2026): Absatz erst mit Go-Live sichtbar, gekoppelt an den Schalter. */}
-                {tuerKiLive() && (
-                  <>
-                    <h4>Gesprächs-KI auf der Eingangsseite (Tür)</h4>
-                    <p>
-                      Sie sprechen mit einer KI. Die Antworten werden automatisch erzeugt und können Fehler enthalten. Es handelt sich um einen automatischen Assistenten, keinen Menschen, und um keine Beratung. Auf unserer Eingangsseite können Sie sich nach einem Klick auf „Mit KI sprechen“ mit dieser KI über BtMM unterhalten. Wenn Sie eine Nachricht senden, übermitteln wir Ihre Nachricht, den bisherigen Gesprächsverlauf dieser Sitzung und passende Textauszüge aus unseren öffentlichen Dokumenten an Scaleway SAS, 8 rue de la Ville l&apos;Évêque, 75008 Paris, Frankreich, um eine Antwort zu erzeugen. Ihre Nachricht läuft dabei über unseren Hosting-Anbieter Vercel (siehe Abschnitt Hosting); den Inhalt speichern oder protokollieren wir dort nicht. Scaleway ist Auftragsverarbeiter gemäß Art. 28 DSGVO; die Verarbeitung erfolgt in der EU (Paris). Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO. Unser berechtigtes Interesse besteht darin, Besucherinnen und Besucher auf deren Anfrage über BtMM zu informieren und unseren Dienst vor Missbrauch zu schützen. Sie können dieser Verarbeitung nach Art. 21 DSGVO jederzeit widersprechen, indem Sie die Gesprächs-KI nicht nutzen oder uns kontaktieren.
-                    </p>
-                    <p>
-                      Wir speichern Ihre Nachrichten nicht auf unseren Servern. Der Gesprächsverlauf liegt nur im Speicher Ihres Browsers (sessionStorage) und endet mit dem Schließen des Tabs oder mit „Gespräch löschen“; diese Speicherung ist für den von Ihnen gewünschten Dienst unbedingt erforderlich (§ 25 Abs. 2 Nr. 2 TDDDG) und gilt nur für die Sitzung. Scaleway speichert Inhalte grundsätzlich nicht und nutzt sie nicht zum Training; nur bei technischen Fehlern oder Missbrauch kann Scaleway eine Anfrage bis zu zwei Wochen zur Fehleranalyse speichern. {dseIpSatz(locale)} Wir versuchen, Nachrichten mit Gesundheitsangaben, Kontakt- oder Kontodaten automatisch zu erkennen und nicht an Scaleway weiterzugeben; diese Erkennung ist nicht vollständig. Bitte geben Sie deshalb keine persönlichen Daten oder Gesundheitsangaben ein. Wenn Sie die Spracheingabe nutzen, wandelt der Spracherkennungsdienst Ihres Browsers (z. B. Google oder Apple) die Sprache in Text um; wir speichern keine Aufnahme. Details:{' '}
-                      <a href="https://www.scaleway.com/en/docs/generative-apis/reference-content/data-privacy/" target="_blank" rel="noopener noreferrer">
-                        Datenschutzhinweise von Scaleway
-                      </a>
-                      .
-                    </p>
-                  </>
-                )}
 
                 <h4>Brevo (E-Mail-Versand)</h4>
                 <p>
@@ -514,16 +509,6 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                   keine Verbindung zu Servern von Google statt.
                 </p>
 
-                <h4>OpenStreetMap / Leaflet</h4>
-                <p>
-                  Für die Darstellung der Zellen-Karte nutzen wir OpenStreetMap-Kartenmaterial über
-                  Leaflet. Beim Laden der Karte werden Kartenkacheln von OpenStreetMap-Servern geladen.
-                  Dabei wird Ihre IP-Adresse an OpenStreetMap übermittelt. Weitere Informationen finden
-                  Sie in der{' '}
-                  <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">
-                    Datenschutzerklärung von OpenStreetMap
-                  </a>.
-                </p>
               </div>
             </div>
           </SectionReveal>
