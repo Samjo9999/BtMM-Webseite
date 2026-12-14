@@ -109,7 +109,7 @@ test('Nutzlast: festes Feldset, uebergebenes spanne-Feld wird ignoriert', () => 
   assert.equal(Object.hasOwn(mit, 'spanne'), false)
   assert.equal(Object.hasOwn(mit, 'consentSpanne'), false)
   // kein Kommentarfeld, keine IP, kein User-Agent
-  assert.deepEqual(Object.keys(mit).sort(), ['action', 'consentInfo', 'consentTextVersion', 'email', 'interessen', 'name', 'sprache', 'startedAt', 'website'])
+  assert.deepEqual(Object.keys(mit).sort(), ['action', 'consentInfo', 'consentTextVersion', 'email', 'interessen', 'mindestalter16', 'name', 'sprache', 'startedAt', 'website'])
   const ohne = baueNutzlast({ ...basis, interessen: ['informiert', 'gruendung'] })
   assert.equal(Object.hasOwn(ohne, 'spanne'), false)
   assert.deepEqual(ohne.interessen, ['informiert', 'gruendung'])
@@ -220,4 +220,59 @@ test('Texte: Tabuwoerter kommen nicht vor (eigene Pruefung dieser Dateien)', asy
   }
   // Anschrift steht nur im Impressum, nicht im Formular
   assert.doesNotMatch(JSON.stringify(msgs.de), /Hildastr/i)
+})
+
+// Sorgeberechtigte je Sprache: geforderter Begriff und Tabu fuer reine Eltern-Begriffe
+const ELTERN_ERSETZT = {
+  de: /Sorgeberechtigte/,
+  en: /legal guardians/i,
+  zh: /法定监护人/,
+  es: /tutores legales/i,
+  hi: /कानूनी अभिभावक/,
+  ar: /ولي أمر/,
+  bn: /আইনগত অভিভাবক/,
+  pt: /representantes legais/i,
+  ru: /законн\p{L}* представител/iu,
+  ja: /法定代理人/,
+  fr: /représentants légaux/i,
+}
+const NUR_ELTERN = /\beltern\b|\bparents?\b(?! or legal guardian)|\bpadres\b|\bpais\b|父母|ご両親|両親|родител|والد|माता-पिता|বাবা-মা/iu
+
+test('Mindestalter 16: Hinweis ab 16 in allen Sprachen, Pflicht-Haekchen, kein Geburtsdatum', () => {
+  assert.equal(msgs.de.volljaehrig, 'Eintragen ab 16 Jahren. Bist du jünger, frag bitte deine Sorgeberechtigten, ob sie sich für dich eintragen.')
+  assert.equal(msgs.de.alter_bestaetigen, 'Ich bin mindestens 16 Jahre alt')
+  for (const l of LOCALES) {
+    assert.ok(msgs[l].volljaehrig.includes('16'), l)
+    assert.ok(msgs[l].alter_bestaetigen.includes('16'), l)
+    assert.ok(msgs[l].fehler_alter.includes('16'), l)
+    assert.doesNotMatch(msgs[l].volljaehrig, /volljährig|legal age|18/, l)
+    // Nutzerregel: immer Sorgeberechtigte, nie nur Eltern (auch in Uebersetzungen)
+    assert.match(msgs[l].volljaehrig, ELTERN_ERSETZT[l], l + ' Sorgeberechtigte')
+    assert.doesNotMatch(msgs[l].volljaehrig, NUR_ELTERN, l + ' nur Eltern')
+  }
+  const f = lies('components/Interesse.tsx')
+  // Haekchen startet leer, wird vor dem Senden geprueft und mitgesendet
+  assert.match(f, /const \[mindestalter16, setMindestalter16\] = useState\(false\)/)
+  assert.match(f, /if \(!mindestalter16\) return fail\('fehler_alter'\)/)
+  assert.ok(f.indexOf("if (!mindestalter16) return fail('fehler_alter')") < f.indexOf('await fetch(edgeUrl'))
+  assert.match(f, /id="il-mindestalter-16"/)
+  assert.match(f, /consentInfo, mindestalter16, sprache/)
+  // kein Geburtsdatum
+  assert.doesNotMatch(f, /type="date"|geburtsdatum|birth/i)
+})
+
+test('Mindestalter 16: Nutzlast sendet die Bestaetigung nur bei exakt true', () => {
+  const basis = { name: '', email: 'probe@example.invalid', interessen: ['informiert'], consentInfo: true, sprache: 'de', startedAt: 1 }
+  assert.equal(baueNutzlast({ ...basis, mindestalter16: true }).mindestalter16, true)
+  for (const wert of [undefined, false, 'true', 1, null]) {
+    assert.equal(baueNutzlast({ ...basis, mindestalter16: wert }).mindestalter16, false, String(wert))
+  }
+  assert.equal(fehlerSchluessel(400, 'mindestalter16'), 'fehler_alter')
+})
+
+test('Mindestalter 16: DSE-Abschnitt Interessenliste nennt ab 16 und Art. 8 DSGVO', () => {
+  const imp = lies('app/[locale]/(seiten)/impressum/page.tsx')
+  const block = imp.slice(imp.indexOf('<h4>Interessenliste</h4>'), imp.indexOf('<h4>Terminbuchung</h4>'))
+  assert.match(block, /ab 16 Jahren mit eigener Einwilligung \(Art\. 6 Abs\. 1 lit\. a i\. V\. m\. Art\. 8 DSGVO\)/)
+  assert.match(block, /Unter 16 Jahren speichern wir nichts/)
 })
