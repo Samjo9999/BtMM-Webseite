@@ -509,7 +509,7 @@ export default async function ImpressumPage({ params }: { params: Promise<{ loca
                 <h4>Brevo (E-Mail-Versand)</h4>
                 <p>
                   Für den Versand von Buchungsbestätigungen und Erinnerungs-E-Mails nutzen wir den
-                  Dienst Brevo (Sendinblue GmbH, Köln). Dabei wird Ihre E-Mail-Adresse und Ihr Name
+                  Dienst Brevo (Brevo GmbH, Köpenicker Str. 126, 10179 Berlin). Dabei wird Ihre E-Mail-Adresse und Ihr Name
                   an Brevo übermittelt. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO
                   (Vertragserfüllung). Brevo ist Auftragsverarbeiter gemäß Art. 28 DSGVO. Weitere
                   Informationen:{' '}
