@@ -39,6 +39,7 @@ export function EditorialFooter() {
           <a href={`mailto:${KONTAKT_MAIL}`}>{KONTAKT_MAIL}</a>
           <Link href={l('/kontakt')}>{t('nav.kontakt')}</Link>
           <Link href={l('/presse')}>{t('nav.presse')}</Link>
+          <Link href={l('/kombinationen')}>Kombinationen (Teststand)</Link>
           <Link href={l('/einfach-erklaert')}>{t('footer.lernpfad')}</Link>
           <Link href={l('/btmm-ki')}>{t('footer.btmmKi')}</Link>
           <Link href={l('/rechner')}>{tc('nav.rechner')}</Link>
