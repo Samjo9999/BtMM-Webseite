@@ -24,14 +24,14 @@ function indexText(rel) {
   return { payload, blob: payload.chunks.map((c) => [c.title, c.abschnitt, c.text, c.rel].join('\n')).join('\n') }
 }
 
-test('index-public: nur content/dokumente-web, alle 30 Dokumente vertreten, beide Kopien gleich', () => {
+test('index-public: nur content/dokumente-web, alle 29 Dokumente vertreten, beide Kopien gleich', () => {
   const dateien = readdirSync(join(root, QUELLE_DIR)).filter((f) => f.endsWith('.md')).sort()
-  assert.equal(dateien.length, 30)
+  assert.equal(dateien.length, 29)
   const a = lese(KOPIEN[0])
   assert.equal(a, lese(KOPIEN[1]), 'content/wissen und public/wissen müssen gleich sein')
   const { payload } = indexText(KOPIEN[0])
   assert.equal(payload.quelle, QUELLE_DIR)
-  assert.equal(payload.docCount, 30)
+  assert.equal(payload.docCount, 29)
   assert.equal(payload.chunkCount, payload.chunks.length)
   const rels = new Set(payload.chunks.map((c) => c.rel))
   assert.deepEqual([...rels].sort(), dateien.map((f) => `${QUELLE_DIR}/${f}`))
@@ -80,7 +80,7 @@ test('Reproduzierbar: Neubau aus den Dokumenten ergibt exakt die eingecheckten C
   const stand = JSON.parse(lese(KOPIEN[0]))
   assert.deepEqual(payload.chunks, stand.chunks)
   assert.equal(bericht.chunksIndexGesamt, stand.chunkCount)
-  assert.equal(bericht.docCountIndex, 30)
+  assert.equal(bericht.docCountIndex, 29)
 })
 
 test('Schwärz-Regeln: Satz, Zeile oder Chunk fällt, Rest bleibt; sauberer Text bleibt unverändert', () => {

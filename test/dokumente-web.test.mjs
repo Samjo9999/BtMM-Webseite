@@ -14,21 +14,21 @@ const lese = (rel) => fs.readFileSync(path.join(root, rel), 'utf8')
 const DIR = path.join(root, 'content', 'dokumente-web')
 
 const ERWARTET = [
-  '00', '01', '02', '03', '04', '05', '06', '07', '08', '08a', '11', '12', '13', '15',
+  '01', '02', '03', '04', '05', '06', '07', '08', '08a', '11', '12', '13', '15',
   '16', '17', '18', '19', '20', '21', '22', '23', '24', '25', '26', '27', '28', '29', '30', '31',
 ]
 
-test('Route-Liste: genau 30 Dokumentseiten, Nummern wie freigegeben', () => {
+test('Route-Liste: genau 29 Dokumentseiten, Nummern wie freigegeben', () => {
   const s = slugs()
-  assert.equal(s.length, 30)
+  assert.equal(s.length, 29)
   assert.deepEqual(s.map(idAusSlug), ERWARTET)
-  assert.equal(new Set(s).size, 30)
+  assert.equal(new Set(s).size, 29)
   for (const slug of s) assert.match(slug, /^\d{2}[a-z]?-[a-z0-9-]+$/)
 })
 
 test('Nur freigegebene Dateien: keine internen Dateien (AENDERUNGEN, work/) im Repo', () => {
   const dateien = fs.readdirSync(DIR)
-  assert.equal(dateien.length, 30, dateien.join(','))
+  assert.equal(dateien.length, 29, dateien.join(','))
   for (const f of dateien) assert.match(f, /^\d{2}[a-z]?-[a-z0-9-]+\.md$/)
   const gefunden = []
   const gehe = (d) => {
@@ -71,8 +71,8 @@ test('Seiten-Code zeigt die Hinweissätze nicht noch einmal', () => {
 test('Gruppen: jedes Dokument genau einmal, keine Reste', () => {
   const g = gruppiert()
   const alleSlugs = g.flatMap((x) => x.docs.map((d) => d.slug))
-  assert.equal(alleSlugs.length, 30)
-  assert.equal(new Set(alleSlugs).size, 30)
+  assert.equal(alleSlugs.length, 29)
+  assert.equal(new Set(alleSlugs).size, 29)
   assert.ok(!g.some((x) => x.id === 'weitere'), 'Dokument ohne Gruppe')
   assert.equal(g.length, GRUPPEN.length)
   const ids = GRUPPEN.flatMap((x) => x.ids)
@@ -117,7 +117,7 @@ test('Seite je Dokument: Impressum-Link, Canonical, nur Deutsch mit Hinweis, sta
   }
 })
 
-test('Sitemap: Übersicht und alle 30 Dokumentseiten', () => {
+test('Sitemap: Übersicht und alle 29 Dokumentseiten', () => {
   const q = lese('app/sitemap.ts')
   assert.match(q, /dokumentSlugs\(\)/)
   const daten = lese('lib/sitemap-daten.mjs')
@@ -162,9 +162,10 @@ test('Alte Dokumentseiten: Redirects auf vorhandene neue Seiten, alte PDFs und A
   assert.ok(!lese('app/[locale]/dokumente/[slug]/page.tsx').includes('drive-dokumente'))
 })
 
-test('Bilder in Dokument 00: keine explain/fig-Verweise; relative Bilder bleiben ausgeblendet', () => {
-  const md = lese('content/dokumente-web/00-einfach-erklaert.md')
-  assert.ok(!/explain\/fig|\.\.\/explain/.test(md), '00 enthält noch explain/fig-Verweise')
+test('Einstiegsdokument: Businessplan BtMM statt BtMM einfach erklärt; relative Bilder bleiben ausgeblendet', () => {
+  assert.equal(fs.existsSync(path.join(root, 'content/dokumente-web/00-einfach-erklaert.md')), false)
+  assert.equal(fs.existsSync(path.join(root, 'public/pdf/00-einfach-erklaert.pdf')), false)
+  assert.equal(fs.existsSync(path.join(root, 'public/pdf/Businessplan_BtMM.pdf')), true)
   const q = lese('components/DokumentInhalt.tsx')
   assert.match(q, /\^\(https\?:\)\?/)
   assert.ok(!fs.existsSync(path.join(root, 'public', 'explain')))
