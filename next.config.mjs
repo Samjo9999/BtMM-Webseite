@@ -52,13 +52,21 @@ const nextConfig = {
       { source: '/:locale/tuer', destination: '/:locale/btmm-ki', permanent: false },
       { source: '/:locale/tuer/', destination: '/:locale/btmm-ki', permanent: false },
     ]
+    // Das frühere Einstiegsdokument „BtMM einfach erklärt“ ist durch den Businessplan BtMM ersetzt.
+    const businessplan = [
+      { source: '/dokumente/00-einfach-erklaert', destination: '/pdf/Businessplan_BtMM.pdf', permanent: true },
+      { source: '/:locale/dokumente/00-einfach-erklaert', destination: '/pdf/Businessplan_BtMM.pdf', permanent: true },
+      { source: '/dokumente/00-einfach-erklaert.pdf', destination: '/pdf/Businessplan_BtMM.pdf', permanent: true },
+      { source: '/:locale/dokumente/00-einfach-erklaert.pdf', destination: '/pdf/Businessplan_BtMM.pdf', permanent: true },
+      { source: '/pdf/00-einfach-erklaert.pdf', destination: '/pdf/Businessplan_BtMM.pdf', permanent: true },
+    ]
     // Alter PDF-Pfad /dokumente/<slug>.pdf -> heutiger Ablageort /pdf/<slug>.pdf (permanent).
     // Steht nach den Umbenennungen oben, damit alte Slugs weiter auf ihre Dokumentseite fuehren.
     const pdfAlt = [
       { source: '/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
       { source: '/:locale/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
     ]
-    return [...datenschutz, ...alt, ...pdfAlt, ...lernpfad, ...editorial]
+    return [...datenschutz, ...businessplan, ...alt, ...pdfAlt, ...lernpfad, ...editorial]
   },
   async rewrites() {
     return [

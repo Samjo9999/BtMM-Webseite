@@ -38,7 +38,7 @@
       {
         "wert": "00",
         "titel": "Neu hier?",
-        "text": "Fang mit „BtMM einfach erklärt“ an. Es zeigt am Ende, welches Dokument für dich das nächste ist."
+        "text": "Fang mit dem „Businessplan BtMM“ an. Wirtschaften auf Augenhöhe – Start in Freiburg, Ziel weltweit."
       },
       {
         "wert": "07",
@@ -55,9 +55,9 @@
       "docs": [
         {
           "code": "00",
-          "href": "/pdf/00-einfach-erklaert.pdf",
-          "titel": "BtMM einfach erklärt",
-          "text": "Das Ganze in einfacher Sprache, mit Wegweiser",
+          "href": "/pdf/Businessplan_BtMM.pdf",
+          "titel": "Businessplan BtMM",
+          "text": "Wirtschaften auf Augenhöhe · Start in Freiburg, Ziel weltweit",
           "badge": "PDF"
         },
         {
