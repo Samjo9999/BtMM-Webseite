@@ -1,0 +1,15 @@
+{
+  "region": "Notices",
+  "shopName": "BtMM Shop",
+  "shopProdukt": "Organic T-Shirts",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "To the BtMM shop",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "Whole-body muscle relaxation through gentle oscillations",
+  "balanceOrt": "Freiburg",
+  "balanceLink": "To Back to Balance",
+  "neuTab": "opens in a new tab",
+  "punkte": "Switch notice",
+  "punkt": "Notice {index} of {gesamt}: {name}",
+  "schliessen": "Hide this notice"
+}

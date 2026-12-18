@@ -1,0 +1,15 @@
+{
+  "region": "Avisos",
+  "shopName": "Tienda BtMM",
+  "shopProdukt": "Camisetas bio",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "A la tienda BtMM",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "Relajación muscular de todo el cuerpo mediante oscilaciones suaves",
+  "balanceOrt": "Friburgo",
+  "balanceLink": "A Back to Balance",
+  "neuTab": "se abre en una pestaña nueva",
+  "punkte": "Cambiar aviso",
+  "punkt": "Aviso {index} de {gesamt}: {name}",
+  "schliessen": "Ocultar este aviso"
+}

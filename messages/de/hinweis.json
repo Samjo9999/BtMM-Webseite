@@ -1,0 +1,15 @@
+{
+  "region": "Hinweise",
+  "shopName": "BtMM Shop",
+  "shopProdukt": "Bio-T-Shirts",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "Zum BtMM Shop",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "Ganzkörper-Muskelentspannung durch sanfte Schwingungen",
+  "balanceOrt": "Freiburg",
+  "balanceLink": "Zu Back to Balance",
+  "neuTab": "öffnet in einem neuen Tab",
+  "punkte": "Hinweis wechseln",
+  "punkt": "Hinweis {index} von {gesamt}: {name}",
+  "schliessen": "Hinweis ausblenden"
+}

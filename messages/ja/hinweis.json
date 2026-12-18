@@ -1,0 +1,15 @@
+{
+  "region": "案内",
+  "shopName": "BtMM ショップ",
+  "shopProdukt": "オーガニックTシャツ",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "BtMM ショップへ",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "やさしい振動による全身の筋弛緩",
+  "balanceOrt": "フライブルク",
+  "balanceLink": "Back to Balance へ",
+  "neuTab": "新しいタブで開きます",
+  "punkte": "案内を切り替える",
+  "punkt": "案内 {index} / {gesamt}：{name}",
+  "schliessen": "この案内を閉じる"
+}
