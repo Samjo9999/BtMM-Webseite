@@ -13,7 +13,6 @@ export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('angebote')
-  const locale = await getLocale()
   return {
     title: t('meta.title'),
     description: t('meta.description'),
@@ -23,6 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function AngebotePage() {
   const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('angebote')
+  const locale = await getLocale()
 
   return (
     <>
