@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { getTranslations } from 'next-intl/server'
+import Link from 'next/link'
+import { getLocale, getTranslations } from 'next-intl/server'
 import { SectionReveal } from '@/components/AnimatedCounter'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
 import { AngeboteAccordion } from '@/components/AngeboteAccordion'
@@ -12,6 +13,7 @@ export const dynamic = 'force-dynamic'
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getTranslations('angebote')
+  const locale = await getLocale()
   return {
     title: t('meta.title'),
     description: t('meta.description'),
@@ -76,6 +78,21 @@ export default async function AngebotePage() {
               <BtmmShopKarte />
               <ZehnfingerTrainerKarte />
             </AngeboteAccordion>
+            {/* Teststand: Kombinationen Back to Balance + Unverpackt und Unverpackt + Bocadillos.
+                Nur unverbindliches Interesse, keine Bestellung, keine Zahlung. */}
+            <div style={{ marginTop: '2.5rem', borderTop: '2px solid var(--btb-oliv)', paddingTop: '1.5rem' }}>
+              <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-oliv)', marginBottom: '0.75rem' }}>
+                Teststand: Standbeine kombiniert
+              </h2>
+              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+                Back to Balance + Unverpackt-Wochenkiste und Unverpackt + Bocadillos:
+                Stell dir deine Kiste zusammen und zeig unverbindlich Interesse –
+                keine Bestellung, keine Zahlung.
+              </p>
+              <Link href={`/${locale}/teststand`} style={{ color: 'var(--btb-rot)', fontWeight: 500 }}>
+                Zum Teststand
+              </Link>
+            </div>
           </SectionReveal>
         </div>
       </section>
