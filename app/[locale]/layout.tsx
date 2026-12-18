@@ -6,6 +6,7 @@ import { setRequestLocale } from 'next-intl/server'
 import { notFound } from 'next/navigation'
 import { locales, rtlLocales, type Locale } from '@/i18n'
 import { EditorialHeader } from '@/components/editorial/EditorialHeader'
+import { HinweisLeiste } from '@/components/editorial/HinweisLeiste'
 import { EditorialFooter } from '@/components/editorial/EditorialFooter'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { BRAND_FULL } from '@/lib/brand'
@@ -79,6 +80,7 @@ export default async function LocaleLayout({
       <body className="ed-body">
         <NextIntlClientProvider messages={messages}>
           <ZumInhalt locale={locale} />
+          <HinweisLeiste />
           <EditorialHeader locale={locale as Locale} />
           <ScrollToTop />
           <main id="inhalt" tabIndex={-1}>

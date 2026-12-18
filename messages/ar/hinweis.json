@@ -1,0 +1,15 @@
+{
+  "region": "تنبيهات",
+  "shopName": "متجر BtMM",
+  "shopProdukt": "قمصان عضوية",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "إلى متجر BtMM",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "ارتخاء عضلات الجسم كله باهتزازات لطيفة",
+  "balanceOrt": "فرايبورغ",
+  "balanceLink": "إلى Back to Balance",
+  "neuTab": "يفتح في علامة تبويب جديدة",
+  "punkte": "تبديل التنبيه",
+  "punkt": "تنبيه {index} من {gesamt}: {name}",
+  "schliessen": "إخفاء هذا التنبيه"
+}

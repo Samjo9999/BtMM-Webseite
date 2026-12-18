@@ -1,0 +1,15 @@
+{
+  "region": "Indications",
+  "shopName": "Boutique BtMM",
+  "shopProdukt": "T-shirts bio",
+  "shopSlogan": "What we wear says what we stand for",
+  "shopLink": "Vers la boutique BtMM",
+  "balanceName": "Back to Balance",
+  "balanceSlogan": "Détente musculaire de tout le corps par de douces oscillations",
+  "balanceOrt": "Fribourg",
+  "balanceLink": "Vers Back to Balance",
+  "neuTab": "s'ouvre dans un nouvel onglet",
+  "punkte": "Changer d'indication",
+  "punkt": "Indication {index} sur {gesamt} : {name}",
+  "schliessen": "Masquer cette indication"
+}

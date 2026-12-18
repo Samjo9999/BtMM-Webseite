@@ -158,6 +158,7 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/app/aufgaben.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 | `public/images/editorial/btmm-logo.webp` | BtMM-Logo |
 | `public/images/editorial/btmm-logo-hell.webp` | BtMM-Logo (helle Variante) |
+| `public/images/editorial/btb-logo.png` | Logo von Back to Balance, Quelle https://backtobalance.online/logo.png |
 | `public/images/editorial/unendlichkeitsschleife.webp` | BtMM-Grafik Unendlichkeitsschleife |
 | `public/images/editorial/app-aufgaben.webp` | Screenshot BtMM-App Aufgaben |
 | `public/images/editorial/app-dashboard-sidebar.webp` | Screenshot BtMM-App Dashboard |
