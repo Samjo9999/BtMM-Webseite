@@ -368,8 +368,8 @@ body.ed-body main .ed-hero.ed-full h1{color:#f7f4ef!important}
   min-height:44px;
   padding-block:5px;
   padding-inline:16px 4px;
-  background-color:light-dark(#f7f4ef,#1d1020);
-  color:light-dark(#2b1630,#f1e9ee);
+  background-color:#f0e9b6;
+  color:#2b1630;
   border-bottom:1px solid light-dark(#e4d8e3,#3d2842);
   transition:background-color .8s ease,color .8s ease,border-color .8s ease
 }
@@ -382,12 +382,12 @@ body.ed-body main .ed-hero.ed-full h1{color:#f7f4ef!important}
   background-color:light-dark(#780268,#d49ad7);
   transition:background-color .8s ease
 }
-/* Back to Balance: Hintergrund beige wie die Webseite (var(--paper)), Tinte #1a1505.
+/* Back to Balance: Hintergrund beige von backtobalance.online (--btb-creme #f0e9b6), Tinte #1a1505.
    Die kursive Zeile nutzt das Olive von backtobalance.online (#8fa942).
    #2a7cab bleibt der Balken. Rot nur im Zeichen. */
 .hinweis-leiste[data-marke=balance]{
-  background-color:var(--paper);
-  color:light-dark(#1a1505,#f4efd6);
+  background-color:#f0e9b6;
+  color:#1a1505;
   border-bottom-color:var(--line)
 }
 .hinweis-leiste[data-marke=balance]::before{background-color:#2a7cab}
@@ -427,14 +427,14 @@ body.ed-body main .ed-hero.ed-full h1{color:#f7f4ef!important}
 .hinweis-trenner{font:400 14px/1 var(--serif)}
 .hinweis-slogan{font-family:var(--serif);font-size:17px;font-weight:400;font-style:italic;line-height:1.35}
 /* Zwei Schriftfarben je Slide, am Slide selbst, damit der Wechsel nicht umfärbt. */
-.hinweis-slide[data-marke=shop] .hinweis-name{color:light-dark(#2b1630,#faf9f9)}
+.hinweis-slide[data-marke=shop] .hinweis-name{color:#2b1630}
 .hinweis-slide[data-marke=shop] .hinweis-produkt,
 .hinweis-slide[data-marke=shop] .hinweis-trenner,
-.hinweis-slide[data-marke=shop] .hinweis-slogan{color:light-dark(#780268,#d49ad7)}
+.hinweis-slide[data-marke=shop] .hinweis-slogan{color:#780268}
 .hinweis-slide[data-marke=balance] .hinweis-name,
-.hinweis-slide[data-marke=balance] .hinweis-ort{color:light-dark(#1a1505,#f4efd6)}
+.hinweis-slide[data-marke=balance] .hinweis-ort{color:#1a1505}
 .hinweis-slide[data-marke=balance] .hinweis-slogan{color:#8fa942}
-.hinweis-ort{flex:none;font:400 11px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;border:1px solid light-dark(#186088,#8ec4e0);border-radius:999px;padding:3px 8px}
+.hinweis-ort{flex:none;font:500 15px/1.2 var(--serif);font-style:normal;letter-spacing:.01em;border:1px solid #8fa942;border-radius:999px;padding:2px 10px}
 .hinweis-steuerung{display:flex;align-items:center;flex:none}
 .hinweis-punkte{display:flex;align-items:center}
 .hinweis-leiste button{font:inherit;color:inherit;background:transparent;border:0;padding:0;cursor:pointer}
@@ -452,7 +452,7 @@ body.ed-body main .ed-hero.ed-full h1{color:#f7f4ef!important}
   .hinweis-leiste{padding-inline:12px 2px}
   .hinweis-text{flex-direction:column;align-items:center;row-gap:1px}
   .hinweis-trenner{display:none}
-  .hinweis-name{font-size:14px}
+  .hinweis-name,.hinweis-ort{font-size:14px}
   .hinweis-slogan{font-size:16px}
 }
 @media(prefers-reduced-motion:reduce){
