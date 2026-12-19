@@ -31,6 +31,47 @@ const stationen = [
   ['7. Lehren und Rückkehr', 'Ältere lehren Jüngere, jede und jeder darf zurückkommen und neu anfangen. Kein Austritt ist endgültig.'],
 ] as const
 
+
+const katalog = [
+  ['Komplettes Schulwissen', 'Von der ersten Klasse bis zum Abitur, jedes Fach und jede Stufe', [
+    ['Grundschule', 'Deutsch: Lesen, Schreiben, Rechtschreibung, Grammatik, Texte · Mathematik: Zahlen, Rechenarten, Geometrie, Sachrechnen · Sachunterricht: Natur, Körper, Zeit, Raum, Gemeinschaft · Englisch · Kunst · Musik · Sport · Religion und Ethik · Werken und Gestalten · Medienbildung'],
+    ['Sekundarstufe I', 'Deutsch · Mathematik · Englisch · Französisch, Spanisch, Latein und weitere Sprachen · Biologie · Chemie · Physik · Informatik · Geschichte · Geografie · Politik und Wirtschaft · Ethik und Religion · Kunst · Musik · Sport · Technik · Hauswirtschaft · Textiles Gestalten'],
+    ['Sekundarstufe II und Abitur', 'Alle Grund- und Leistungskurse: Sprachen und Literatur · Mathematik · Informatik · Biologie, Chemie, Physik · Geschichte, Politik, Wirtschaft, Geografie · Philosophie, Ethik, Religion · Kunst, Musik, Darstellendes Spiel · Sport · Prüfungsvorbereitung für Hauptschulabschluss, Mittlere Reife, Fachhochschulreife und Abitur'],
+    ['Grundbildung für Erwachsene', 'Lesen und Schreiben · Rechnen im Alltag · Deutsch als Zweitsprache · digitale Grundbildung · Finanz- und Verbraucherwissen · Gesundheit und Ernährung · Rechte und Behörden verstehen'],
+  ]],
+  ['Jedes Studium', 'Alle Fächergruppen der Hochschulen, vom Bachelor bis zur Promotion', [
+    ['Geistes- und Kulturwissenschaften', 'Philosophie · Geschichte · Sprach- und Literaturwissenschaften · Kunstgeschichte · Musikwissenschaft · Theater-, Film- und Medienwissenschaft · Religionswissenschaft und Theologie · Archäologie · Ethnologie · Kulturwissenschaften'],
+    ['Gesellschaft, Recht und Wirtschaft', 'Soziologie · Politikwissenschaft · Psychologie · Pädagogik und Erziehungswissenschaft · Rechtswissenschaft · Betriebswirtschaft · Volkswirtschaft · Sozialwissenschaften · Kommunikationswissenschaft · Soziale Arbeit'],
+    ['Mathematik, Informatik, Naturwissenschaften', 'Mathematik · Informatik und Data Science · Physik · Chemie · Biologie · Geowissenschaften · Umweltwissenschaften · Astronomie · Biochemie · Biotechnologie · Lebensmittelchemie'],
+    ['Ingenieurwissenschaften und Technik', 'Maschinenbau · Elektrotechnik · Bauingenieurwesen und Architektur · Verfahrenstechnik · Energietechnik · Medizintechnik · Fahrzeugtechnik · Luft- und Raumfahrt · Werkstoffwissenschaft · Vermessungswesen'],
+    ['Medizin und Gesundheit', 'Medizin · Zahnmedizin · Tiermedizin · Pharmazie · Pflegewissenschaft · Physiotherapie · Ergotherapie · Logopädie · Hebammenwissenschaft · Public Health · Ernährungswissenschaft'],
+    ['Landwirtschaft und Umwelt', 'Agrarwissenschaften · Forstwissenschaft · Gartenbau · Landschaftsarchitektur · Ökologie · Umwelttechnik · Wasserwirtschaft · Klima- und Nachhaltigkeitswissenschaften'],
+    ['Kunst, Musik, Design, Sport', 'Bildende Kunst · Musik und Musikpädagogik · Design · Architektur und Innenarchitektur · Fotografie und Film · Schauspiel und Tanz · Sportwissenschaft · Game Design'],
+    ['Lehramt und Bildung', 'Lehramt Grundschule, Sekundarstufe, Gymnasium und Berufsschule · Sonderpädagogik · Erwachsenenbildung · Bildungsmanagement · E-Learning und Mediendidaktik'],
+  ]],
+  ['Jede Ausbildung', 'Alle dualen Ausbildungsberufe und schulischen Ausbildungen, nach Berufsfeldern', [
+    ['Landwirtschaft, Natur, Umwelt', 'Landwirt · Gärtner in allen Fachrichtungen · Forstwirt · Tierwirt und Tierpfleger · Winzer · Fachkraft für Wasserversorgung, Abwasser und Kreislaufwirtschaft · Revierjäger · Pferdewirt · Fischwirt'],
+    ['Produktion und Fertigung', 'Industriemechaniker · Zerspanungsmechaniker · Werkzeugmechaniker · Mechatroniker · Elektroniker in allen Fachrichtungen · Anlagenmechaniker · Verfahrensmechaniker · Chemikant und Pharmakant · Textil- und Bekleidungsberufe · Druck- und Medienberufe'],
+    ['Bau, Architektur, Vermessung', 'Maurer · Beton- und Stahlbetonbauer · Zimmerer · Dachdecker · Tischler und Holzmechaniker · Maler und Lackierer · Fliesen-, Platten- und Mosaikleger · Straßenbauer · Tief- und Kanalbauer · Bauzeichner · Vermessungstechniker · Stuckateur · Gerüstbauer'],
+    ['Naturwissenschaften und Labor', 'Chemielaborant · Biologielaborant · Physiklaborant · Lacklaborant · Stoffprüfer · Umweltschutztechnische Berufe · Geologietechniker'],
+    ['Verkehr, Logistik, Schutz und Sicherheit', 'Berufskraftfahrer · Fachkraft für Lagerlogistik und Spedition · Kaufleute für Verkehrsservice · Eisenbahner · Schiffsmechaniker · Fachkraft für Schutz und Sicherheit · Werkfeuerwehr · Notfallsanitäter'],
+    ['Kaufmännische Berufe und Verwaltung', 'Kaufleute für Büromanagement · Industriekaufleute · Kaufleute im Groß- und Außenhandel · Bank- und Versicherungskaufleute · Immobilienkaufleute · Steuerfachangestellte · Rechtsanwalts- und Notarfachangestellte · Verwaltungsfachangestellte · Kaufleute für Spedition und Logistik'],
+    ['Handel, Verkauf, E-Commerce', 'Kaufleute im Einzelhandel · Verkäufer · Kaufleute im E-Commerce · Buchhändler · Drogisten · Automobilkaufleute · Kaufleute für Dialogmarketing'],
+    ['IT, Medien, Gestaltung', 'Fachinformatiker in allen Fachrichtungen · IT-System-Elektroniker · Kaufleute für IT-Systemmanagement und Digitalisierungsmanagement · Mediengestalter Digital und Print · Mediengestalter Bild und Ton · Gestalter für visuelles Marketing · Fotografen'],
+    ['Gesundheit, Pflege, Körper', 'Pflegefachkraft · Medizinische und Zahnmedizinische Fachangestellte · Pharmazeutisch-technische Assistenten · Physiotherapeuten · Ergotherapeuten · Logopäden · Diätassistenten · Augenoptiker · Hörakustiker · Orthopädietechnik-Mechaniker · Zahntechniker · Friseure und Kosmetiker'],
+    ['Soziales, Erziehung, Hauswirtschaft', 'Erzieher · Kinderpfleger und Sozialassistenten · Heilerziehungspfleger · Hauswirtschafter · Fachpraktiker in Küche, Hauswirtschaft und Service · Bestattungsfachkraft'],
+    ['Gastgewerbe, Ernährung, Lebensmittel', 'Koch · Fachkraft für Gastronomie und Küche · Hotelfachleute · Fachleute für Restaurants und Veranstaltungsgastronomie · Bäcker · Konditoren · Fleischer · Fachverkäufer im Lebensmittelhandwerk · Fachkraft für Lebensmitteltechnik · Brauer und Mälzer · Fachkraft für Süßwarentechnik'],
+    ['Handwerk und Reparatur', 'Kraftfahrzeugmechatroniker · Land- und Baumaschinenmechatroniker · Zweiradmechatroniker · Anlagenmechaniker für Sanitär-, Heizungs- und Klimatechnik · Klempner · Metallbauer · Feinwerkmechaniker · Uhrmacher · Goldschmiede · Schuhmacher · Maßschneider · Gebäudereiniger · Schornsteinfeger'],
+  ]],
+  ['Jeder Beruf', 'Vom anerkannten Beruf bis zur neuen BtMM-Tätigkeit – mit Weg dorthin', [
+    ['Anerkannte Berufe', 'Jeder Ausbildungsberuf führt in den Beruf: Geselle, Facharbeiterin, Meister, Technikerin, Fachwirt, Betriebswirtin – mit Aufstiegswegen ohne Sackgasse und Anerkennung von Erfahrung ohne Papier'],
+    ['Akademische Berufe', 'Ärztin, Lehrer, Ingenieurin, Jurist, Psychologin, Architekt, Informatikerin, Sozialarbeiter, Forscherin, Professor – mit Praxis in Gemeinschaftsbetrieben und Kompetenzpass als Nachweis'],
+    ['Freie und kreative Berufe', 'Künstlerin, Musiker, Autorin, Designer, Handwerkerin, Berater, Therapeutin im erlaubten Rahmen, Gründerin – intern anerkannt, extern mit den nötigen Zulassungen'],
+    ['Neue BtMM-Berufe', 'Kreislauf-Koordinator · Wahre-Kosten-Berater · Reparatur-Meister · Lernbegleiter · Gemeinschafts-Ökonom · Bildungs-Gärtnerin – intern beschrieben und anerkannt, staatliche Anerkennung langfristig angestrebt, nie vorgetäuscht'],
+    ['Berufe ohne Abschlusszwang', 'Wer es kann, darf es tun: Begleiter, Beraterin, Praktiker und Lehrende mit nachgewiesener Kompetenz – geschützte Titel und erlaubnispflichtige Tätigkeiten bleiben den Geprüften vorbehalten'],
+  ]],
+] as const
+
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   const l = (pfad: string) => `/${locale}${pfad}`
@@ -43,8 +84,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <h1>Bildung als <em>Lernplattform</em></h1>
             <p className="ed-lead">
               <strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit.
-              Bildung bei BtMM ist ein Lebensweg ohne Sackgassen: alle Themen, Ausbildung und
-              Studium, Lernen mit KI – abgerechnet intern zu Selbstkosten über deinen Account
+              Bildung bei BtMM ist ein Lebensweg ohne Sackgassen: alle Themen, komplettes Schulwissen, jedes Studium, jede Ausbildung und jeder Beruf im Katalog, Lernen mit KI – abgerechnet intern zu Selbstkosten über deinen Account
               in der BtMM-App.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
@@ -103,6 +143,46 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             {themen.map(([titel, text]) => (
               <div key={titel}><b>{titel}</b><p>{text}</p></div>
             ))}
+          </div>
+        </div>
+      </section>
+
+
+      <section className="ed-band" id="katalog">
+        <div className="ed-wrap">
+          <div className="ed-head">
+            <div><span className="ed-label">Der Katalog</span><h2>Alles abgedeckt: Schulwissen, Studium, Ausbildung, Beruf</h2></div>
+            <p className="ed-lead">
+              Der Lernkatalog der Plattform ist vollständig angelegt: komplettes Schulwissen,
+              jedes Studium, jede Ausbildung und jeder Beruf haben ihren Platz – mit Lernweg,
+              Material, KI-Übung, Praxis in den Standbeinen und Nachweis im Kompetenzpass.
+            </p>
+          </div>
+          <p className="ed-note" style={{ marginTop: 0, marginBottom: 28 }}>
+            Ehrlich zum Stand: Der Katalog ist Konzept und Aufbauplan. Gefüllt wird er in
+            kleinen Schritten – zuerst Kurse und Abend-Lernwerkstatt, dann Ausbildungsplätze,
+            dann Schule und Studium. Kein Eintrag ist ein Ausbildungs- oder Studienversprechen,
+            und es gibt hier nichts zu kaufen.
+          </p>
+          {katalog.map(([titel, untertitel, gruppen]) => (
+            <div key={titel} style={{ marginBottom: 40 }}>
+              <span className="ed-label">{untertitel}</span>
+              <h3 style={{ fontSize: 'clamp(28px,3vw,38px)', marginBottom: 16 }}>{titel}</h3>
+              <div className="ed-faq">
+                {gruppen.map(([gruppe, eintraege]) => (
+                  <details key={gruppe}>
+                    <summary>{gruppe}</summary>
+                    <div><p>{eintraege}</p></div>
+                  </details>
+                ))}
+              </div>
+            </div>
+          ))}
+          <div className="ed-values">
+            <div><b>Jeder Eintrag ein Lernweg</b><p>Ziel, Voraussetzungen, Lernmaterial, KI-Übung, Praxis, Mentoring und Nachweis – vom ersten Kurs bis zur staatlichen Prüfung, wenn sie gewollt ist.</p></div>
+            <div><b>Fehlt etwas, kommt es dazu</b><p>Mitglieder tragen fehlende Fächer, Studiengänge, Ausbildungen und Berufe in den Katalog ein. Vollständigkeit wächst mit der Gemeinschaft, nicht mit Werbung.</p></div>
+            <div><b>Abrechnung zu Selbstkosten</b><p>Jeder Katalog-Eintrag zeigt offen, was er intern kostet: Material, Raum, Begleitung – ohne Gewinnaufschlag, über deinen Account in der App.</p></div>
+            <div><b>Berufs-Landkarte inklusive</b><p>Jedes Standbein zeigt, welche Katalog-Wege man dort lernen kann und wohin sie führen – intern in der Genossenschaft und extern auf dem Arbeitsmarkt.</p></div>
           </div>
         </div>
       </section>
