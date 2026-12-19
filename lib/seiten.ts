@@ -137,6 +137,14 @@ export const SEITEN = {
     kurz: 'Einfach erklärt',
     bereich: 'wissen',
   },
+  bildung: {
+    pfad: '/bildung',
+    titel: 'Bildung – Lernplattform für alle Themen, Ausbildung und Studium',
+    beschreibung:
+      'Bildung bei BtMM als Lernplattform: alle Themen vom Kind bis zum Beruf, Ausbildung in echten Standbeinen, Studium als Kompetenz statt Zertifikat, Lernen mit KI und Selbstkosten-Abrechnung über den Account in der BtMM-App. Bildungskonzept als PDF. BtMM ist noch nicht gegründet.',
+    kurz: 'Bildung',
+    bereich: 'wissen',
+  },
   rechner: {
     pfad: '/rechner',
     titel: 'Rechner – BtMM-Excel-Tabellen zum Herunterladen und Ausprobieren',

@@ -43,6 +43,7 @@ export function EditorialFooter() {
           <Link href={l('/kombinationen')}>Kombinationen (Teststand)</Link>
           <Link href={l('/teststand')}>{t('nav.teststand')}</Link>
           <Link href={l('/einfach-erklaert')}>{t('footer.lernpfad')}</Link>
+          <Link href={l('/bildung')}>{t('nav.bildung')}</Link>
           <Link href={l('/btmm-ki')}>{t('footer.btmmKi')}</Link>
           <Link href={l('/rechner')}>{tc('nav.rechner')}</Link>
           <a href="https://app.b-t-m-m.com/" target="_blank" rel="noopener noreferrer">

@@ -23,6 +23,7 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/chronik', key: 'chronik' },
   { href: '/fuer-dich', key: 'fuerDich' },
   { href: '/einfach-erklaert', key: 'lernpfad' },
+  { href: '/bildung', key: 'bildung' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
   { href: '/kontakt', key: 'kontakt' },
