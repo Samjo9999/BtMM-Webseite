@@ -30,7 +30,16 @@
     "btmmKi": "ذكاء BtMM",
     "impressum": "بيانات قانونية",
     "presse": "الصحافة",
-    "kontakt": "اتصل بنا"
+    "kontakt": "اتصل بنا",
+    "angebote": "العروض",
+    "zellen": "الخلايا",
+    "koerperarbeit": "العمل الجسدي",
+    "chronik": "السجلّ",
+    "fuerDich": "لك",
+    "erfahrungen": "التجارب",
+    "datenschutz": "الخصوصية",
+    "buchungsbedingungen": "شروط الحجز",
+    "teststand": "منطقة الاختبار"
   },
   "cta": {
     "kennenlernen": "التعارف",

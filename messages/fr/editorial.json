@@ -30,7 +30,16 @@
     "btmmKi": "IA BtMM",
     "impressum": "Mentions légales",
     "presse": "Presse",
-    "kontakt": "Contact"
+    "kontakt": "Contact",
+    "angebote": "Offres",
+    "zellen": "Cellules",
+    "koerperarbeit": "Travail corporel",
+    "chronik": "Chronique",
+    "fuerDich": "Pour vous",
+    "erfahrungen": "Expériences",
+    "datenschutz": "Confidentialité",
+    "buchungsbedingungen": "Conditions de réservation",
+    "teststand": "Zone de test"
   },
   "cta": {
     "kennenlernen": "Faire connaissance",

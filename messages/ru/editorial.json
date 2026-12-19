@@ -30,7 +30,16 @@
     "btmmKi": "ИИ BtMM",
     "impressum": "Выходные данные",
     "presse": "Пресса",
-    "kontakt": "Контакт"
+    "kontakt": "Контакт",
+    "angebote": "Предложения",
+    "zellen": "Ячейки",
+    "koerperarbeit": "Работа с телом",
+    "chronik": "Хроника",
+    "fuerDich": "Для вас",
+    "erfahrungen": "Опыт",
+    "datenschutz": "Конфиденциальность",
+    "buchungsbedingungen": "Условия бронирования",
+    "teststand": "Тестовая зона"
   },
   "cta": {
     "kennenlernen": "Познакомиться",

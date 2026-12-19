@@ -17,6 +17,11 @@ export const EDITORIAL_TOP_NAV = [
 ] as const
 
 export const EDITORIAL_EXTRA_NAV = [
+  { href: '/angebote', key: 'angebote' },
+  { href: '/zellen', key: 'zellen' },
+  { href: '/koerperarbeit', key: 'koerperarbeit' },
+  { href: '/chronik', key: 'chronik' },
+  { href: '/fuer-dich', key: 'fuerDich' },
   { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
