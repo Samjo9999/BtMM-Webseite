@@ -159,7 +159,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             {locale !== 'de' ? (
 
-              <p className="ed-hint">This page is currently in German. The use-cases PDF above contains all 11 languages with a clickable table of contents.</p>
+              <p className="ed-hint">This page is currently in German. The use-cases PDF above contains the core areas in German; more languages follow.</p>
 
             ) : null}
 
@@ -310,7 +310,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <a className="ed-btn ed-btn-solid" href={l('/space-ride/use-cases-pdf')} download>
 
-              Use Cases als PDF – alle 11 Sprachen
+              Use Cases als PDF herunterladen
 
             </a>
 
@@ -318,11 +318,11 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
           <p className="ed-hint">
 
-            Die PDF hat ein anklickbares Inhaltsverzeichnis: jede Sprache ein eigener Eintrag,
+            Die PDF enthält die Kernbereiche, jeder Use Case nur einmal. Die Fassung in allen
 
-            ein Klick springt direkt dorthin. Sprache einstellbar, jeder Use Case nur einmal,
+            11 Sprachen mit anklickbarem Inhaltsverzeichnis gibt es auf Anfrage über den Support
 
-            nur die Kernbereiche.
+            und folgt hier, sobald sie schlank ausgeliefert werden kann.
 
           </p>
 
