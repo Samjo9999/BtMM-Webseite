@@ -268,6 +268,32 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
+
+      <section className="ed-band" id="selbstdenken">
+        <div className="ed-wrap">
+          <div className="ed-head">
+            <div><span className="ed-label">Denken nicht verlernen</span><h2>KI hilft – du denkst selbst</h2></div>
+            <p className="ed-lead">
+              KI ist bei BtMM ein Werkzeug zum Lernen, kein Ersatz für den eigenen Kopf.
+              Wer nur Antworten abschreibt, lernt nichts. Darum gilt auf der Lernplattform:
+              erst selbst denken, dann KI fragen, dann selbst prüfen.
+            </p>
+          </div>
+          <div className="ed-values">
+            <div><b>Erst selbst versuchen</b><p>Jede Aufgabe beginnt ohne KI: eigene Idee, eigener Ansatz, eigener Fehler. Erst wer selbst gerungen hat, erkennt eine gute Antwort.</p></div>
+            <div><b>KI als Sparringspartner</b><p>Die KI stellt Gegenfragen, zeigt andere Wege und erklärt Schritt für Schritt – sie liefert keine fertigen Hausaufgaben zum Abschreiben.</p></div>
+            <div><b>Erklären statt kopieren</b><p>Was du nicht in eigenen Worten erklären kannst, hast du noch nicht gelernt. Der Kompetenzpass zählt Können, nicht kopierte Texte.</p></div>
+            <div><b>Quellen prüfen</b><p>KI kann irren und erfinden. Jede wichtige Aussage wird an Quelle, Buch, Versuch oder Fachperson geprüft – Zweifel ist Teil des Lernens.</p></div>
+            <div><b>Ohne KI üben</b><p>Regelmäßige Zeiten ohne Bildschirm und ohne KI: Kopfrechnen, Schreiben von Hand, Gespräche, Werkstatt, Natur. Denken bleibt Muskelsache.</p></div>
+            <div><b>Eigene Meinung bilden</b><p>KI zeigt mehrere Sichtweisen, entscheiden tust du. In Versammlung und Prüfung zählt deine begründete Stimme, nicht die der Maschine.</p></div>
+          </div>
+          <p className="ed-note">
+            Merksatz der Lernplattform: KI darf dir den Weg zeigen – gehen, denken und
+            verantworten musst du selbst. So wird KI Hilfe zum Selbstdenken, nicht Ersatz dafür.
+          </p>
+        </div>
+      </section>
+
       <section className="ed-band" id="selbstkosten">
         <div className="ed-wrap">
           <div className="ed-head">
