@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 const useCases = [
 
-  ['1. Den ganzen PC und alle Programme beherrschen', 'Space Ride steuert den kompletten PC und seine Programme per Sprache und redet normal mit dir wie ein Mensch – ein Jarvis über die gewählte KI-API. Es kann nicht nur zuhören, sondern auch sprechen und sich unterhalten: Das zeigt das Symbol auch an – nur die verschiebbare, blinkende Welle, kein Mikrofon-Symbol, eigene Symbolfarbe angelehnt an die Taktwelle-Welle. Bei Unsicherheit stoppt Space Ride und fragt, statt zu raten.'],
+  ['1. Den ganzen PC, alle Programme und alle Software beherrschen', 'Mastering the whole PC, all programs, all software: Space Ride steuert den kompletten PC, alle Programme und alle Software per Sprache und redet normal mit dir wie ein Mensch – ein Jarvis über die gewählte KI-API. Es kann nicht nur zuhören, sondern auch sprechen und sich unterhalten: Das zeigt das Symbol auch an – nur die verschiebbare, blinkende Welle, kein Mikrofon-Symbol, eigene Symbolfarbe angelehnt an die Taktwelle-Welle. Bei Unsicherheit stoppt Space Ride und fragt, statt zu raten.'],
 
   ['2. Professionell und kreativ arbeiten', 'Texte, Dokumente, Tabellen, Präsentationen, Bilder, Code, Webseiten, Konzepte und ganze Projekte im Dialog. Der Kreativität sind keine Grenzen gesetzt – der Mensch entscheidet Richtung, Stil und Freigabe, fremde Rechte werden nicht kopiert.'],
 
@@ -50,7 +50,7 @@ const useCases = [
 
   ['10. Eigene KI, eigene Kosten, BtMM-Wert', 'Jede API: Anthropic oder jede andere KI, auch lokale KI, Modell selbst wählbar, jeder zahlt seine eigenen Kosten, geringe Gewinnmarge statt Namensaufschlag. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.'],
 
-  ['11. Feedback, Gremium und Zellen', 'Mit Space Ride reden, Feedback geben, Funktionen fordern, gemeinsam weiterarbeiten. Ein Gremium der Menschheit an sich entscheidet die Weiterentwicklung – alle können teilnehmen oder Blitzlichter geben, Abstimmungen bis zu bestimmten Daten und Uhrzeiten, rassistische oder nicht konstruktive Meinungen werden gesperrt. Menschen in Zellen statt Unternehmen, kleiner Kern, der sich ausbreitet; Politik wird nicht ersetzt, Menschen werden entwickelt, direkte Demokratie als Beispiel. Staatliches Recht plus BtMM-Regeln, Orientierung an UNO-Gesetzen – staatliches Recht wird nie ersetzt.'],
+  ['11. Feedback, Gremium und Zellen', 'Mit Space Ride reden, Feedback geben, Funktionen fordern, gemeinsam weiterarbeiten. Ein Gremium der Menschheit an sich entscheidet die Weiterentwicklung – alle können teilnehmen oder Blitzlichter geben, Abstimmungen bis zu bestimmten Daten und Uhrzeiten, rassistische oder nicht konstruktive Meinungen werden gesperrt. Menschen in Zellen statt Unternehmen, kleiner Kern, der sich ausbreitet; Politik wird nicht ersetzt, Menschen werden entwickelt, direkte Demokratie als Beispiel. Staatliches Recht plus BtMM-Regeln, Orientierung an UNO-Gesetzen – staatliches Recht wird nie ersetzt. BtMM schafft Arbeitsplätze: kreative und philosophische Dienste, Familienhilfe und mehr – später bezahlt angestrebt, Zeittausch ab 18 Jahren, Kinder in ihrer Entwicklung gefördert, keine Kinderarbeit. Kein Handel mit Drogen, Alkohol oder Nikotin; Gas und Chemie nur mit Zulassung. Externer Konsum bleibt eigene Entscheidung und eigene Kosten, nicht über BtMM.'],
 
 ] as const
 
@@ -95,6 +95,8 @@ const faq = [
   ['Wer entscheidet über neue Funktionen?', 'Ein Gremium der Menschheit an sich, nicht eine Person oder BtMM allein. Alle können teilnehmen oder Blitzlichter geben, abgestimmt wird bis zu bestimmten Daten und Uhrzeiten über eine Funktion oder ein Bauteil, rassistische oder nicht konstruktive Meinungen werden gesperrt. Das Gremium entscheidet die Weiterentwicklung, nicht Therapie: Therapie geben nur Fachpersonen, Ärzte nutzen „Weiter behandeln“ in Kooperation und Verbindung mit BtMM-Mittelspur.'],
 
   ['Wie steht Space Ride zu Recht und BtMM-Regeln?', 'Orientierung an UNO-Gesetzen und an den Gesetzen, die gelten. Wer in der internen BtMM-Welt lebt, lebt zusätzlich in den Gesetzen seines Wohnsitzes und den Regeln der internen BtMM-Welt. Staatliches Recht kann nicht ersetzt werden – dadurch kann sich staatliches und weltliches Recht wandeln, durch gelebte Praxis statt Zwang.'],
+
+  ['Welche Arbeitsplätze schafft BtMM – und womit wird nicht gehandelt?', 'Kreative und philosophische Dienste, Familienhilfe und mehr, später bezahlt angestrebt, mit Zeittausch ab 18 Jahren. Kinder werden in ihrer Entwicklung gefördert, keine Kinderarbeit. Kein Handel mit Drogen, Alkohol oder Nikotin; Gas und Chemie nur mit Zulassung. Externer Konsum bleibt eigene Entscheidung und eigene Kosten und läuft nicht über BtMM. Und zur Marge: kein Namensaufschlag wie bei anderen bekannten Marken, nur eine geringe Marge.'],
 
   ['Wie spart Space Ride Token und Kosten?', 'Bereiche für jedes Projekt und jeden Task mit gespeichertem Path: Wiederanschluss über einen kurzen Checkpoint statt über den ganzen Verlauf. Regeln und lokale Modelle zuerst, kleines Cloud-Modell nur bei Bedarf, Eskalation nur bei Unsicherheit, hartes Tages- und Monatslimit, Referenzen statt Dateiinhalten, Zwischenspeicher statt neu rechnen.'],
 
