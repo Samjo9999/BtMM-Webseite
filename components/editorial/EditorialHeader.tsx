@@ -86,6 +86,13 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
     <>
       <div className="ed-top">
         <span>{te('topBar.status')}</span>
+        <Link
+          href={l('/software')}
+          aria-current={isCurrent(pathname, '/software') ? 'page' : undefined}
+          style={{ fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: 3 }}
+        >
+          {te('topBar.software')}
+        </Link>
         <nav aria-label={te('aria.weitereSeiten')}>
           {EDITORIAL_TOP_NAV.map((item) => (
             <Link
