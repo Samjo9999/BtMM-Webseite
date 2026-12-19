@@ -24,6 +24,7 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/fuer-dich', key: 'fuerDich' },
   { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/bildung', key: 'bildung' },
+  { href: '/space-ride', key: 'spaceRide' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
   { href: '/kontakt', key: 'kontakt' },

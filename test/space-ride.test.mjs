@@ -1,0 +1,46 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync, existsSync } from 'node:fs'
+import { join } from 'node:path'
+
+const root = join(import.meta.dirname, '..')
+const nav = readFileSync(join(root, 'lib/editorial-nav.ts'), 'utf8')
+const page = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/page.tsx'), 'utf8')
+
+test('Space Ride hat eigenen Tab in der Navigation', () => {
+  assert.match(nav, /href: '\/space-ride', key: 'spaceRide'/)
+})
+
+test('Nav-Label Space Ride in allen Sprachen vorhanden', () => {
+  for (const loc of ['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']) {
+    const j = JSON.parse(readFileSync(join(root, 'messages', loc, 'editorial.json'), 'utf8'))
+    assert.equal(j.nav.spaceRide, 'Space Ride', loc)
+  }
+})
+
+test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => {
+  for (const marker of [
+    'Stay in the saddle. Ride the open space.',
+    'Wirtschaften auf Augenhöhe',
+    'Use Cases',
+    'KI-Nutzung',
+    'API-Verwaltung',
+    'Anthropic',
+    'OpenAI',
+    'Ollama',
+    'lokal',
+    'FAQ',
+    'Support',
+    'Telefonagent',
+    'use-cases-pdf',
+    'office@b-t-m-m.com',
+  ]) {
+    assert.ok(page.includes(marker), marker)
+  }
+})
+
+test('Use-Cases-PDF-Download-Route existiert', () => {
+  assert.ok(existsSync(join(root, 'app/[locale]/(seiten)/space-ride/use-cases-pdf/route.ts')))
+  const data = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/use-cases-pdf/pdf-data.ts'), 'utf8')
+  assert.ok(data.length > 50000, 'PDF-Daten eingebettet')
+})
