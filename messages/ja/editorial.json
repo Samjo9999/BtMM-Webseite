@@ -30,7 +30,16 @@
     "btmmKi": "BtMM AI",
     "impressum": "特定商取引・法的情報",
     "presse": "プレス",
-    "kontakt": "お問い合わせ"
+    "kontakt": "お問い合わせ",
+    "angebote": "オファー",
+    "zellen": "セル",
+    "koerperarbeit": "ボディワーク",
+    "chronik": "年表",
+    "fuerDich": "あなたへ",
+    "erfahrungen": "体験",
+    "datenschutz": "プライバシー",
+    "buchungsbedingungen": "予約条件",
+    "teststand": "テストエリア"
   },
   "cta": {
     "kennenlernen": "知り合う",

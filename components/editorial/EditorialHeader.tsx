@@ -8,6 +8,7 @@ import { useState } from 'react'
 import { locales, type Locale } from '@/i18n'
 import { BRAND_LONG } from '@/lib/brand'
 import {
+  APP_LOGIN_URL,
   EDITORIAL_EXTRA_NAV,
   EDITORIAL_MAIN_NAV,
   EDITORIAL_TOP_NAV,
@@ -95,6 +96,14 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
               {te(`nav.${item.key}`)}
             </Link>
           ))}
+          <a
+            className="ed-login-top"
+            href={APP_LOGIN_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {t('nav.login')}
+          </a>
         </nav>
       </div>
 
@@ -145,7 +154,7 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
                   {item.key === 'start' ? te('nav.start') : te(`nav.${item.key}`)}
                 </Link>
               ))}
-              <a href="https://app.b-t-m-m.com/" target="_blank" rel="noopener noreferrer">
+              <a href={APP_LOGIN_URL} target="_blank" rel="noopener noreferrer">
                 {t('nav.login')}
               </a>
             </nav>

@@ -30,7 +30,16 @@
     "btmmKi": "BtMM-KI",
     "impressum": "Impressum",
     "presse": "Presse",
-    "kontakt": "Kontakt"
+    "kontakt": "Kontakt",
+    "angebote": "Angebote",
+    "zellen": "Zellen",
+    "koerperarbeit": "Körperarbeit",
+    "chronik": "Chronik",
+    "fuerDich": "Für dich",
+    "erfahrungen": "Erfahrungen",
+    "datenschutz": "Datenschutz",
+    "buchungsbedingungen": "Buchungsbedingungen",
+    "teststand": "Teststand"
   },
   "cta": {
     "kennenlernen": "Kennenlernen",

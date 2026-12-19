@@ -39,7 +39,9 @@ export function EditorialFooter() {
           <a href={`mailto:${KONTAKT_MAIL}`}>{KONTAKT_MAIL}</a>
           <Link href={l('/kontakt')}>{t('nav.kontakt')}</Link>
           <Link href={l('/presse')}>{t('nav.presse')}</Link>
+          <Link href={l('/erfahrungen')}>{t('nav.erfahrungen')}</Link>
           <Link href={l('/kombinationen')}>Kombinationen (Teststand)</Link>
+          <Link href={l('/teststand')}>{t('nav.teststand')}</Link>
           <Link href={l('/einfach-erklaert')}>{t('footer.lernpfad')}</Link>
           <Link href={l('/btmm-ki')}>{t('footer.btmmKi')}</Link>
           <Link href={l('/rechner')}>{tc('nav.rechner')}</Link>
@@ -47,6 +49,8 @@ export function EditorialFooter() {
             {t('footer.appLogin')}
           </a>
           <Link href={l('/impressum')}>{tc('footer.impressum')}</Link>
+          <Link href={l('/impressum#datenschutz')}>{t('nav.datenschutz')}</Link>
+          <Link href={l('/buchungsbedingungen')}>{t('nav.buchungsbedingungen')}</Link>
         </nav>
         <p className="ed-fine">
           {t('urheber.kurz')}{' '}
