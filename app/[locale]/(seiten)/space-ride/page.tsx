@@ -143,6 +143,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               </a>
 
+              <a className="ed-btn ed-btn-solid" href="https://btmm-space-ride.fly.dev/download/Space-Ride-Installer.exe" download>
+
+                PC-Download: Windows-Testversion kostenlos
+
+              </a>
+
               <a className="ed-btn ed-btn-line" href="#faq">
 
                 FAQ lesen
@@ -159,7 +165,13 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <p className="ed-hint">
 
-              Ehrlicher Stand: Windows-Testversion, Sätze werden zuerst getippt, Mikrofon als
+              Kostenlose Testversion für den PC (Windows 10/11, 64 Bit, Installer 4,2 MB,
+
+              noch unsigniert – Windows SmartScreen kann warnen; SHA-256-Prüfsumme liegt
+
+              beim Download). Android-APK ist noch nicht verfügbar und folgt als
+
+              Testversion. Ehrlicher Stand: Windows-Testversion, Sätze werden zuerst getippt, Mikrofon als
 
               nächster Schritt. Erlaubte Apps und Webseiten öffnet Stufe 1 wirklich, der Rest ist
 
@@ -285,7 +297,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             Maschine testen, zuerst Mock-/Dry-Run ohne API-Key, jeden Plan lesen, bei Unsicherheit
 
-            „Nein“ oder „Stopp“. Die Testversion gibt es auf Anfrage über den Support unten.
+            „Nein“ oder „Stopp“. Die kostenlose Windows-Testversion gibt es oben als PC-Download; die Android-APK folgt noch.
 
           </p>
 
