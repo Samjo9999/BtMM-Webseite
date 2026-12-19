@@ -41,6 +41,9 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'Telefonagent',
     'use-cases-pdf',
     'office@b-t-m-m.com',
+    'Vertrauen wird verdient',
+    'Keine Werbung gilt für ganz BtMM',
+    'Leitplanken – alle abgenommenen Runden',
   ]) {
     assert.ok(page.includes(marker), marker)
   }

@@ -103,6 +103,22 @@ const faq = [
 ] as const
 
 
+const leitplankenRunden = [
+  'Kein heimliches Zuhören; Anzeige und Abschalten bleiben. Keine Stimme ohne Einwilligung klonen. Kostenlimit und Notaus bei Missbrauch. Kinder und schutzbedürftige Menschen besonders schützen. Keine versteckten politischen oder kommerziellen Ziele. Daten einsehen, löschen, exportieren und korrigieren können. Fehler offen zugeben und rückgängig machen.',
+  'Keine Abhängigkeit erzeugen, Pausen fördern. Keine Gefühle vortäuschen, KI bleibt erkennbar. Quellen zeigen, Unsicherheit sagen. Fremde Geräte und Konten nur mit Erlaubnis. Barrierefreiheit und einfache Sprache. Umweltkosten sichtbar machen und senken.',
+  'Es soll keine Werbung mehr geben müssen. Keine Werbung gilt für ganz BtMM. Statt Werbung ein BtMM-interner Katalog, durchsuchbar nach Werte-Ranking, in der App. Er fördert Interessen statt Gewinnmaximierung. Keine bezahlte Platzierung.',
+  'Recht auf Stille und Offline: Erfolg ist Ziel erreicht, nicht Verweildauer. Keine Gesichtserkennung fremder Menschen. Kein Lock-in, offene Formate, Reparierbarkeit. Minderheitensprachen und Gebärdensprache mitdenken. Reparieren, Teilen, Nachbarschaft vor Fernkonsum, wenn der Mensch es will. Widerspruchsrecht: Ein Mensch kann jede Automatik-Entscheidung aufheben. Notfallmodus: nur Hilfe und Notruf, Standort nur mit ausdrücklichem Ja.',
+  'Keine Belohnung für Dauergebrauch. Kein Vergleich mit anderen Menschen. Keine heimliche Profilbildung. Hilfe zur Selbstständigkeit, nicht Abhängigkeit. Lokale Gemeinschaft stärken. Fehlerkultur: Entschuldigung und Wiedergutmachung. Mensch bleibt Entscheider.',
+  'Keine Angst als Verkaufsdruck. Keine Scham als Steuerung. Keine künstliche Knappheit. Preise offen und nachvollziehbar. Schwächere zuerst schützen. Natur nicht als Rohstoff behandeln. Wissen teilen statt verstecken.',
+  'Keine Gewalt gegen Mensch, Tier, Pflanze und Erde. Keine Ausbeutung von Arbeit. Gleiche Zeit, gleicher Wert. Hilfe ohne Gegenleistung möglich. Besitz dient dem Leben, nicht umgekehrt. Fehler sind Lernchancen. Würde ist nicht verhandelbar.',
+  'Keine heimliche Rangliste von Menschen. Keine Strafe für Langsamkeit. Ruhe ist produktiv. Kreativität braucht Freiheit. Fragen sind erlaubt. Widerspruch ist wertvoll. Gemeinschaft schützt den Einzelnen.',
+  'Keine Lüge für einen guten Zweck. Keine versteckten Kosten. Keine Wegwerfprodukte ohne Grund. Reparieren vor Ersetzen. Teilen vor Besitzen. Qualität vor Menge. Mensch vor Gewinn.',
+  'Keine Entscheidung ohne Betroffene. Minderheiten werden geschützt. Kinder dürfen Kinder sein. Alte Menschen werden geachtet. Kranke werden nicht ausgeschlossen. Fremde werden nicht gefürchtet. Jeder Mensch zählt.',
+  'Keine Sucht als Geschäftsmodell. Keine Aufmerksamkeit stehlen. Zeit gehört dem Menschen. Aufmerksamkeit ist wertvoll. Ruhe schützt den Geist. Natur heilt mit. Gemeinschaft trägt.',
+  'Keine Daten als Ware. Privatsphäre ist Würde. Einwilligung muss frei sein. Löschen muss möglich sein. Vergessen ist ein Recht. Erinnerung gehört dem Menschen. Vertrauen wird verdient.',
+] as const
+
+
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
 
   setRequestLocale(locale)
@@ -477,6 +493,46 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Wo das nicht möglich ist, handelt Space Ride nicht selbst.
 
           </p>
+
+        </div>
+
+      </section>
+
+
+
+      <section className="ed-band" id="leitplanken-alle-runden">
+
+        <div className="ed-wrap">
+
+          <span className="ed-label">Leitplanken</span>
+
+          <h2>Leitplanken – alle abgenommenen Runden</h2>
+
+          <div className="ed-prose">
+
+            <p>
+
+              Alle folgenden Leitplanken wurden am 19.12.2026 ausdrücklich abgenommen. Sie gelten
+
+              für Space Ride und überschneiden sich intern mit der BtMM Universe App. Schaden
+
+              abwenden, Evolution des Geistes ohne Manipulation und staatliches Recht plus
+
+              BtMM-Regeln stehen in den Use Cases oben.
+
+            </p>
+
+            <ol>
+
+              {leitplankenRunden.map((runde) => (
+
+                <li key={runde}>{runde}</li>
+
+              ))}
+
+            </ol>
+
+          </div>
 
         </div>
 
