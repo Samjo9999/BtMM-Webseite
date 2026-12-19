@@ -42,7 +42,16 @@
     "teststand": "Teststand",
     "bildung": "Bildung",
     "spaceRide": "Space Ride",
-    "spaceRideLeitplanken": "Space Ride Leitplanken"
+    "spaceRideLeitplanken": "Space Ride Leitplanken",
+    "software": "Software",
+    "allkreis": "Allkreis",
+    "mittelspur": "Mittelspur",
+    "taktwelle": "Taktwelle",
+    "wahrerPreis": "Wahrer Preis",
+    "energiemanager": "Energiemanager",
+    "zehnfingerTrainer": "Zehnfinger-Trainer",
+    "pos": "POS",
+    "kronenhorn": "Kronenhorn"
   },
   "cta": {
     "kennenlernen": "Kennenlernen",

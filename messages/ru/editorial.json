@@ -42,7 +42,16 @@
     "teststand": "Тестовая зона",
     "bildung": "Образование",
     "spaceRide": "Space Ride",
-    "spaceRideLeitplanken": "Space Ride защитные рамки"
+    "spaceRideLeitplanken": "Space Ride защитные рамки",
+    "software": "Software",
+    "allkreis": "Allkreis",
+    "mittelspur": "Mittelspur",
+    "taktwelle": "Taktwelle",
+    "wahrerPreis": "Wahrer Preis",
+    "energiemanager": "Energiemanager",
+    "zehnfingerTrainer": "Zehnfinger-Trainer",
+    "pos": "POS",
+    "kronenhorn": "Kronenhorn"
   },
   "cta": {
     "kennenlernen": "Познакомиться",
