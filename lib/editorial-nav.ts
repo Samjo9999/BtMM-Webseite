@@ -18,6 +18,7 @@ export const EDITORIAL_TOP_NAV = [
 
 export const EDITORIAL_EXTRA_NAV = [
   { href: '/einfach-erklaert', key: 'lernpfad' },
+  { href: '/space-ride', key: 'spaceRide' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
   { href: '/kontakt', key: 'kontakt' },
