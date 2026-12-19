@@ -165,6 +165,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               </a>
 
+              <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
+
+                Leitplanken-Tab
+
+              </a>
+
               <a className="ed-btn ed-btn-line" href="#faq">
 
                 FAQ lesen
@@ -514,7 +520,11 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               Alle folgenden Leitplanken wurden am 19.12.2026 ausdrücklich abgenommen. Sie gelten
 
-              für Space Ride und überschneiden sich intern mit der BtMM Universe App. Schaden
+              für Space Ride und überschneiden sich mit den BtMM-Werten und
+
+              BtMM-Richtlinien sowie intern mit der BtMM Universe App. Alle 351 einzelnen
+
+              abgenommenen Leitplanken stehen im eigenen <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>. Schaden
 
               abwenden, Evolution des Geistes ohne Manipulation und staatliches Recht plus
 

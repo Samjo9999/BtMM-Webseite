@@ -60,3 +60,40 @@ test('Use-Cases-PDF-Download-Route existiert', () => {
   const data = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/use-cases-pdf/pdf-data.ts'), 'utf8')
   assert.ok(data.length > 50000, 'PDF-Daten eingebettet')
 })
+
+const leitplankenPage = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/leitplanken/page.tsx'), 'utf8')
+const leitplankenData = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/leitplanken/leitplanken-data.ts'), 'utf8')
+
+test('Space Ride Leitplanken hat eigenen Tab in der Navigation', () => {
+  assert.match(nav, /href: '\/space-ride\/leitplanken', key: 'spaceRideLeitplanken'/)
+  assert.ok(page.includes('Leitplanken-Tab'))
+})
+
+test('Nav-Label Space Ride Leitplanken in allen Sprachen vorhanden', () => {
+  for (const loc of ['de', 'en', 'zh', 'es', 'hi', 'ar', 'bn', 'pt', 'ru', 'ja', 'fr']) {
+    const j = JSON.parse(readFileSync(join(root, 'messages', loc, 'editorial.json'), 'utf8'))
+    assert.ok(j.nav.spaceRideLeitplanken?.startsWith('Space Ride'), loc)
+  }
+})
+
+test('Leitplanken-Tab: alle abgenommenen Punkte und Hinweise', () => {
+  for (const marker of [
+    'Space Ride Leitplanken',
+    'überschneiden sich',
+    'BtMM-Werten und BtMM-Richtlinien',
+    '351',
+    '231 wertverträgliche Leitplanken mit Erklärung',
+    '120 weitere abgenommene Leitplanken mit Erklärung',
+    'Nicht abgenommen: Nr. 9 Kontakt-Allowlist',
+    'KI-Sprachraum',
+    'Johnny’s Selected Seeds',
+    'Bio-Saatgut wird bevorzugt',
+    'Missbrauch melden und aufdecken',
+    'Mediation nur, wenn die betroffene Person sie frei will',
+    '§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis',
+  ]) {
+    assert.ok(leitplankenPage.includes(marker) || leitplankenData.includes(marker), marker)
+  }
+  assert.equal((leitplankenData.match(/"nr":/g) || []).length, 351)
+  assert.ok(!leitplankenData.includes('"titel": "Kontakt-Allowlist"'))
+})
