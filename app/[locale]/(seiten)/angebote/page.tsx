@@ -8,7 +8,6 @@ import { AngeboteAccordion } from '@/components/AngeboteAccordion'
 import { BtmmShopKarte } from '@/components/BtmmShopKarte'
 import { ZehnfingerTrainerKarte } from '@/components/ZehnfingerTrainerKarte'
 import { HERO } from '@/lib/heroBilder'
-import { SoftwareStart } from '@/components/editorial/SoftwareStart'
 
 export const dynamic = 'force-dynamic'
 
@@ -115,15 +114,20 @@ export default async function AngebotePage() {
         </div>
       </section>
 
-      {/* Alle Softwarelösungen als eigener Bereich in den Angeboten */}
-      <SoftwareStart locale={locale} />
-
-      {/* Angebote */}
-      <section className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
+      {/* Angebote als Akkordeon-Liste, Softwarelösungen sind eigene Einträge darin */}
+      <section id="software" className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
         <div className="container-btb" style={{ maxWidth: 800, position: 'relative', zIndex: 1 }}>
           <SectionReveal>
             {/* Reihenfolge: zuerst Back to Balance (Liste), darunter Shop und Trainer. */}
-            <AngeboteAccordion>
+            <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-dunkel)', marginBottom: '0.5rem' }}>
+              {locale === 'de' ? 'Alle Angebote' : 'All offerings'}
+            </h2>
+            <p style={{ lineHeight: 1.7, marginBottom: '1.5rem' }}>
+              {locale === 'de'
+                ? 'Körperarbeit, Shop, PC-Programm und alle Softwarelösungen in einer aufklappbaren Liste. Wirtschaften auf Augenhöhe – Start in Freiburg, Ziel weltweit.'
+                : 'Bodywork, shop, PC program and all software solutions in one expandable list.'}
+            </p>
+            <AngeboteAccordion locale={locale}>
               <BtmmShopKarte />
               <ZehnfingerTrainerKarte />
             </AngeboteAccordion>

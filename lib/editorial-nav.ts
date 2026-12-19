@@ -10,6 +10,7 @@ export const EDITORIAL_MAIN_NAV = [
 ] as const
 
 export const EDITORIAL_TOP_NAV = [
+  { href: '/angebote', key: 'angebote' },
   { href: '/software', key: 'software' },
   { href: '/space-ride', key: 'spaceRide' },
   { href: '/app', key: 'app' },
@@ -19,7 +20,6 @@ export const EDITORIAL_TOP_NAV = [
 ] as const
 
 export const EDITORIAL_EXTRA_NAV = [
-  { href: '/angebote', key: 'angebote' },
   { href: '/zellen', key: 'zellen' },
   { href: '/koerperarbeit', key: 'koerperarbeit' },
   { href: '/chronik', key: 'chronik' },
