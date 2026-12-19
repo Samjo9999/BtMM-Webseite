@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
   const beschreibung =
 
-    'BtMM Space Ride: Stay in the saddle. Ride the open space. Sprachsteuerung für den ganzen Computer mit Leitplanken, freier Modellwahl (Anthropic, OpenAI, jede API oder lokal), eigenen API-Kosten ohne BtMM-Aufschlag, Use Cases als PDF, FAQ und Support. Testversion, noch nichts zu kaufen. BtMM ist noch nicht gegründet.'
+    'BtMM Space Ride: Stay in the saddle. Ride the open space. Sprachsteuerung für den ganzen Computer mit Leitplanken, freier Modellwahl (Anthropic, jede andere API oder lokal; OpenAI ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium), eigenen API-Kosten ohne BtMM-Aufschlag, Use Cases als PDF, FAQ und Support. Testversion, noch nichts zu kaufen. BtMM ist noch nicht gegründet.'
 
   return {
 
@@ -30,21 +30,27 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 const useCases = [
 
-  ['Öffnen', 'Erlaubte Apps und Webseiten per Satz öffnen: „Öffne Firefox“, „Öffne die BtMM-Webseite“. Was nicht auf der Allowlist steht, wird blockiert.'],
+  ['1. Den ganzen PC und alle Programme beherrschen', 'Space Ride steuert den kompletten PC und seine Programme per Sprache und redet normal mit dir wie ein Mensch – ein Jarvis über die gewählte KI-API. Es kann nicht nur zuhören, sondern auch sprechen und sich unterhalten: Das zeigt das Symbol auch an – nur die verschiebbare, blinkende Welle, kein Mikrofon-Symbol, eigene Symbolfarbe angelehnt an die Taktwelle-Welle. Bei Unsicherheit stoppt Space Ride und fragt, statt zu raten.'],
 
-  ['System steuern', 'Lautstärke, Fenster und einfache Systemschritte mit klarer Rückfrage. Harmlose Schritte gehen schnell, riskante brauchen ein ausdrückliches Ja.'],
+  ['2. Professionell und kreativ arbeiten', 'Texte, Dokumente, Tabellen, Präsentationen, Bilder, Code, Webseiten, Konzepte und ganze Projekte im Dialog. Der Kreativität sind keine Grenzen gesetzt – der Mensch entscheidet Richtung, Stil und Freigabe, fremde Rechte werden nicht kopiert.'],
 
-  ['Dateien finden', 'In erlaubten Ordnern suchen und Treffer zeigen, ohne etwas zu verschieben oder zu löschen. Der Mensch entscheidet, was geöffnet wird.'],
+  ['3. Recherchieren, KI nutzen, Hintergrund-Agenten', 'Suchen, Quellen vergleichen, zusammenfassen – und eigene Agenten im Hintergrund, für jeden Task einen eigenen Agenten, damit es schnell vorwärtsgeht und der Progress sichtbar bleibt. Jeder Agent nur mit seinem Task, Kostenlimit und Stopp.'],
 
-  ['Text und Formulare vorbereiten', 'Text diktieren, Entwürfe vorbereiten, Formulare ausfüllen lassen – absenden bleibt eine getrennte, bestätigte Aktion.'],
+  ['4. Projekte, Tasks und Path', 'Bereiche für jedes Projekt und jeden Task: Space Ride merkt sich den Path und schließt über kurze Checkpoints wieder an, statt neu zu rechnen. Token- und Kostenminimierung, Skills geladen, Humanizing-Optimierung. Gedächtnis sichtbar, korrigierbar, löschbar.'],
 
-  ['Orientierung und Hilfe', 'Recherchieren, zusammenfassen, erklären: Space Ride findet den Einstieg in ein Thema und zeigt Quellen, statt nur eine Antwort zu behaupten.'],
+  ['5. Das Android-Smartphone steuern', 'Nicht nur PC: Space Ride kann auch ein Smartphone steuern, Apps bedienen und im Alltag helfen. Nur Android, nicht Apple. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
 
-  ['Barrierefreier Alltag und Arbeit', 'Große Schrift, klare Sprache, Pausen, verständliche Fehler. Ein Werkzeug für Menschen, die Maus und Tastatur schwer bedienen können.'],
+  ['6. Flüssig bei schwacher Hardware und schwachem Internet', 'Die Rechenleistung liegt in den KI-Rechenzentren, die Datenschnittstelle ist so gering wie möglich: semantische Bedienelemente statt Dauer-Screenshots, Sprache komprimiert, Ergebnisse kurz.'],
 
-  ['KI-Nutzung', 'Jede KI als Planer: recherchieren, entwerfen, sortieren, Agenten im Hintergrund je Task. Modell frei wählbar, Kosten nur die eigenen.'],
+  ['7. Passwort-Safe mit Smartphone-Freigabe', 'Wie bei Norton, nur strenger: Space Ride bereitet die Anmeldung vor, bestätigt wird über das Smartphone mit Masterpasswort, sicherste Verschlüsselung. Die KI kann den Zugriff selbst nicht bestätigen und sieht nie ein Passwort.'],
 
-  ['Sicherheit und Notaus', '„Stopp“ und „Nein“ schlagen jede Automatik. Passwörter, Käufe, Verträge und endgültiges Löschen macht Space Ride nie allein.'],
+  ['8. Denken fördern, philosophieren, Werte weiterentwickeln', 'Ethisches Handeln fördern, die Würde des Menschen ist unantastbar, eigene Werte hinterfragen, Geist schulen, Ängste und Ekel loslassen. Leitplanke: nicht zu spirituell abheben – „Feet on solid ground“. Scharfe oder gefährliche Trends werden gebremst, nicht befeuert.'],
+
+  ['9. Begleitung und therapeutisches Arbeiten', 'Wie eine Mutter mit ihrem Kind: erziehen, begleiten, therapeutisch arbeiten. Therapie freischaltbar als Medizinprodukt, Kauf mit mittlerer Marge, nach einem Test Abrechnung über die Kasse angedacht. Kooperation und Verbindung mit BtMM-Mittelspur. Nur Fachpersonen dürfen über Space Ride Therapie geben, und nur Ärzte können mit „Weiter behandeln“ Behandlung nutzen und Verbindung zu ihren Klienten erschaffen.'],
+
+  ['10. Eigene KI, eigene Kosten, BtMM-Wert', 'Jede API: Anthropic oder jede andere KI, auch lokale KI, Modell selbst wählbar, jeder zahlt seine eigenen Kosten, geringe Gewinnmarge statt Namensaufschlag. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.'],
+
+  ['11. Feedback, Gremium und Zellen', 'Mit Space Ride reden, Feedback geben, Funktionen fordern, gemeinsam weiterarbeiten. Ein Gremium der Menschheit an sich entscheidet die Weiterentwicklung – alle können teilnehmen oder Blitzlichter geben, Abstimmungen bis zu bestimmten Daten und Uhrzeiten, rassistische oder nicht konstruktive Meinungen werden gesperrt. Menschen in Zellen statt Unternehmen, kleiner Kern, der sich ausbreitet; Politik wird nicht ersetzt, Menschen werden entwickelt, direkte Demokratie als Beispiel. Staatliches Recht plus BtMM-Regeln, Orientierung an UNO-Gesetzen – staatliches Recht wird nie ersetzt.'],
 
 ] as const
 
@@ -53,11 +59,9 @@ const anbieter = [
 
   ['Anthropic (Claude)', 'Eigener API-Key aus der Anthropic Console, eigenes Workspace mit eigenem Ausgabenlimit.', 'https://console.anthropic.com/settings/keys', 'Key in der Anthropic Console erstellen'],
 
-  ['OpenAI', 'Eigener API-Key von der OpenAI-Plattform, eigenes Projekt mit eigenem Limit.', 'https://platform.openai.com/api-keys', 'Key bei OpenAI erstellen'],
+  ['Jede andere API', 'OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird hier nicht angeboten. Andere Anbieter, zum Beispiel OpenRouter, Groq oder ein eigener Endpunkt: Base-URL und Key eintragen, Modell selbst wählen.', 'https://openrouter.ai/keys', 'Beispiel: Key bei OpenRouter erstellen'],
 
-  ['Jede OpenAI-kompatible API', 'Zum Beispiel OpenRouter, Groq oder ein eigener Endpunkt: Base-URL und Key eintragen, Modell selbst wählen.', 'https://openrouter.ai/keys', 'Beispiel: Key bei OpenRouter erstellen'],
-
-  ['Google (Gemini)', 'Über eine OpenAI-kompatible Schnittstelle oder einen eigenen Adapter, mit eigenem Key aus Google AI Studio.', 'https://aistudio.google.com/apikey', 'Key in Google AI Studio erstellen'],
+  ['Google (Gemini)', 'Über eine kompatible Schnittstelle oder einen eigenen Adapter, mit eigenem Key aus Google AI Studio.', 'https://aistudio.google.com/apikey', 'Key in Google AI Studio erstellen'],
 
   ['Lokal (Ollama, LM Studio, llama.cpp)', 'Kein Key, keine API-Kosten, Transkript bleibt auf dem eigenen Rechner. Braucht einen ausreichend starken eigenen Computer.', 'https://ollama.com', 'Ollama herunterladen'],
 
@@ -72,7 +76,7 @@ const faq = [
 
   ['Kann Space Ride schon alles bedienen?', 'Das Ziel ist: alle Programme perfekt bedienen, recherchieren und KI nutzen, mit eigenen Agenten im Hintergrund je Task. Ehrlich zum Stand: Es gibt eine Windows-Testversion. Erlaubte Apps und Webseiten öffnet sie wirklich (Stufe 1), Tippen, Klicken, Screenshot und Lautstärke sind noch Dry-Run mit Rückfrage. Sätze werden zuerst getippt, das Mikrofon kommt als nächster Schritt. Keine Stufe wird übersprungen.'],
 
-  ['Welche KI kann ich verwenden?', 'Jede: Anthropic, OpenAI, jede OpenAI-kompatible API, Google oder ein lokales Modell. Das Modell ist selbst wählbar, auch ein günstiges als Standard und ein stärkeres nur bewusst für schwierige Fälle. Jede KI ist nur Planer – ein teureres Modell bekommt nicht mehr Rechte.'],
+  ['Welche KI kann ich verwenden?', 'Jede außer OpenAI: Anthropic, jede andere API, Google oder ein lokales Modell. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium. Das Modell ist selbst wählbar, auch ein günstiges als Standard und ein stärkeres nur bewusst für schwierige Fälle. Jede KI ist nur Planer – ein teureres Modell bekommt nicht mehr Rechte.'],
 
   ['Wer bezahlt die KI-Kosten?', 'Jede Person nur ihre eigenen, direkt beim gewählten Anbieter, mit eigenem Konto, eigenem API-Key und eigenen Limits. BtMM betreibt keinen Zwischen-Server, sammelt keine Keys und schlägt nichts auf die API-Kosten auf. Lokale Modelle kosten keine API-Gebühren. Ob später ein kleiner Beitrag für Entwicklung und Support erhoben wird, ist eine getrennte Entscheidung – bis dahin gibt es hier nichts zu kaufen, keine Abos und keine Einnahmen.'],
 
@@ -85,6 +89,12 @@ const faq = [
   ['Warum fragt Space Ride so oft nach?', 'Weil Spracherkennung sich verhören kann – „lesen“ und „löschen“ liegen nah beieinander. Eine Bestätigung gilt nur für genau die gezeigte Aktion mit Ziel, Inhalt und Folge. Ändert sich etwas, fragt Space Ride erneut.'],
 
   ['Was passiert bei „Stopp“?', '„Stopp“, „Nein“, Pause und Widerruf schlagen jede Automatik und brechen die laufende Aktion ab. Was schon extern gesendet wurde, kann manchmal nicht zurückgeholt werden – Space Ride zeigt das ehrlich an und beschönigt nichts.'],
+
+  ['Was zeigt die Welle auf dem Bildschirm?', 'Space Ride kann nicht nur zuhören, sondern auch sprechen und sich unterhalten – das zeigt das Symbol auch an: nur die verschiebbare, blinkende Welle, kein Mikrofon-Symbol, in eigener Symbolfarbe angelehnt an die Taktwelle-Welle. Ist die Welle nicht sichtbar aktiv, hört Space Ride nicht zu. Leitplanke dabei: „Feet on solid ground“ – nicht zu spirituell abheben, gefährliche Trends bremsen statt befeuern.'],
+
+  ['Wer entscheidet über neue Funktionen?', 'Ein Gremium der Menschheit an sich, nicht eine Person oder BtMM allein. Alle können teilnehmen oder Blitzlichter geben, abgestimmt wird bis zu bestimmten Daten und Uhrzeiten über eine Funktion oder ein Bauteil, rassistische oder nicht konstruktive Meinungen werden gesperrt. Das Gremium entscheidet die Weiterentwicklung, nicht Therapie: Therapie geben nur Fachpersonen, Ärzte nutzen „Weiter behandeln“ in Kooperation und Verbindung mit BtMM-Mittelspur.'],
+
+  ['Wie steht Space Ride zu Recht und BtMM-Regeln?', 'Orientierung an UNO-Gesetzen und an den Gesetzen, die gelten. Wer in der internen BtMM-Welt lebt, lebt zusätzlich in den Gesetzen seines Wohnsitzes und den Regeln der internen BtMM-Welt. Staatliches Recht kann nicht ersetzt werden – dadurch kann sich staatliches und weltliches Recht wandeln, durch gelebte Praxis statt Zwang.'],
 
   ['Wie spart Space Ride Token und Kosten?', 'Bereiche für jedes Projekt und jeden Task mit gespeichertem Path: Wiederanschluss über einen kurzen Checkpoint statt über den ganzen Verlauf. Regeln und lokale Modelle zuerst, kleines Cloud-Modell nur bei Bedarf, Eskalation nur bei Unsicherheit, hartes Tages- und Monatslimit, Referenzen statt Dateiinhalten, Zwischenspeicher statt neu rechnen.'],
 
@@ -218,7 +228,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
         <div className="ed-wrap">
 
-          <div><b>Jede KI</b><span>Anthropic, OpenAI, jede API oder lokal – Modell selbst wählbar</span></div>
+          <div><b>Jede KI</b><span>Anthropic, jede andere API oder lokal – Modell selbst wählbar. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.</span></div>
 
           <div><b>0 € Aufschlag</b><span>eigene API-Kosten direkt beim Anbieter, BtMM sammelt keine Keys</span></div>
 
@@ -288,7 +298,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
           <span className="ed-label">Use Cases</span>
 
-          <h2>Die Kernbereiche</h2>
+          <h2>Die echten Use Cases</h2>
 
           <div className="ed-cols">
 
@@ -318,7 +328,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
           <p className="ed-hint">
 
-            Die PDF enthält die Kernbereiche, jeder Use Case nur einmal. Die Fassung in allen
+            Die PDF enthält die elf echten Use Cases, jeder nur einmal, Stand 2026-12-19. Die Fassung in allen
 
             11 Sprachen mit anklickbarem Inhaltsverzeichnis gibt es auf Anfrage über den Support
 
