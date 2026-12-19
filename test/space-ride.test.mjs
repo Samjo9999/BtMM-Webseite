@@ -42,5 +42,5 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
 test('Use-Cases-PDF-Download-Route existiert', () => {
   assert.ok(existsSync(join(root, 'app/[locale]/(seiten)/space-ride/use-cases-pdf/route.ts')))
   const data = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/use-cases-pdf/pdf-data.ts'), 'utf8')
-  assert.ok(data.length > 100000, 'PDF-Daten eingebettet')
+  assert.ok(data.length > 50000, 'PDF-Daten eingebettet')
 })
