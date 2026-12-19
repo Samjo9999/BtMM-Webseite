@@ -10,6 +10,8 @@ export const EDITORIAL_MAIN_NAV = [
 ] as const
 
 export const EDITORIAL_TOP_NAV = [
+  { href: '/software', key: 'software' },
+  { href: '/space-ride', key: 'spaceRide' },
   { href: '/app', key: 'app' },
   { href: '/shop', key: 'shop' },
   { href: '/ueber-samjo', key: 'ueberSamjo' },
@@ -24,7 +26,6 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/fuer-dich', key: 'fuerDich' },
   { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/bildung', key: 'bildung' },
-  { href: '/software', key: 'software' },
   { href: '/allkreis', key: 'allkreis' },
   { href: '/mittelspur', key: 'mittelspur' },
   { href: '/taktwelle', key: 'taktwelle' },
@@ -33,7 +34,6 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/zehnfinger-trainer', key: 'zehnfingerTrainer' },
   { href: '/pos', key: 'pos' },
   { href: '/kronenhorn', key: 'kronenhorn' },
-  { href: '/space-ride', key: 'spaceRide' },
   { href: '/space-ride/leitplanken', key: 'spaceRideLeitplanken' },
   { href: '/rechner', key: 'rechner' },
   { href: '/btmm-ki', key: 'btmmKi' },
