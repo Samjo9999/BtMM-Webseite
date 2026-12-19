@@ -42,7 +42,16 @@
     "teststand": "Zona de pruebas",
     "bildung": "Educación",
     "spaceRide": "Space Ride",
-    "spaceRideLeitplanken": "Space Ride límites de protección"
+    "spaceRideLeitplanken": "Space Ride límites de protección",
+    "software": "Software",
+    "allkreis": "Allkreis",
+    "mittelspur": "Mittelspur",
+    "taktwelle": "Taktwelle",
+    "wahrerPreis": "Wahrer Preis",
+    "energiemanager": "Energiemanager",
+    "zehnfingerTrainer": "Zehnfinger-Trainer",
+    "pos": "POS",
+    "kronenhorn": "Kronenhorn"
   },
   "cta": {
     "kennenlernen": "Conocernos",

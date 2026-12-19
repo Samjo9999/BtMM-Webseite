@@ -42,7 +42,16 @@
     "teststand": "منطقة الاختبار",
     "bildung": "التعليم",
     "spaceRide": "Space Ride",
-    "spaceRideLeitplanken": "Space Ride حواجز الحماية"
+    "spaceRideLeitplanken": "Space Ride حواجز الحماية",
+    "software": "Software",
+    "allkreis": "Allkreis",
+    "mittelspur": "Mittelspur",
+    "taktwelle": "Taktwelle",
+    "wahrerPreis": "Wahrer Preis",
+    "energiemanager": "Energiemanager",
+    "zehnfingerTrainer": "Zehnfinger-Trainer",
+    "pos": "POS",
+    "kronenhorn": "Kronenhorn"
   },
   "cta": {
     "kennenlernen": "التعارف",

@@ -42,7 +42,16 @@
     "teststand": "পরীক্ষার এলাকা",
     "bildung": "শিক্ষা",
     "spaceRide": "Space Ride",
-    "spaceRideLeitplanken": "Space Ride সুরক্ষা-সীমা"
+    "spaceRideLeitplanken": "Space Ride সুরক্ষা-সীমা",
+    "software": "Software",
+    "allkreis": "Allkreis",
+    "mittelspur": "Mittelspur",
+    "taktwelle": "Taktwelle",
+    "wahrerPreis": "Wahrer Preis",
+    "energiemanager": "Energiemanager",
+    "zehnfingerTrainer": "Zehnfinger-Trainer",
+    "pos": "POS",
+    "kronenhorn": "Kronenhorn"
   },
   "cta": {
     "kennenlernen": "পরিচয়",
