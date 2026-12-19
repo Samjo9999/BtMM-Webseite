@@ -44,6 +44,12 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'Vertrauen wird verdient',
     'Keine Werbung gilt für ganz BtMM',
     'Leitplanken – alle abgenommenen Runden',
+    '§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis',
+    'Wie bei Pocket bleibt das Gesamte nur Millisekunden',
+    'Cloud ist nur Durchlauf, kein Speicher',
+    'lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar',
+    'Zero Data Retention',
+    'Nichts versprechen,',
   ]) {
     assert.ok(page.includes(marker), marker)
   }

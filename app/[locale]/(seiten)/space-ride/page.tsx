@@ -532,6 +532,58 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             </ol>
 
+            <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
+
+            <p>
+
+              Wie bei Pocket bleibt das Gesamte nur Millisekunden (benötigte Zeit) auf dem
+
+              Server oder der Cloud und wird sofort gelöscht. Trotzdem Gedächtnis.
+
+            </p>
+
+            <p>
+
+              <strong>Cloud ist nur Durchlauf, kein Speicher:</strong> Was Space Ride an einen
+
+              Server oder eine Cloud schicken muss, bleibt dort nur die technisch benötigte
+
+              Zeit – Ziel: Millisekunden – und wird sofort danach gelöscht. Keine Ablage,
+
+              kein Training, kein Profil daraus.
+
+            </p>
+
+            <p>
+
+              <strong>Gedächtnis bleibt trotzdem möglich</strong>, weil es nicht in der Cloud
+
+              liegt: lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar
+
+              und löschbar. Für eine Aufgabe geht nur der jeweils nötige Ausschnitt kurz
+
+              durch die Cloud, nicht das ganze Gedächtnis.
+
+            </p>
+
+            <p>
+
+              <strong>Ehrliche Grenze:</strong> Bei fremden Anbietern (KI-API, ElevenLabs)
+
+              kann Space Ride die Löschung auf deren Servern nicht selbst ausführen.
+
+              Versprochen werden darf „Millisekunden und sofort gelöscht“ deshalb nur, wo
+
+              der Anbieter das vertraglich zusichert (z. B. Zero Data Retention) oder wo
+
+              lokal verarbeitet wird. Sonst muss Space Ride offen sagen, wie lange der
+
+              Anbieter speichert, und eine lokale Alternative anbieten. Nichts versprechen,
+
+              was nicht gehalten werden kann.
+
+            </p>
+
           </div>
 
         </div>
