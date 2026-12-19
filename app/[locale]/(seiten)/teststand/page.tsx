@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { TeststandForm } from '@/components/teststand/TeststandForm'
-import { KOMBINATIONEN, TROCKENWARE, BOCADILLOS, PANEER, WOCHENKISTE_REGELN } from '@/lib/teststand.mjs'
+import { KOMBINATIONEN, TROCKENWARE, BOCADILLOS, PANEER, WOCHENKISTE_REGELN, JAHRESKREIS_ABO } from '@/lib/teststand.mjs'
 
 // Teststand der Standbein-Kombinationen. Papier-und-Tinte wie der Rest der
 // Seite. Bewusst nur Deutsch (wie andere Fachseiten); andere Sprachen
@@ -78,6 +78,18 @@ export default function Page({ params: { locale } }: P) {
             </div>
           ))}
         </div>
+
+        <h2 id="jahreskreis-abo">Jahreskreis-Abo</h2>
+        <p>
+          <strong>25 € im Monat.</strong> Dafür <strong>27,50 € Guthaben</strong> für Sauna,
+          Retreats und den gemeinsamen Einkauf. Das trägt sich, weil wir im Großhandel
+          günstiger einkaufen. Zwölf Monate, danach monatlich kündbar.{' '}
+          {JAHRESKREIS_ABO.startBedingung}
+        </p>
+        <p className="ed-note">
+          Ehrlich gesagt: Das ist noch kein Angebot und kein Verkauf. Du kannst hier nur
+          unverbindlich Interesse zeigen – keine Bestellung, keine Anzahlung, keine Zahlung.
+        </p>
 
         <h2 id="interesse">Interesse zeigen (unverbindlich)</h2>
         <p>
