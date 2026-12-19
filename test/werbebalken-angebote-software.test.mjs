@@ -1,0 +1,38 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { join } from 'node:path'
+
+const root = join(import.meta.dirname, '..')
+const header = readFileSync(join(root, 'components/editorial/EditorialHeader.tsx'), 'utf8')
+const angebote = readFileSync(join(root, 'app/[locale]/(seiten)/angebote/page.tsx'), 'utf8')
+const start = readFileSync(join(root, 'components/editorial/SoftwareStart.tsx'), 'utf8')
+
+test('Werbebalken zeigt Softwarelösungen mit Slogan und Link', () => {
+  assert.match(header, /ed-top/)
+  assert.match(header, /topBar\.software/)
+  assert.match(header, /href=\{l\('\/software'\)\}/)
+  for (const loc of ['de','en','es','fr','pt','ru','zh','ja','hi','bn','ar']) {
+    const j = JSON.parse(readFileSync(join(root, `messages/${loc}/editorial.json`), 'utf8'))
+    assert.ok(j.topBar.software.includes('Space Ride'), loc)
+    assert.ok(j.topBar.software.includes('Allkreis'), loc)
+    assert.ok(j.topBar.software.includes('Kronenhorn'), loc)
+    assert.ok(j.topBar.status.length > 10, loc)
+  }
+  const de = JSON.parse(readFileSync(join(root, 'messages/de/editorial.json'), 'utf8'))
+  assert.match(de.topBar.software, /Softwarelösungen/)
+  assert.match(de.topBar.software, /Wirtschaften auf Augenhöhe/)
+  assert.match(de.topBar.software, /Start in Freiburg, Ziel weltweit/)
+})
+
+test('Angebote haben Software-Button und alle Softwarelösungen', () => {
+  assert.match(angebote, /SoftwareStart/)
+  assert.match(angebote, /angebote#software/)
+  assert.match(angebote, /\/software/)
+  assert.match(angebote, /Softwarelösungen ansehen/)
+  for (const name of ['Space Ride','Allkreis','Mittelspur','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
+    assert.ok(start.includes(name), name)
+  }
+  assert.match(start, /Wirtschaften auf Augenhöhe/)
+  assert.doesNotMatch(start, /Universe App/)
+})

@@ -8,6 +8,7 @@ import { AngeboteAccordion } from '@/components/AngeboteAccordion'
 import { BtmmShopKarte } from '@/components/BtmmShopKarte'
 import { ZehnfingerTrainerKarte } from '@/components/ZehnfingerTrainerKarte'
 import { HERO } from '@/lib/heroBilder'
+import { SoftwareStart } from '@/components/editorial/SoftwareStart'
 
 export const dynamic = 'force-dynamic'
 
@@ -17,6 +18,20 @@ export async function generateMetadata(): Promise<Metadata> {
     title: t('meta.title'),
     description: t('meta.description'),
   }
+}
+
+const SOFTWARE_BUTTON: Record<string, string> = {
+  de: 'Softwarelösungen ansehen',
+  en: 'View software solutions',
+  es: 'Ver soluciones de software',
+  fr: 'Voir les solutions logicielles',
+  pt: 'Ver soluções de software',
+  ru: 'Смотреть программные решения',
+  zh: '查看软件方案',
+  ja: 'ソフトウェアソリューションを見る',
+  hi: 'सॉफ़्टवेयर समाधान देखें',
+  bn: 'সফটওয়্যার সমাধান দেখুন',
+  ar: 'عرض حلول البرمجيات',
 }
 
 export default async function AngebotePage() {
@@ -65,9 +80,43 @@ export default async function AngebotePage() {
             }}>
               {t('hero.untertitel')}
             </p>
+            <p style={{ marginTop: '1.5rem' }}>
+              <Link
+                href={`/${locale}/angebote#software`}
+                style={{
+                  display: 'inline-block',
+                  background: '#2b1630',
+                  color: '#ffffff',
+                  padding: '0.8rem 1.4rem',
+                  borderRadius: 999,
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                }}
+              >
+                {SOFTWARE_BUTTON[locale] ?? SOFTWARE_BUTTON.en}
+              </Link>{' '}
+              <Link
+                href={`/${locale}/software`}
+                style={{
+                  display: 'inline-block',
+                  background: 'transparent',
+                  color: 'var(--btb-creme)',
+                  border: '2px solid var(--btb-creme)',
+                  padding: '0.8rem 1.4rem',
+                  borderRadius: 999,
+                  fontWeight: 700,
+                  textDecoration: 'none',
+                }}
+              >
+                Software
+              </Link>
+            </p>
           </SectionReveal>
         </div>
       </section>
+
+      {/* Alle Softwarelösungen als eigener Bereich in den Angeboten */}
+      <SoftwareStart locale={locale} />
 
       {/* Angebote */}
       <section className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
