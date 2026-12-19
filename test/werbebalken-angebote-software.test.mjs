@@ -7,6 +7,8 @@ const root = join(import.meta.dirname, '..')
 const header = readFileSync(join(root, 'components/editorial/EditorialHeader.tsx'), 'utf8')
 const angebote = readFileSync(join(root, 'app/[locale]/(seiten)/angebote/page.tsx'), 'utf8')
 const start = readFileSync(join(root, 'components/editorial/SoftwareStart.tsx'), 'utf8')
+const accordion = readFileSync(join(root, 'components/AngeboteAccordion.tsx'), 'utf8')
+const nav = readFileSync(join(root, 'lib/editorial-nav.ts'), 'utf8')
 
 test('Werbebalken zeigt Softwarelösungen mit Slogan und Link', () => {
   assert.match(header, /ed-top/)
@@ -26,13 +28,15 @@ test('Werbebalken zeigt Softwarelösungen mit Slogan und Link', () => {
 })
 
 test('Angebote haben Software-Button und alle Softwarelösungen', () => {
-  assert.match(angebote, /SoftwareStart/)
+  assert.match(angebote, /AngeboteAccordion locale=\{locale\}/)
+  assert.match(accordion, /softwareAngebote/)
   assert.match(angebote, /angebote#software/)
   assert.match(angebote, /\/software/)
   assert.match(angebote, /Softwarelösungen ansehen/)
   for (const name of ['Space Ride','Allkreis','Mittelspur','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
-    assert.ok(start.includes(name), name)
+    assert.ok(accordion.includes(name), name)
   }
-  assert.match(start, /Wirtschaften auf Augenhöhe/)
-  assert.doesNotMatch(start, /Universe App/)
+  assert.match(angebote, /Wirtschaften auf Augenhöhe/)
+  assert.doesNotMatch(accordion, /Universe App/)
+  assert.match(nav, /EDITORIAL_TOP_NAV = \[\s*\{ href: '\/angebote', key: 'angebote' \}/)
 })

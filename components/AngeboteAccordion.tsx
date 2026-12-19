@@ -36,6 +36,7 @@ interface Angebot {
   hasPromotion: boolean
   extern?: boolean
   hinweis?: string
+  bewertungen?: boolean
 }
 
 const BASE_COMPANY_ID = '396ad7a6-e4d1-4c7d-abc1-ef9f2c4c2da9'
@@ -61,6 +62,34 @@ const FESTE_ANGEBOTE: Angebot[] = [
     extern: true,
   },
 ]
+
+// Alle Softwarelösungen stehen in derselben Akkordeon-Liste wie die übrigen Angebote.
+function softwareAngebote(locale: string): Angebot[] {
+  const eintraege: Array<[string, string, string, string, string[]]> = [
+    ['space-ride', 'Space Ride', '/space-ride', 'Computer und Android per Sprache steuern – mit Leitplanken, Stimmenkatalog und Testhören.', ['Eigene Webseite mit Leitplanken-Tab', 'Windows-Testversion, Android-APK folgt', 'Support-Modul in jedem Softwareprodukt']],
+    ['allkreis', 'Allkreis', '/allkreis', 'Gemeinschaft, Bildung, Zeit und Entscheidungen in einer App.', ['Einladungscode bleibt', 'Login über den Button auf der Startseite', 'Nur von Mitgliedern getestet']],
+    ['mittelspur', 'Mittelspur', '/mittelspur', 'Tagebuch für Stimmung, Körper, Schlaf, Ziele und Phasen mit eigener Symbolbibliothek.', ['Testprodukt, keine Heilversprechen', 'Eigene Webseite und Test-APK', 'Support-Modul']],
+    ['taktwelle', 'Taktwelle', '/taktwelle', 'Rhythmus, Takt und Bewegung als Web- und Android-Lösung.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul']],
+    ['wahrer-preis', 'Wahrer Preis', '/wahrer-preis', 'Zeigt ehrlich, was ein Produkt wirklich kostet.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul']],
+    ['energiemanager', 'Energiemanager', '/energiemanager', 'Strom verstehen, Zeitfenster sehen und Kosten senken.', ['Wetter, Preise, Verbraucher, Speicher und Shelly-Anbindung', 'Empfehlungen mit Bestätigung und Notaus', 'Support-Modul']],
+    ['zehnfinger-trainer', 'Zehnfinger-Trainer', '/zehnfinger-trainer', 'Zehnfinger-Schreiben lernen am PC.', ['PC-Programm, keine App', 'Download über die Webseite', 'Support-Modul']],
+    ['pos', 'POS', '/pos', 'Kasse für die Standbeine.', ['Bis Rollen und Zugriffsrechte geschlossen sind nur intern', 'Kein öffentlicher Download', 'Support-Modul']],
+    ['kronenhorn', 'Kronenhorn', '/kronenhorn', 'Das Spiel mit Karte, Burg, Türmen und Reitern.', ['Eigene Webseite mit Ingame-Bildern', 'Launcher-Test-APK, native Spiel-APK folgt', 'Support-Modul']],
+  ]
+  return eintraege.map(([id, titel, href, beschreibung, details]) => ({
+    id: `software-${id}`,
+    titel,
+    beschreibung,
+    details,
+    ort: id === 'zehnfinger-trainer' ? 'PC' : 'Online',
+    kategorie: 'Software',
+    preis: 'Testphase – kein Verkauf vor Klärung',
+    link: `/${locale}${href}`,
+    verfuegbar: false,
+    hasPromotion: false,
+    bewertungen: false,
+  }))
+}
 
 function servicesToAngebote(services: ServiceData[], vatEnabled: boolean, vatRate: number): Angebot[] {
   // Group services by category + location
@@ -104,6 +133,7 @@ function servicesToAngebote(services: ServiceData[], vatEnabled: boolean, vatRat
       kategorie: category,
       preis: minPrice ? formatPrice(minPrice, vatEnabled, vatRate, true) : 'Preis auf Anfrage',
       link: '/koerperarbeit',
+      bewertungen: true,
       verfuegbar: true,
       hasPromotion,
     }
@@ -128,10 +158,11 @@ function formatPrice(base: number, vatEnabled: boolean, vatRate: number, isRange
 
 interface AngeboteAccordionProps {
   domain?: string; // 'b-t-m-m.com' (default)
+  locale?: string
   children?: React.ReactNode; // weitere Angebotskarten, erscheinen unter der Liste
 }
 
-export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: AngeboteAccordionProps = {}) {
+export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', children }: AngeboteAccordionProps = {}) {
   const [openId, setOpenId] = useState<string | null>('back-to-balance')
   const [apiAngebote, setApiAngebote] = useState<Angebot[]>([])
   const [suche, setSuche] = useState('')
@@ -163,7 +194,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: Angebote
       })
   }, [domain])
 
-  const alle = [...FESTE_ANGEBOTE, ...apiAngebote]
+  const alle = [...FESTE_ANGEBOTE, ...softwareAngebote(locale), ...apiAngebote]
   const kategorien = Array.from(new Set(alle.map(a => a.kategorie).filter(Boolean))).sort()
   const orte = Array.from(new Set(alle.map(a => a.ort).filter(Boolean))).sort()
   const term = suche.trim().toLowerCase()
@@ -234,6 +265,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: Angebote
           >
             {/* Header — always visible */}
             <button
+              aria-expanded={isOpen}
               onClick={() => setOpenId(isOpen ? null : angebot.id)}
               style={{
                 width: '100%',
@@ -382,7 +414,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', children }: Angebote
                   <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--btb-blau)' }}>
                     <Euro size={16} /> {angebot.preis}
                   </span>
-                  {!angebot.extern && <Link
+                  {!angebot.extern && angebot.bewertungen && <Link
                     href={`${angebot.link}/bewertungen`}
                     style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--btb-oliv)', fontSize: '0.9rem', fontWeight: 600, textDecoration: 'none' }}
                     onClick={(e) => e.stopPropagation()}
