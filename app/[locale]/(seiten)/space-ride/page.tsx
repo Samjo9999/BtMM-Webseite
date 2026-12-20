@@ -518,11 +518,11 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <p>
 
-              Alle folgenden Leitplanken wurden am 19.12.2026 ausdrücklich abgenommen. Sie gelten
+              Alle folgenden Leitplanken wurden am 19.12.2026 ausdrücklich abgenommen.
 
-              für Space Ride und überschneiden sich mit den BtMM-Werten und
+              Hinweis: Die Leitplanken für Space Ride überschneiden sich mit den BtMM-Werten und BtMM-Richtlinien und intern mit der Allkreis App. Wo mehrere Regeln gelten, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.
 
-              BtMM-Richtlinien sowie intern mit der BtMM Universe App. Alle 351 einzelnen
+              Alle 351 einzelnen
 
               abgenommenen Leitplanken stehen im eigenen <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>. Schaden
 
