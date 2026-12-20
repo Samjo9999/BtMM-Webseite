@@ -1529,7 +1529,7 @@ export const leitplanken231: LeitplankenKategorie[] = [
     ]
   },
   {
-    "kategorie": "BtMM-interne Governance und Überschneidung mit Allkreis/Universe App",
+    "kategorie": "BtMM-interne Governance und Überschneidung mit der Allkreis App",
     "punkte": [
       {
         "nr": 228,
@@ -1547,7 +1547,7 @@ export const leitplanken231: LeitplankenKategorie[] = [
         "nr": 230,
         "original": 357,
         "titel": "Keine Doppelprofile ohne Wissen",
-        "text": "Überschneidungen zwischen Space Ride, Allkreis und Universe App dem Nutzer anzeigen und Zusammenführung nur nach ausdrücklichem Ja durchführen."
+        "text": "Überschneidungen zwischen Space Ride und der Allkreis App dem Nutzer anzeigen und Zusammenführung nur nach ausdrücklichem Ja durchführen."
       },
       {
         "nr": 231,
@@ -2379,7 +2379,7 @@ export const leitplanken120: LeitplankenKategorie[] = [
     ]
   },
   {
-    "kategorie": "BtMM-interne Governance und Überschneidung mit Allkreis/Universe App",
+    "kategorie": "BtMM-interne Governance und Überschneidung mit der Allkreis App",
     "punkte": [
       {
         "nr": 115,
@@ -2409,7 +2409,7 @@ export const leitplanken120: LeitplankenKategorie[] = [
         "nr": 119,
         "original": 356,
         "titel": "Zweckbindung zwischen Apps",
-        "text": "Daten aus Allkreis oder Universe App nur für den ausdrücklich zugestimmten Zweck in Space Ride verwenden, nicht für Profile oder Werbung."
+        "text": "Daten aus der Allkreis App nur für den ausdrücklich zugestimmten Zweck in Space Ride verwenden, nicht für Profile oder Werbung."
       },
       {
         "nr": 120,

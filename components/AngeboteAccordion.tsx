@@ -43,6 +43,7 @@ interface Angebot {
   unterkategorie?: string
   ortPfad: string[]
   status?: string
+  neu?: boolean // als neu markiert, erscheint im Werbebalken als neues Angebot
 }
 
 const BASE_COMPANY_ID = '396ad7a6-e4d1-4c7d-abc1-ef9f2c4c2da9'
@@ -109,6 +110,7 @@ function geplanteAngebote(locale: string): Angebot[] {
 }
 
 // Alle Softwarelösungen stehen in derselben Akkordeon-Liste wie die übrigen Angebote.
+// Software ist eigene Art-Spalte im Kategorienbaum und als neues Angebot markiert.
 function softwareAngebote(locale: string): Angebot[] {
   const eintraege: Array<[string, string, string, string, string[], string, string, string]> = [
     // id, titel, href, beschreibung, details, lebensbereich, unterkategorie, status
@@ -129,6 +131,7 @@ function softwareAngebote(locale: string): Angebot[] {
     details,
     ort: id === 'zehnfinger-trainer' ? 'PC' : 'Online',
     kategorie: 'Software',
+    neu: true,
     preis: 'Testphase – kein Verkauf vor Klärung',
     link: `/${locale}${href}`,
     verfuegbar: false,
@@ -384,6 +387,11 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                   {angebot.status && (
                     <span style={{ fontSize: '0.75rem', color: 'var(--btb-blau)', fontWeight: 600 }}>
                       {angebot.status}
+                    </span>
+                  )}
+                  {angebot.neu && (
+                    <span style={{ fontSize: '0.65rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.08em', color: 'white', background: 'var(--btmm-dunkel)', padding: '0.15rem 0.5rem', borderRadius: 4 }}>
+                      Neu
                     </span>
                   )}
                   {angebot.verfuegbar && (

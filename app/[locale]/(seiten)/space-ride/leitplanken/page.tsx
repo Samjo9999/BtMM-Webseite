@@ -108,7 +108,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               <strong>Hinweis:</strong> Die Leitplanken für Space Ride überschneiden sich
 
-              mit den BtMM-Werten und BtMM-Richtlinien und intern mit der BtMM Universe App.
+              mit den BtMM-Werten und BtMM-Richtlinien und intern mit der Allkreis App.
 
               Wo mehrere Regeln gelten, gilt die strengere Fassung. Staatliches Recht wird
 
@@ -360,7 +360,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               überschneiden sich mit den BtMM-Werten und BtMM-Richtlinien. Sie gelten
 
-              für Space Ride und intern auch für die BtMM Universe App. Mensch vor
+              für Space Ride und intern auch für die Allkreis App. Mensch vor
 
               Gewinn, Würde ist nicht verhandelbar, keine Werbung für ganz BtMM,
 

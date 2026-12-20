@@ -86,9 +86,12 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
     <>
       <div className="ed-top">
         <span>{te('topBar.status')}</span>
+        {/* Werbebalken: nur neue Angebote sichtbar machen (Samjo, 20.12.2026),
+            nicht die vollständige Software-Liste. Neue Angebote sind in der
+            Angebote-Liste als „Neu“ markiert. */}
         <Link
-          href={l('/software')}
-          aria-current={isCurrent(pathname, '/software') ? 'page' : undefined}
+          href={l('/angebote')}
+          aria-current={isCurrent(pathname, '/angebote') ? 'page' : undefined}
           style={{ fontWeight: 700, textDecoration: 'underline', textUnderlineOffset: 3 }}
         >
           {te('topBar.software')}
