@@ -37,6 +37,12 @@ interface Angebot {
   extern?: boolean
   hinweis?: string
   bewertungen?: boolean
+  // Kategorienbaum: Art -> Lebensbereich -> Angebot (nur Gefülltes wird gezeigt)
+  art: string
+  lebensbereich: string
+  unterkategorie?: string
+  ortPfad: string[]
+  status?: string
 }
 
 const BASE_COMPANY_ID = '396ad7a6-e4d1-4c7d-abc1-ef9f2c4c2da9'
@@ -60,23 +66,63 @@ const FESTE_ANGEBOTE: Angebot[] = [
     verfuegbar: true,
     hasPromotion: false,
     extern: true,
+    art: 'Dienstleistung',
+    lebensbereich: 'Körper & Gesundheit',
+    unterkategorie: 'Körperarbeit',
+    ortPfad: ['Deutschland', 'Baden-Württemberg', 'Freiburg'],
   },
 ]
 
+// Weitere Standbeine aus dem Kategorienbaum – ehrlich als In Vorbereitung,
+// kein Verkauf vor der Jobcenter-Klärung.
+function geplanteAngebote(locale: string): Angebot[] {
+  const eintraege: Array<[string, string, string, string, string, string[], string, string]> = [
+    // id, titel, art, lebensbereich, unterkategorie, ortPfad, beschreibung, link
+    ['tshirt-shop', 'T-Shirt-Shop', 'Produkt', 'Gemeinschaft & Alltag', 'Kleidung', ['Online'], 'Print-on-Demand-T-Shirts mit BtMM-Motiven.', `/${locale}/shop`],
+    ['unverpackt', 'Unverpackt / Gerichtskisten', 'Produkt', 'Essen & Versorgung', 'Unverpackt', ['Deutschland', 'Baden-Württemberg', 'Freiburg'], 'Unverpackt einkaufen und Gerichtskisten in der richtigen Menge.', `/${locale}/mitmachen`],
+    ['bocadillos', 'Bocadillos', 'Dienstleistung', 'Essen & Versorgung', 'Imbiss & Küche', ['Deutschland', 'Baden-Württemberg', 'Freiburg'], 'Frisch belegte Brote als Imbiss-Standbein.', `/${locale}/mitmachen`],
+    ['saunawagen', 'Saunawagen', 'Verleih & Teilen', 'Wohnen & Energie', 'Sauna & Wärme', ['Deutschland', 'Baden-Württemberg', 'Freiburg'], 'Saunawagen zum Ausleihen und Teilen.', `/${locale}/mitmachen`],
+    ['bildung', 'Bildung / Lernplattform', 'Veranstaltung & Kurs', 'Lernen & Kultur', 'Schule & Ausbildung', ['Online'], 'Lernen in Allkreis: Schule, Ausbildung, Studium und Berufe.', `/${locale}/bildung`],
+    ['werkstatt', 'Werkstatt / Handwerk', 'Dienstleistung', 'Wohnen & Energie', 'Reparatur & Handwerk', ['Deutschland', 'Baden-Württemberg', 'Freiburg'], 'Reparieren und Handwerk in der Gemeinschaft.', `/${locale}/mitmachen`],
+    ['saatgut', 'Saatgut / Landwirtschaft', 'Produkt', 'Natur & Landwirtschaft', 'Saatgut & Pflanzen', ['Deutschland', 'Baden-Württemberg', 'Freiburg'], 'Bio-Saatgut sowie altes, robustes und vielfältiges Saatgut wird bevorzugt.', `/${locale}/mitmachen`],
+    ['mitglied', 'Mitglied werden / Zellen', 'Gemeinschaft & Mitgliedschaft', 'Gemeinschaft & Alltag', 'Mitgliedschaft', ['Online'], 'Mitglied werden und in Zellen gemeinsam wirtschaften.', `/${locale}/mitmachen`],
+    ['zeittausch', 'Zeittausch', 'Gemeinschaft & Mitgliedschaft', 'Gemeinschaft & Alltag', 'Zeittausch', ['Online'], 'Zeit tauschen: Jede Stunde ist gleich viel wert. Ab 18 Jahren.', `/${locale}/mitmachen`],
+  ]
+  return eintraege.map(([id, titel, art, lebensbereich, unterkategorie, ortPfad, beschreibung, link]) => ({
+    id: `geplant-${id}`,
+    titel,
+    beschreibung,
+    details: ['In Vorbereitung', 'Kein Verkauf vor der Jobcenter-Klärung'],
+    ort: ortPfad[ortPfad.length - 1],
+    kategorie: unterkategorie,
+    preis: 'In Vorbereitung',
+    link,
+    verfuegbar: false,
+    hasPromotion: false,
+    bewertungen: false,
+    art,
+    lebensbereich,
+    unterkategorie,
+    ortPfad,
+    status: 'In Vorbereitung',
+  }))
+}
+
 // Alle Softwarelösungen stehen in derselben Akkordeon-Liste wie die übrigen Angebote.
 function softwareAngebote(locale: string): Angebot[] {
-  const eintraege: Array<[string, string, string, string, string[]]> = [
-    ['space-ride', 'Space Ride', '/space-ride', 'Computer und Android per Sprache steuern – mit Leitplanken, Stimmenkatalog und Testhören.', ['Eigene Webseite mit Leitplanken-Tab', 'Windows-Testversion, Android-APK folgt', 'Support-Modul in jedem Softwareprodukt']],
-    ['allkreis', 'Allkreis', '/allkreis', 'Gemeinschaft, Bildung, Zeit und Entscheidungen in einer App.', ['Einladungscode bleibt', 'Login über den Button auf der Startseite', 'Nur von Mitgliedern getestet']],
-    ['mittelspur', 'Mittelspur', '/mittelspur', 'Tagebuch für Stimmung, Körper, Schlaf, Ziele und Phasen mit eigener Symbolbibliothek.', ['Testprodukt, keine Heilversprechen', 'Eigene Webseite und Test-APK', 'Support-Modul']],
-    ['taktwelle', 'Taktwelle', '/taktwelle', 'Rhythmus, Takt und Bewegung als Web- und Android-Lösung.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul']],
-    ['wahrer-preis', 'Wahrer Preis', '/wahrer-preis', 'Zeigt ehrlich, was ein Produkt wirklich kostet.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul']],
-    ['energiemanager', 'Energiemanager', '/energiemanager', 'Strom verstehen, Zeitfenster sehen und Kosten senken.', ['Wetter, Preise, Verbraucher, Speicher und Shelly-Anbindung', 'Empfehlungen mit Bestätigung und Notaus', 'Support-Modul']],
-    ['zehnfinger-trainer', 'Zehnfinger-Trainer', '/zehnfinger-trainer', 'Zehnfinger-Schreiben lernen am PC.', ['PC-Programm, keine App', 'Download über die Webseite', 'Support-Modul']],
-    ['pos', 'POS', '/pos', 'Kasse für die Standbeine.', ['Bis Rollen und Zugriffsrechte geschlossen sind nur intern', 'Kein öffentlicher Download', 'Support-Modul']],
-    ['kronenhorn', 'Kronenhorn', '/kronenhorn', 'Das Spiel mit Karte, Burg, Türmen und Reitern.', ['Eigene Webseite mit Ingame-Bildern', 'Launcher-Test-APK, native Spiel-APK folgt', 'Support-Modul']],
+  const eintraege: Array<[string, string, string, string, string[], string, string, string]> = [
+    // id, titel, href, beschreibung, details, lebensbereich, unterkategorie, status
+    ['space-ride', 'Space Ride', '/space-ride', 'Computer und Android per Sprache steuern – mit Leitplanken, Stimmenkatalog und Testhören.', ['Eigene Webseite mit Leitplanken-Tab', 'Windows-Testversion, Android-APK folgt', 'Support-Modul in jedem Softwareprodukt'], 'Arbeit & Wirtschaft', 'Computer & Steuerung', 'Testversion'],
+    ['allkreis', 'Allkreis', '/allkreis', 'Gemeinschaft, Bildung, Zeit und Entscheidungen in einer App.', ['Einladungscode bleibt', 'Login über den Button auf der Startseite', 'Nur von Mitgliedern getestet'], 'Gemeinschaft & Alltag', 'Mitgliedschaft', 'Für Mitglieder'],
+    ['mittelspur', 'Mittelspur', '/mittelspur', 'Tagebuch für Stimmung, Körper, Schlaf, Ziele und Phasen mit eigener Symbolbibliothek.', ['Testprodukt, keine Heilversprechen', 'Eigene Webseite und Test-APK', 'Support-Modul'], 'Körper & Gesundheit', 'Begleitung & Beratung', 'Testversion'],
+    ['taktwelle', 'Taktwelle', '/taktwelle', 'Rhythmus, Takt und Bewegung als Web- und Android-Lösung.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul'], 'Körper & Gesundheit', 'Bewegung & Rhythmus', 'Testversion'],
+    ['wahrer-preis', 'Wahrer Preis', '/wahrer-preis', 'Zeigt ehrlich, was ein Produkt wirklich kostet.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul'], 'Essen & Versorgung', 'Einkauf & Preise', 'Testversion'],
+    ['energiemanager', 'Energiemanager', '/energiemanager', 'Strom verstehen, Zeitfenster sehen und Kosten senken.', ['Wetter, Preise, Verbraucher, Speicher und Shelly-Anbindung', 'Empfehlungen mit Bestätigung und Notaus', 'Support-Modul'], 'Wohnen & Energie', 'Energie', 'Testversion'],
+    ['zehnfinger-trainer', 'Zehnfinger-Trainer', '/zehnfinger-trainer', 'Zehnfinger-Schreiben lernen am PC.', ['PC-Programm, keine App', 'Download über die Webseite', 'Support-Modul'], 'Lernen & Kultur', 'Schreiben & Sprachen', 'Testversion'],
+    ['pos', 'POS', '/pos', 'Kasse für die Standbeine.', ['Bis Rollen und Zugriffsrechte geschlossen sind nur intern', 'Kein öffentlicher Download', 'Support-Modul'], 'Arbeit & Wirtschaft', 'Kasse & Verkauf', 'Intern'],
+    ['kronenhorn', 'Kronenhorn', '/kronenhorn', 'Das Spiel mit Karte, Burg, Türmen und Reitern.', ['Eigene Webseite mit Ingame-Bildern', 'Launcher-Test-APK, native Spiel-APK folgt', 'Support-Modul'], 'Lernen & Kultur', 'Spiel', 'Testversion'],
   ]
-  return eintraege.map(([id, titel, href, beschreibung, details]) => ({
+  return eintraege.map(([id, titel, href, beschreibung, details, lebensbereich, unterkategorie, status]) => ({
     id: `software-${id}`,
     titel,
     beschreibung,
@@ -88,6 +134,11 @@ function softwareAngebote(locale: string): Angebot[] {
     verfuegbar: false,
     hasPromotion: false,
     bewertungen: false,
+    art: 'Software',
+    lebensbereich,
+    unterkategorie,
+    ortPfad: [id === 'zehnfinger-trainer' ? 'PC-Programm' : 'Online'],
+    status,
   }))
 }
 
@@ -136,6 +187,10 @@ function servicesToAngebote(services: ServiceData[], vatEnabled: boolean, vatRat
       bewertungen: true,
       verfuegbar: true,
       hasPromotion,
+      art: 'Dienstleistung',
+      lebensbereich: 'Körper & Gesundheit',
+      unterkategorie: category,
+      ortPfad: location === 'Freiburg' ? ['Deutschland', 'Baden-Württemberg', 'Freiburg'] : [location].filter(Boolean),
     }
   })
 }
@@ -166,7 +221,8 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
   const [openId, setOpenId] = useState<string | null>('back-to-balance')
   const [apiAngebote, setApiAngebote] = useState<Angebot[]>([])
   const [suche, setSuche] = useState('')
-  const [kategorie, setKategorie] = useState('')
+  const [art, setArt] = useState('')
+  const [lebensbereich, setLebensbereich] = useState('')
   const [ort, setOrt] = useState('')
   const [vatEnabled, setVatEnabled] = useState(false)
   const [vatRate, setVatRate] = useState(19)
@@ -194,15 +250,27 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
       })
   }, [domain])
 
-  const alle = [...FESTE_ANGEBOTE, ...softwareAngebote(locale), ...apiAngebote]
-  const kategorien = Array.from(new Set(alle.map(a => a.kategorie).filter(Boolean))).sort()
-  const orte = Array.from(new Set(alle.map(a => a.ort).filter(Boolean))).sort()
+  const alle = [...FESTE_ANGEBOTE, ...softwareAngebote(locale), ...geplanteAngebote(locale), ...apiAngebote]
+  // Kategorienbaum: Art -> Lebensbereich -> Angebot, alphabetisch.
+  // Nur gefüllte Sortierung wird angezeigt – leere Arten/Bereiche erscheinen gar nicht.
+  const ART_REIHENFOLGE = ['Dienstleistung', 'Software', 'Produkt', 'Veranstaltung & Kurs', 'Verleih & Teilen', 'Gemeinschaft & Mitgliedschaft']
+  const BEREICH_REIHENFOLGE = ['Körper & Gesundheit', 'Essen & Versorgung', 'Wohnen & Energie', 'Mobilität & Reisen', 'Arbeit & Wirtschaft', 'Lernen & Kultur', 'Natur & Landwirtschaft', 'Gemeinschaft & Alltag']
+  const arten = ART_REIHENFOLGE
+    .map(name => ({ name, anzahl: alle.filter(a => a.art === name).length }))
+    .filter(x => x.anzahl > 0)
+  const bereiche = BEREICH_REIHENFOLGE
+    .map(name => ({ name, anzahl: alle.filter(a => (!art || a.art === art) && a.lebensbereich === name).length }))
+    .filter(x => x.anzahl > 0)
+  const orte = Array.from(new Set(alle.flatMap(a => a.ortPfad))).sort()
   const term = suche.trim().toLowerCase()
-  const angebote = alle.filter(a =>
-    (!kategorie || a.kategorie === kategorie) &&
-    (!ort || a.ort === ort) &&
-    (!term || [a.titel, a.beschreibung, a.ort, a.kategorie, ...a.details].some(x => x.toLowerCase().includes(term)))
-  )
+  const angebote = alle
+    .filter(a =>
+      (!art || a.art === art) &&
+      (!lebensbereich || a.lebensbereich === lebensbereich) &&
+      (!ort || a.ortPfad.includes(ort)) &&
+      (!term || [a.titel, a.beschreibung, a.ort, a.kategorie, a.art, a.lebensbereich, a.unterkategorie ?? '', ...a.ortPfad, ...a.details].some(x => x.toLowerCase().includes(term)))
+    )
+    .sort((a, b) => a.titel.localeCompare(b.titel, 'de'))
   const feldStil: React.CSSProperties = {
     padding: '0.7rem 0.9rem',
     borderRadius: 10,
@@ -215,7 +283,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-      {/* Suche und Filter */}
+      {/* Kategorienbaum: Was suchst du? (Art) -> Wofür? (Lebensbereich) -> Angebot */}
       <div role="search" style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
         <label style={{ position: 'relative', flex: '1 1 240px' }}>
           <span className="sr-only">Angebote durchsuchen</span>
@@ -228,14 +296,32 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
             style={{ ...feldStil, width: '100%', paddingLeft: '2.4rem' }}
           />
         </label>
-        <select aria-label="Nach Kategorie filtern" value={kategorie} onChange={e => setKategorie(e.target.value)} style={{ ...feldStil, flex: '0 1 180px' }}>
-          <option value="">Alle Kategorien</option>
-          {kategorien.map(k => <option key={k} value={k}>{k}</option>)}
-        </select>
-        <select aria-label="Nach Ort filtern" value={ort} onChange={e => setOrt(e.target.value)} style={{ ...feldStil, flex: '0 1 160px' }}>
+        <select aria-label="Nach Ort filtern" value={ort} onChange={e => setOrt(e.target.value)} style={{ ...feldStil, flex: '0 1 180px' }}>
           <option value="">Alle Orte</option>
           {orte.map(o => <option key={o} value={o}>{o}</option>)}
         </select>
+      </div>
+      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--btb-dunkel)' }}>Was suchst du?</p>
+      <div role="group" aria-label="Art auswählen" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+        <button onClick={() => { setArt(''); setLebensbereich('') }} aria-pressed={art === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === '' ? 700 : 400, background: art === '' ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: art === '' ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+          Alle ({alle.length})
+        </button>
+        {arten.map(x => (
+          <button key={x.name} onClick={() => { setArt(x.name); setLebensbereich('') }} aria-pressed={art === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === x.name ? 700 : 400, background: art === x.name ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: art === x.name ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+            {x.name} ({x.anzahl})
+          </button>
+        ))}
+      </div>
+      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--btb-dunkel)' }}>Wofür?</p>
+      <div role="group" aria-label="Lebensbereich auswählen" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+        <button onClick={() => setLebensbereich('')} aria-pressed={lebensbereich === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === '' ? 700 : 400, background: lebensbereich === '' ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: lebensbereich === '' ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+          Alle Bereiche
+        </button>
+        {bereiche.map(x => (
+          <button key={x.name} onClick={() => setLebensbereich(x.name)} aria-pressed={lebensbereich === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === x.name ? 700 : 400, background: lebensbereich === x.name ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: lebensbereich === x.name ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+            {x.name} ({x.anzahl})
+          </button>
+        ))}
       </div>
       <p aria-live="polite" style={{ fontSize: '0.85rem', opacity: 0.6, margin: '0 0 0.5rem' }}>
         {angebote.length === 1 ? '1 Angebot' : `${angebote.length} Angebote`}
@@ -243,7 +329,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
       {angebote.length === 0 && (
         <p style={{ textAlign: 'center', padding: '1.5rem 0', opacity: 0.7 }}>
           Kein Angebot passt zu deiner Suche.{' '}
-          <button onClick={() => { setSuche(''); setKategorie(''); setOrt('') }} style={{ background: 'none', border: 'none', color: 'var(--btb-blau)', fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit', fontSize: 'inherit' }}>
+          <button onClick={() => { setSuche(''); setArt(''); setLebensbereich(''); setOrt('') }} style={{ background: 'none', border: 'none', color: 'var(--btb-blau)', fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit', fontSize: 'inherit' }}>
             Filter zurücksetzen
           </button>
         </p>
@@ -293,8 +379,13 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                     padding: '0.15rem 0.5rem',
                     borderRadius: 4,
                   }}>
-                    {angebot.kategorie}
+                    {angebot.art} · {angebot.lebensbereich}{angebot.unterkategorie ? ` › ${angebot.unterkategorie}` : ''}
                   </span>
+                  {angebot.status && (
+                    <span style={{ fontSize: '0.75rem', color: 'var(--btb-blau)', fontWeight: 600 }}>
+                      {angebot.status}
+                    </span>
+                  )}
                   {angebot.verfuegbar && (
                     <span style={{ fontSize: '0.75rem', color: 'var(--btb-oliv)', fontWeight: 600 }}>
                       Verfügbar
@@ -409,7 +500,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                   marginBottom: '1.25rem',
                 }}>
                   <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--btb-oliv)' }}>
-                    <MapPin size={16} /> {angebot.ort}
+                    <MapPin size={16} /> {angebot.ortPfad.join(' › ')}
                   </span>
                   <span style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', color: 'var(--btb-blau)' }}>
                     <Euro size={16} /> {angebot.preis}
