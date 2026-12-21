@@ -60,8 +60,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
             <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
             <p className="ed-lead">
-              <strong>Sprechen. Zusehen. Eingreifen.</strong> Space Ride steuert deinen
-              Computer per Sprache, arbeitet permanent agentisch und parallel im
+              <strong>Sprechen. Zusehen. Eingreifen.</strong> Space Ride steuert Computer und Android
+              per Sprache, arbeitet permanent agentisch und parallel im
               Hintergrund – und bleibt dabei jederzeit stoppbar. Du gibst die Richtung
               vor. Space Ride macht die Schritte sichtbar.
             </p>
@@ -154,6 +154,18 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Ausführlich in den <a href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a>.
             Nur Umsetzbares wird versprochen.
           </p>
+        </div>
+      </section>
+
+      <section className="ed-band" id="android">
+        <div className="ed-wrap">
+          <span className="ed-label">Android</span>
+          <h2>Space Ride auch auf Android</h2>
+          <div className="ed-cols">
+            <div><h3>Handy per Sprache</h3><p>Ziel ist, auch das Android-Smartphone per Sprache zu bedienen: Apps öffnen, Informationen finden, Aufgaben vorbereiten und Schritte live verfolgen.</p></div>
+            <div><h3>Du bleibst im Sattel</h3><p>Senden, Käufe, Berechtigungen und sensible Freigaben bleiben bestätigungspflichtig. „Stopp“ und Übernahme auf dem Gerät haben immer Vorrang.</p></div>
+            <div><h3>Ehrlicher Teststand</h3><p>Eine Android-Testversion ist gebaut. Der Gerätetest auf Samjos Fairphone steht noch aus; vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen.</p></div>
+          </div>
         </div>
       </section>
 
