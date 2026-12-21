@@ -3,9 +3,9 @@ import { setRequestLocale } from 'next-intl/server'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
-  const titel = 'Space Ride – Computer per Sprache bedienen'
+  const titel = 'Space Ride – Sprechen. Zusehen. Eingreifen.'
   const beschreibung =
-    'Space Ride: Stay in the saddle. Dive the Ride. Computer und Android per Sprache bedienen – permanent agentisch, mit klaren Leitplanken, lokaler Sprache, eigener KI und eigenen Kosten. Testversion, kein Verkauf.'
+    'Space Ride: Stay in the saddle. Dive the Ride. Computer per Sprache steuern, Arbeit live verfolgen und jederzeit übernehmen. Eigene KI, eigene Kosten, klare Leitplanken. Testversion, kein Verkauf.'
   return {
     title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` },
     description: beschreibung,
@@ -14,23 +14,37 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   }
 }
 
-const bereiche = [
-  ['Computer bedienen', 'Programme öffnen, Dateien finden, Texte bearbeiten, im Browser arbeiten. Space Ride führt nur aus, was erlaubt ist – und fragt nach, wenn eine Aktion Folgen hat.'],
-  ['Recherchieren und schreiben', 'Quellen suchen und vergleichen, Zusammenfassungen, Dokumente, Tabellen und Präsentationen im Dialog erstellen. Der Mensch entscheidet über Richtung und Freigabe.'],
-  ['Projekte weiterführen', 'Space Ride arbeitet permanent agentisch und parallel im Hintergrund. Es bleibt auf dem neuesten Stand, speichert den Fortschritt jedes Projekts und setzt die Arbeit später an derselben Stelle fort.'],
-  ['Android im Alltag', 'Auch das Android-Smartphone lässt sich per Sprache bedienen. Senden, Käufe und sensible Freigaben bleiben immer bestätigungspflichtig.'],
-  ['Denken fördern', 'Space Ride soll zum eigenen Denken anregen: erst selbst versuchen, dann Hinweise, dann prüfen. Fragen stellen, Sichtweisen vergleichen, Werte reflektieren – mit beiden Füßen auf dem Boden.'],
-  ['Gemeinsam weiterentwickeln', 'Feedback und Funktionswünsche gehen an ein offenes Gremium, nicht an eine einzelne Person. So entscheidet die Gemeinschaft über die Weiterentwicklung.'],
+const nutzen = [
+  ['Sprechen statt klicken', 'Du beschreibst das Ziel in einem Satz. Space Ride übersetzt es in einzelne, prüfbare Schritte – in Programmen, Dateien und im Browser. Tippen bleibt möglich, ist aber nicht der Engpass.'],
+  ['Live dabei bleiben', 'Du siehst, was geplant ist, was gerade läuft und was als Nächstes kommt. Rückmeldung mitten in der Aufgabe ändert die Richtung, ohne von vorn zu beginnen.'],
+  ['Jederzeit übernehmen', 'Maus, Tastatur, „Stopp“ oder „Nein“: Deine Eingabe hat immer Vorrang. Space Ride pausiert, erklärt den Stand und wartet auf deine Entscheidung.'],
+  ['Lernen statt nur ausführen', 'Auf Wunsch zeigt Space Ride den Weg, markiert die passende Stelle und erklärt den Schritt. So bleibt die Fähigkeit bei dir – Denken wird gefördert, nicht verlernt.'],
+] as const
+
+const useCases = [
+  ['Dokumente und Tabellen', 'Unübersichtliche Tabellen ordnen, Texte strukturieren, Quellen vergleichen, Zusammenfassungen und Entwürfe im Dialog erstellen. Freigabe und Endfassung bleiben deine Entscheidung.'],
+  ['Recherche mit Quellen', 'Fragen klären, Angebote und Dokumente gegenüberstellen, Widersprüche sichtbar machen. Space Ride nennt Quellen und Unsicherheit, statt Sicherheit vorzutäuschen.'],
+  ['Routine am Computer', 'Dateien finden und sortieren, Termine vorbereiten, Informationen zwischen Programmen übertragen, wiederkehrende Schritte als geprüften Ablauf speichern.'],
+  ['Kreative Arbeit', 'Ideen entwickeln, Varianten vergleichen, Bilder, Texte und Präsentationen schrittweise verfeinern – mit deiner Rückmeldung bei jedem Zwischenschritt.'],
+  ['Barrierefreiheit', 'Computerbedienung mit weniger Maus- und Tastaturarbeit. Sprache, große Ziele, klare Bestätigungen und ein sichtbarer Notaus senken Hürden im Alltag.'],
+  ['Projekte im Hintergrund', 'Space Ride arbeitet permanent agentisch und parallel im Hintergrund. Fortschritt, Entscheidungen und offene Punkte bleiben gespeichert, damit Arbeit später an derselben Stelle weitergeht.'],
+] as const
+
+const sicherheit = [
+  ['Pause vor Folgen', 'Senden, Löschen, Käufe, Verträge und andere folgenreiche Aktionen laufen nie still durch. Space Ride zeigt Ziel, Inhalt, Kosten und Rückweg – und wartet auf dein Ja.'],
+  ['Klare Verbote', 'Keine Passwörter oder Codes, keine Zahlungen, keine Sicherheitswarnungen wegklicken, keine heimliche Aufnahme, keine Rechteausweitung. Solche Schritte erklärt Space Ride, ausführen musst du selbst.'],
+  ['Daten bleiben deine', 'Gedächtnis liegt lokal und verschlüsselt auf deinem Gerät: sichtbar, korrigierbar, löschbar. Bildschirm, Kamera und Mikrofon nur nach ausdrücklichem Ja für den konkreten Zweck.'],
+  ['Kosten unter Kontrolle', 'Vor kostenpflichtigen Aufrufen stehen Schätzung, Modell und Limit. Du trägst deine Bremse selbst ein; Tageslimits zählen pro Kalendertag, nicht rollierend.'],
 ] as const
 
 const faq = [
-  ['Was ist Space Ride?', 'Eine Sprachsteuerung für Computer und Android. Du sagst, was du brauchst. Die gewählte KI schlägt eine klar begrenzte Aktion vor, ein lokaler Prüfungskern kontrolliert Erlaubnis, Risiko und Kosten – und erst nach deiner Bestätigung läuft genau diese eine Aktion.'],
-  ['Kann Space Ride schon alles?', 'Nein. Space Ride ist eine Testversion und wächst in geprüften Stufen. Was noch nicht sicher funktioniert, wird nicht versprochen. Das Ziel bleibt: Mastering the whole PC, all programs, all software – Schritt für Schritt, ohne eine Stufe zu überspringen.'],
-  ['Welche KI kann ich verwenden?', 'Anthropic, jede andere API, Google oder ein lokales Modell wie Ollama – Modell und Anbieter wählst du selbst, auch das kleinstmögliche Modell zuerst. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
-  ['Geht meine Stimme in die Cloud?', 'Standard ist lokale Sprache: whisper.cpp hört zu, Piper spricht – beides auf dem eigenen Gerät, ohne Minutenkosten. ElevenLabs wird nur auf ausdrücklichen Wunsch genutzt. Das Mikrofon ist nur aktiv, wenn du es startest; eine blinkende, verschiebbare Welle zeigt das an.'],
-  ['Was kostet Space Ride?', 'Deine API-Kosten zahlst du direkt beim gewählten Anbieter, ohne Aufschlag und ohne Namensaufschlag wie bei anderen bekannten Marken. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise, keine automatische Verlängerungsfalle. Derzeit findet kein Verkauf statt.'],
-  ['Wie funktioniert der Support?', 'Das eingebaute Support-Modul ist der Standardweg. Support ist nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher ist ein einzelner Supportfall möglich. Telefonisch werden nur Fälle aufgenommen, die sich im Modul nicht klären lassen – etwa Barrierefreiheit, ein Sicherheitsvorfall oder eine falsche Abbuchung. Der Telefonagent nimmt dann Name, Nummer und Anliegen auf.'],
-  ['Was darf Space Ride niemals allein tun?', 'Passwörter oder Codes eingeben, Zahlungen auslösen, Verträge schließen, Sicherheitswarnungen wegklicken, sich selbst mehr Rechte geben oder heimlich aufnehmen. Bei solchen Aufgaben erklärt Space Ride den Weg – ausführen musst du selbst.'],
+  ['Was ist Space Ride?', 'Eine Sprachsteuerung für den Computer, die Aufgaben in einzelne geprüfte Schritte zerlegt. Du sprichst, siehst die Arbeit live und kannst jederzeit eingreifen oder übernehmen.'],
+  ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion in geprüften Stufen. Ziel ist die sichere Bedienung des ganzen Computers und aller Programme – versprochen wird nur, was getestet ist.'],
+  ['Welche KI kann ich verwenden?', 'Anthropic, andere APIs, Google oder ein lokales Modell wie Ollama. Anbieter und Modell wählst du selbst, standardmäßig das kleinstmögliche Modell für die Aufgabe. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
+  ['Wie funktioniert die Sprache?', 'Ziel ist lokale Sprache auf dem eigenen Gerät: whisper.cpp zum Hören, Piper zum Sprechen, ohne Minutenkosten. Einrichtung und Gerätetest laufen noch; bis dahin gilt dieser Teil als Teststand, nicht als fertige Zusage. ElevenLabs ist nur eine ausdrückliche Wunsch-Option.'],
+  ['Geht Android schon?', 'Android-Bedienung ist Teil des Ziels und der Testversion. Vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
+  ['Was kostet Space Ride?', 'Tester nutzen ihre eigenen APIs und zahlen direkt beim Anbieter, ohne BtMM-Aufschlag. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise. Preis steht noch nicht fest; derzeit kein Verkauf und keine Abrechnung.'],
+  ['Wie funktioniert Support?', 'Das eingebaute Support-Modul ist der Standardweg. Support ist nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher ist ein einzelner Supportfall möglich. Telefonisch werden nur Fälle aufgenommen, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung.'],
   ['Was passiert bei „Stopp“?', '„Stopp“, „Nein“ und Widerruf brechen jede laufende Aktion sofort ab. Sie schlagen jede Automatik, jederzeit.'],
 ] as const
 
@@ -43,13 +57,13 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band ed-phead">
         <div className="ed-wrap">
           <div>
-            <span className="ed-label">BtMM · Space Ride</span>
+            <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
             <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
             <p className="ed-lead">
-              <strong>Wirtschaften auf Augenhöhe.</strong> Space Ride bedient Computer und
-              Android per Sprache. Es arbeitet permanent agentisch und parallel im
-              Hintergrund, bleibt auf dem neuesten Stand – und du bleibst im Sattel:
-              Jede folgenreiche Aktion braucht deine Bestätigung.
+              <strong>Sprechen. Zusehen. Eingreifen.</strong> Space Ride steuert deinen
+              Computer per Sprache, arbeitet permanent agentisch und parallel im
+              Hintergrund – und bleibt dabei jederzeit stoppbar. Du gibst die Richtung
+              vor. Space Ride macht die Schritte sichtbar.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               <a className="ed-btn ed-btn-solid" href="https://btmm-space-ride.fly.dev/download/Space-Ride-Installer.exe" download>
@@ -59,17 +73,15 @@ export default function Page({ params: { locale } }: { params: { locale: string 
                 Use Cases als PDF
               </a>
               <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
-                Leitplanken-Tab
+                Leitplanken
               </a>
             </div>
             <p className="ed-hint">
-              Kostenlose Testversion für Windows 10/11 (64 Bit, noch unsigniert – Windows
-              SmartScreen kann warnen). Eine Android-Testversion steht für Tester bereit.
-              BtMM ist noch nicht gegründet; es gibt hier nichts zu kaufen und keine Einnahmen.
+              Ehrlicher Teststand: Windows-Testversion, noch unsigniert. Lokale Sprache
+              und Android-Bedienung werden eingerichtet und auf Geräten getestet.
+              BtMM ist noch nicht gegründet; hier gibt es nichts zu kaufen.
             </p>
-            {locale !== 'de' ? (
-              <p className="ed-hint">This page is currently in German.</p>
-            ) : null}
+            {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
           <div className="ed-prose">
             <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }} aria-label="Space-Ride-Symbol: Pfad mit drei Kurven durch eine Kugel aus offenem Netz">
@@ -89,8 +101,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <div style={{ color: '#ffffff', opacity: 0.7, fontSize: 14 }}>Start in Freiburg, Ziel weltweit</div>
             </div>
             <p style={{ marginTop: 20 }}>
-              Das Symbol zeigt den Ritt durch den offenen Raum: Internet, KI und Computer –
-              mit Leitplanken, damit kein Schaden entsteht.
+              Der Ritt durch den offenen Raum: Internet, KI und Computer – schnell,
+              aber mit Leitplanken und beiden Füßen auf dem Boden.
             </p>
           </div>
         </div>
@@ -98,30 +110,33 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
       <section className="ed-facts" aria-label="Space Ride in vier Punkten">
         <div className="ed-wrap">
-          <div><b>Lokale Sprache</b><span>whisper.cpp und Piper auf dem eigenen Gerät – 0 € pro Minute, ElevenLabs nur auf Wunsch</span></div>
-          <div><b>Eigene KI</b><span>Anthropic, jede andere API oder lokal. Eigene Kosten direkt beim Anbieter, ohne Aufschlag</span></div>
-          <div><b>Permanent agentisch</b><span>parallel im Hintergrund, immer auf dem neuesten Stand, Fortschritt sichtbar</span></div>
-          <div><b>Stopp</b><span>„Stopp“ und „Nein“ brechen jede Automatik sofort ab</span></div>
+          <div><b>Sprache zuerst</b><span>Ziel eingeben, Schritte live verfolgen, jederzeit korrigieren</span></div>
+          <div><b>Eigene KI</b><span>Anbieter und Modell selbst wählen, Kosten direkt beim Anbieter</span></div>
+          <div><b>Permanent agentisch</b><span>parallel im Hintergrund, Stand und Kosten sichtbar</span></div>
+          <div><b>Du entscheidest</b><span>Pause vor Folgen, Notaus und Übernahme jederzeit</span></div>
+        </div>
+      </section>
+
+      <section className="ed-band" id="nutzen">
+        <div className="ed-wrap">
+          <span className="ed-label">Nutzen</span>
+          <h2>Arbeiten im Tempo deiner Gedanken</h2>
+          <div className="ed-cols">
+            {nutzen.map(([titel, text]) => (
+              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
+            ))}
+          </div>
         </div>
       </section>
 
       <section className="ed-band" id="so-funktioniert-es">
         <div className="ed-wrap">
           <span className="ed-label">So funktioniert es</span>
-          <h2>Drei Schritte, keine Überraschungen</h2>
+          <h2>Ein Satz. Sichtbare Schritte. Deine Freigabe.</h2>
           <div className="ed-cols">
-            <div>
-              <h3>1. Du sagst, was du brauchst</h3>
-              <p>Ein klarer Satz genügt: „Öffne Firefox“, „Finde die Rechnung von gestern“, „Fasse diese Quellen zusammen“. Getippt geht es auch – Sprechen ist der Standard, nicht die Pflicht.</p>
-            </div>
-            <div>
-              <h3>2. Space Ride plant und prüft</h3>
-              <p>Die gewählte KI schlägt eine einzelne, klar begrenzte Aktion vor. Lokal wird geprüft: Ist sie erlaubt? Was kostet sie? Was sind die Folgen? Unbekannte oder gefährliche Aktionen werden blockiert und der Grund verständlich angezeigt.</p>
-            </div>
-            <div>
-              <h3>3. Du entscheidest, Space Ride arbeitet</h3>
-              <p>Bei Folgen fragt Space Ride mit Ziel, Inhalt und Rückweg nach. Danach arbeitet es permanent agentisch und parallel im Hintergrund weiter – mit Kostenlimit, gespeichertem Stand und Notaus.</p>
-            </div>
+            <div><h3>1. Ziel sagen</h3><p>„Ordne diese Tabelle“, „Finde die Einstellung“, „Bereite den Termin vor“. Space Ride fragt nur nach, wenn eine Entscheidung wirklich nötig ist.</p></div>
+            <div><h3>2. Plan prüfen</h3><p>Jeder Schritt zeigt Aktion, Ziel, Risiko und geschätzte Kosten. Erlaubte Routine läuft weiter, Folgen pausieren für deine Bestätigung.</p></div>
+            <div><h3>3. Ergebnis kontrollieren</h3><p>Du siehst Zwischenschritte und Ergebnis, kannst korrigieren, rückgängig machen oder übernehmen. Gelöscht wird in den Papierkorb, nicht endgültig.</p></div>
           </div>
         </div>
       </section>
@@ -129,115 +144,68 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band" id="use-cases">
         <div className="ed-wrap">
           <span className="ed-label">Use Cases</span>
-          <h2>Wofür Space Ride da ist</h2>
+          <h2>Konkrete Aufgaben, keine Show</h2>
           <div className="ed-cols">
-            {bereiche.map(([titel, text]) => (
-              <div key={titel}>
-                <h3>{titel}</h3>
-                <p>{text}</p>
-              </div>
+            {useCases.map(([titel, text]) => (
+              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
             ))}
           </div>
           <p className="ed-hint" style={{ marginTop: 24 }}>
-            Ausführlich stehen alle Anwendungsbereiche in den{' '}
-            <a href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a>.
-            Nur Umsetzbares wird versprochen – nichts darüber hinaus.
+            Ausführlich in den <a href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a>.
+            Nur Umsetzbares wird versprochen.
           </p>
         </div>
       </section>
 
-      <section className="ed-band" id="api-verwaltung">
+      <section className="ed-band" id="sicherheit">
         <div className="ed-wrap">
-          <span className="ed-label">API-Verwaltung</span>
-          <h2>Deine KI. Deine Kosten. Deine Entscheidung.</h2>
-          <div className="ed-prose">
+          <span className="ed-label">Sicherheit</span>
+          <h2>Schnell, aber nie außer Kontrolle</h2>
+          <div className="ed-cols">
+            {sicherheit.map(([titel, text]) => (
+              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
+            ))}
+          </div>
+          <div className="ed-prose" style={{ marginTop: 28 }}>
             <p>
-              Space Ride ist an keinen Anbieter gebunden. Du wählst Modell und Anbieter
-              selbst – standardmäßig das kleinstmögliche Modell für die jeweilige Aufgabe,
-              ein stärkeres nur bewusst für schwierige Fälle. Anthropic, jede andere API,
-              Google oder ein lokales Modell wie Ollama: Alles ist möglich. OpenAI ist
-              ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.
+              Alle 351 Leitplanken stehen einzeln mit Erklärung im{' '}
+              <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>. Wo Regeln sich
+              überschneiden, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.
             </p>
             <p>
-              API-Kosten zahlst du direkt beim Anbieter, mit eigenem Konto, eigenem Key
-              und eigenen Limits. BtMM sammelt keine Keys und schlägt nichts auf. Lokale
-              Sprache mit whisper.cpp und Piper kostet pro Minute nichts; ein lokales
-              Modell braucht gar keinen Key. Vor jedem kostenpflichtigen Aufruf schätzt
-              Space Ride die Kosten und stoppt am Limit, das du selbst eingetragen hast.
-            </p>
-            <p>
-              <strong>Monatslizenz statt Kostenfalle:</strong> Später braucht ein Account
-              eine Echtheits- oder BtMM-Lizenz – nur als Monatslizenz mit geringer Marge,
-              monatlich kündbar, ohne Jahrespreise und ohne automatische Verlängerung.
-              Tester nutzen bis dahin ihre eigenen APIs direkt beim Anbieter. Derzeit
-              findet kein Verkauf und keine Abrechnung statt.
+              <strong>§17:</strong> Cloud ist nur Durchlauf für Millisekunden, kein Speicher.
+              Das Gedächtnis bleibt lokal und verschlüsselt. Bei fremden Anbietern wird
+              Löschung nur versprochen, wenn sie vertraglich zugesichert ist, etwa durch
+              Zero Data Retention, oder wenn lokal verarbeitet wird.
             </p>
           </div>
         </div>
       </section>
 
-      <section className="ed-band" id="leitplanken">
+      <section className="ed-band" id="preise">
         <div className="ed-wrap">
-          <span className="ed-label">Leitplanken</span>
-          <h2>Nur helfen, nicht schaden</h2>
+          <span className="ed-label">Preise und Limits</span>
+          <h2>Eigene Kosten. Keine Kostenfalle.</h2>
           <div className="ed-cols">
-            <div>
-              <h3>Mensch im Sattel</h3>
-              <p>Bestätigung gilt nur für die konkret gezeigte Aktion. Stopp, Nein und Widerruf schlagen jede Automatik. Gelöscht wird in den Papierkorb, nicht endgültig.</p>
-            </div>
-            <div>
-              <h3>Keine Werbung, keine Abhängigkeit</h3>
-              <p>Keine Werbung gilt für ganz BtMM – stattdessen ein interner Katalog nach Werten und Interessen, ohne bezahlte Platzierung. Keine Suchtmechanik, keine versteckten Ziele, keine Profilbildung. Vertrauen wird verdient.</p>
-            </div>
-            <div>
-              <h3>Klare Grenzen</h3>
-              <p>Kein Handel mit Drogen, Alkohol oder Nikotin; gefährliche Stoffe nur mit Zulassung. Zeittausch ab 18 Jahren, Kinder werden in ihrer Entwicklung gefördert. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur – keine Diagnosen, keine Heilversprechen.</p>
-            </div>
+            <div><h3>Testversion</h3><p>Kostenlos testen. Tester nutzen ihre eigenen APIs und zahlen direkt beim gewählten Anbieter. BtMM schlägt nichts auf und sammelt keine Keys.</p></div>
+            <div><h3>Monatslizenz später</h3><p>Echtheits- oder BtMM-Lizenz nur monatlich, mit geringer Marge und monatlich kündbar. Keine Jahrespreise, keine automatische Verlängerungsfalle. Preis noch offen.</p></div>
+            <div><h3>Limits selbst setzen</h3><p>Modell, Tages- und Monatslimit bestimmst du. Standard ist das kleinstmögliche Modell; stärkere Modelle nur bewusst für schwierige Aufgaben.</p></div>
           </div>
-          <div className="ed-prose" style={{ marginTop: 28 }}>
-            <h3>Leitplanken – alle abgenommenen Runden</h3>
-            <p>
-              Alle 351 Leitplanken stehen einzeln mit Erklärung im{' '}
-              <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>. Sie überschneiden
-              sich mit den BtMM-Werten; wo mehrere Regeln gelten, gilt die strengere
-              Fassung. Staatliches Recht wird nie ersetzt. Leitplanke dabei:{' '}
-              „Feet on solid ground“ – nicht abheben, gefährliche Trends bremsen statt befeuern.
-            </p>
-            <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
-            <p>
-              Wie bei Pocket bleibt das Gesamte nur Millisekunden (benötigte Zeit) auf dem
-              Server oder der Cloud und wird sofort gelöscht. Cloud ist nur Durchlauf,
-              kein Speicher. Das Gedächtnis liegt lokal auf dem Gerät des Menschen,
-              verschlüsselt, sichtbar, korrigierbar und löschbar.
-            </p>
-            <p>
-              Ehrliche Grenze: Bei fremden Anbietern kann Space Ride die Löschung auf
-              deren Servern nicht selbst ausführen. Versprochen wird „Millisekunden und
-              sofort gelöscht“ nur mit vertraglicher Zusicherung wie Zero Data Retention
-              oder bei lokaler Verarbeitung. Nichts versprechen, was nicht gehalten
-              werden kann.
-            </p>
-          </div>
+          <p className="ed-hint" style={{ marginTop: 24 }}>
+            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
+            Jobcenter-Klärung kann eine Lizenz angeboten werden.
+          </p>
         </div>
       </section>
 
       <section className="ed-band" id="support">
         <div className="ed-wrap">
           <span className="ed-label">Support</span>
-          <h2>Hilfe, wenn du sie brauchst</h2>
+          <h2>Hilfe direkt in der Software</h2>
           <div className="ed-cols">
-            <div>
-              <h3>Support-Modul</h3>
-              <p>Das eingebaute Support-Modul ist der Standardweg für Fragen und Probleme – direkt in der Software, ohne Umwege. Support ist nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher ist ein einzelner Supportfall möglich.</p>
-            </div>
-            <div>
-              <h3>Telefon nur für Fälle</h3>
-              <p>Bei BtMM und Back to Balance kannst du auf Wunsch schnell mit einem Menschen sprechen. Für Space Ride nimmt der Telefonagent nur Fälle auf, die sich im Support-Modul nicht klären lassen – etwa Barrierefreiheit, ein Sicherheitsvorfall oder eine falsche Abbuchung.</p>
-            </div>
-            <div>
-              <h3>Ehrlich zum Stand</h3>
-              <p>Space Ride ist eine Testversion eines Ein-Mann-Projekts im Aufbau. Antworten können etwas dauern. Schreib an <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a> – niemals mit Passwörtern, API-Keys oder privaten Screenshots.</p>
-            </div>
+            <div><h3>Support-Modul</h3><p>Standardweg für Fragen und Probleme. Nach 14 Tagen ununterbrochener Monatslizenz inklusive, vorher als einzelner Supportfall möglich.</p></div>
+            <div><h3>Telefon nur für Fälle</h3><p>Für Space Ride keine allgemeinen Telefonfragen. Der Telefonagent nimmt Fälle auf, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung.</p></div>
+            <div><h3>Ein-Mann-Projekt</h3><p>Space Ride entsteht in kleinen Schritten. Antworten können dauern. Schreib an <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a> – nie mit Passwörtern oder API-Keys.</p></div>
           </div>
         </div>
       </section>
@@ -248,10 +216,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <h2>Häufige Fragen</h2>
           <div className="ed-faq">
             {faq.map(([frage, antwort]) => (
-              <details key={frage}>
-                <summary>{frage}</summary>
-                <div><p>{antwort}</p></div>
-              </details>
+              <details key={frage}><summary>{frage}</summary><div><p>{antwort}</p></div></details>
             ))}
           </div>
         </div>
@@ -260,13 +225,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band" id="werte">
         <div className="ed-wrap">
           <span className="ed-label">BtMM</span>
-          <h2>Warum Space Ride zu BtMM gehört</h2>
+          <h2>Technik auf Augenhöhe</h2>
           <div className="ed-prose">
             <p>
-              <strong>Wirtschaften auf Augenhöhe.</strong> Mensch vor Gewinn, ehrlich
-              rechnen, kleine Schritte. Space Ride soll für möglichst viele Menschen
-              zugänglich sein – ohne hohen Markenaufschlag, ohne Werbung und ohne
-              Abhängigkeit. Start in Freiburg, Ziel weltweit.
+              Mensch vor Gewinn, ehrlich rechnen, keine Werbung für ganz BtMM und kein
+              hoher Markenaufschlag. Space Ride soll möglichst vielen Menschen helfen,
+              Computer sicherer und leichter zu bedienen. Start in Freiburg, Ziel weltweit.
             </p>
           </div>
           <div className="ed-ctas" style={{ marginTop: 28 }}>
