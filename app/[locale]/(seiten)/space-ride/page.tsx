@@ -39,7 +39,7 @@ const sicherheit = [
 
 const faq = [
   ['Was ist Space Ride?', 'Eine Sprachsteuerung für den Computer, die Aufgaben in einzelne geprüfte Schritte zerlegt. Du sprichst, siehst die Arbeit live und kannst jederzeit eingreifen oder übernehmen.'],
-  ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion in geprüften Stufen. Ziel ist die sichere Bedienung des ganzen Computers und aller Programme – versprochen wird nur, was getestet ist.'],
+  ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion in geprüften Stufen. Ziel bleibt: Mastering the whole PC, all programs, all software – sichere Bedienung des ganzen Computers und aller Programme – versprochen wird nur, was getestet ist.'],
   ['Welche KI kann ich verwenden?', 'Anthropic, andere APIs, Google oder ein lokales Modell wie Ollama. Anbieter und Modell wählst du selbst, standardmäßig das kleinstmögliche Modell für die Aufgabe. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
   ['Wie funktioniert die Sprache?', 'Ziel ist lokale Sprache auf dem eigenen Gerät: whisper.cpp zum Hören, Piper zum Sprechen, ohne Minutenkosten. Einrichtung und Gerätetest laufen noch; bis dahin gilt dieser Teil als Teststand, nicht als fertige Zusage. ElevenLabs ist nur eine ausdrückliche Wunsch-Option.'],
   ['Geht Android schon?', 'Android-Bedienung ist Teil des Ziels und der Testversion. Vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
@@ -73,7 +73,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
                 Use Cases als PDF
               </a>
               <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
-                Leitplanken
+                Leitplanken-Tab
               </a>
             </div>
             <p className="ed-hint">
@@ -184,7 +184,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
       <section className="ed-band" id="preise">
         <div className="ed-wrap">
-          <span className="ed-label">Preise und Limits</span>
+          <span className="ed-label">API-Verwaltung · Preise und Limits</span>
           <h2>Eigene Kosten. Keine Kostenfalle.</h2>
           <div className="ed-cols">
             <div><h3>Testversion</h3><p>Kostenlos testen. Tester nutzen ihre eigenen APIs und zahlen direkt beim gewählten Anbieter. BtMM schlägt nichts auf und sammelt keine Keys.</p></div>
@@ -196,6 +196,15 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Jobcenter-Klärung kann eine Lizenz angeboten werden.
           </p>
         </div>
+      </section>
+
+      <section className="ed-band" id="werte-detail">
+        <div className="ed-wrap"><div className="ed-prose">
+          <p>Keine Werbung gilt für ganz BtMM, kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p>
+          <h3>Leitplanken – alle abgenommenen Runden</h3>
+          <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
+          <p>Wie bei Pocket bleibt das Gesamte nur Millisekunden auf Server oder Cloud. Cloud ist nur Durchlauf, kein Speicher. Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar und löschbar. Nichts versprechen, was nicht gehalten werden kann.</p>
+        </div></div>
       </section>
 
       <section className="ed-band" id="support">
