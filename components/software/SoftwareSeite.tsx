@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
+import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 
 type LinkItem = { label: string; href: string; solid?: boolean; download?: boolean }
 type Software = {
@@ -203,6 +204,8 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
         </div>
       </section>
 
+      <InteressentenCta wege={s.slug === 'allkreis' ? ['allkreis', 'tester', 'mitglied'] : ['tester', 'allkreis', 'mitglied', 'spaceRide']} />
+
       <section className="ed-band ed-tint">
         <div className="ed-wrap">
           <span className="ed-label">Software-Standbeine</span>
@@ -269,6 +272,7 @@ export function SoftwareUebersicht({ locale }: { locale: string }) {
           </div>
         </div>
       </section>
+      <InteressentenCta />
     </>
   )
 }

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
+import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
@@ -74,6 +75,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               </a>
               <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
                 Leitplanken-Tab
+              </a>
+              <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Space%20Ride%20testen&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Space%20Ride%20testen.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AGer%C3%A4t%20(Windows%2FAndroid)%3A%0A">
+                Ich bin interessiert: Space Ride testen
               </a>
             </div>
             <p className="ed-hint">
@@ -242,6 +246,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
         </div>
       </section>
+
+      <InteressentenCta wege={['spaceRide', 'tester', 'mitglied', 'allkreis']} />
 
       <section className="ed-band" id="werte">
         <div className="ed-wrap">
