@@ -42,7 +42,8 @@ a:focus-visible,.ed-btn:focus-visible,summary:focus-visible{outline:2px solid va
 .ed-top nav{flex-wrap:wrap;align-items:center}
 .ed-top a.ed-login-top{border:1px solid #f1e9ee;padding:5px 12px;opacity:1}
 .ed-top a.ed-login-top:hover{background:#f1e9ee;color:var(--night);text-decoration:none}
-@media(max-width:860px){.ed-top span{display:none}.ed-top{justify-content:center}}
+.ed-top .ed-brandline{text-transform:none;letter-spacing:.02em}
+@media(max-width:860px){.ed-top span{display:none}.ed-top span.ed-brandline{display:inline}.ed-top{justify-content:center}}
 header.ed-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .ed-nav .ed-wrap{display:flex;align-items:center;gap:24px;min-height:72px;padding-inline:var(--gut);max-width:none}
 .ed-brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
