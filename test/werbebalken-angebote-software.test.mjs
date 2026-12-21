@@ -10,22 +10,10 @@ const start = readFileSync(join(root, 'components/editorial/SoftwareStart.tsx'),
 const accordion = readFileSync(join(root, 'components/AngeboteAccordion.tsx'), 'utf8')
 const nav = readFileSync(join(root, 'lib/editorial-nav.ts'), 'utf8')
 
-test('Werbebalken zeigt nur neue Angebote mit Slogan und Link auf Angebote', () => {
+test('Kein Werbebalken und kein Status-Text im Header (Samjo, 21.12.2026)', () => {
   assert.match(header, /ed-top/)
-  assert.match(header, /topBar\.software/)
-  assert.match(header, /href=\{l\('\/angebote'\)\}/)
-  for (const loc of ['de','en','es','fr','pt','ru','zh','ja','hi','bn','ar']) {
-    const j = JSON.parse(readFileSync(join(root, `messages/${loc}/editorial.json`), 'utf8'))
-    // Nur neue Angebote, nicht die vollständige Software-Liste
-    assert.ok(!j.topBar.software.includes('Space Ride'), loc)
-    assert.ok(!j.topBar.software.includes('Kronenhorn'), loc)
-    assert.ok(j.topBar.status.length > 10, loc)
-  }
-  const de = JSON.parse(readFileSync(join(root, 'messages/de/editorial.json'), 'utf8'))
-  assert.match(de.topBar.software, /Neue Angebote: Softwarelösungen/)
-  assert.match(de.topBar.software, /Wirtschaften auf Augenhöhe/)
-  assert.match(de.topBar.software, /Start in Freiburg, Ziel weltweit/)
-  assert.match(de.topBar.status, /Genossenschaft im Aufbau · noch nicht gegründet/)
+  assert.doesNotMatch(header, /topBar\.software/)
+  assert.doesNotMatch(header, /topBar\.status/)
 })
 
 test('Angebote haben Software-Button und alle Softwarelösungen', () => {
