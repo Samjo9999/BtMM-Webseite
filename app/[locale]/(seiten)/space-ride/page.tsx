@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
+import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
@@ -36,6 +37,24 @@ const sicherheit = [
   ['Klare Verbote', 'Keine Passwörter oder Codes, keine Zahlungen, keine Sicherheitswarnungen wegklicken, keine heimliche Aufnahme, keine Rechteausweitung. Solche Schritte erklärt Space Ride, ausführen musst du selbst.'],
   ['Daten bleiben deine', 'Gedächtnis liegt lokal und verschlüsselt auf deinem Gerät: sichtbar, korrigierbar, löschbar. Bildschirm, Kamera und Mikrofon nur nach ausdrücklichem Ja für den konkreten Zweck.'],
   ['Kosten unter Kontrolle', 'Vor kostenpflichtigen Aufrufen stehen Schätzung, Modell und Limit. Du trägst deine Bremse selbst ein; Tageslimits zählen pro Kalendertag, nicht rollierend.'],
+] as const
+
+const produkthebel = [
+  ['351 Leitplanken', 'Jede Regel einzeln erklärt und im Leitplanken-Tab prüfbar. Nicht ein Versprechen, sondern ein nachlesbares Regelwerk: Pause vor Folgen, klare Verbote, Notaus.'],
+  ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM schlägt nichts auf und sammelt keine Keys. Standard ist das kleinstmögliche Modell.'],
+  ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
+  ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
+  ['Keine Werbung', 'Keine Werbung für ganz BtMM, kein hoher Markenaufschlag, keine bezahlte Platzierung. Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
+  ['Offenes Gremium', 'Weiterentwicklung entscheidet nicht eine Person allein. Ein offenes Gremium sammelt Rückmeldung, Wünsche und Blitzlichter und stimmt über neue Funktionen ab.'],
+] as const
+
+const vergleich = [
+  ['Kostenmodell', 'Gebündeltes Paket, Preis und Modell vom Anbieter festgelegt', 'Eigene API direkt beim Anbieter, BtMM ohne Aufschlag; Lizenz später nur monatlich'],
+  ['Kontrolle', 'Aktionen laufen oft durch, Korrektur hinterher', 'Pause vor Folgen: Ziel, Inhalt, Kosten und Rückweg werden gezeigt, dein Ja entscheidet'],
+  ['Daten', 'Konto und Verlauf in der Cloud des Anbieters', 'Gedächtnis lokal und verschlüsselt, sichtbar, korrigierbar, löschbar; Cloud nur Durchlauf (§17)'],
+  ['Sprache', 'Cloud-Sprache nach Minuten abgerechnet', 'Lokale Sprache als Ziel: whisper.cpp und Piper ohne Minutenkosten, Teststand ehrlich benannt'],
+  ['Weiterentwicklung', 'Anbieter entscheidet allein über Funktionen', 'Offenes Gremium: Rückmeldung, Wünsche und Abstimmungen über neue Funktionen'],
+  ['Aufmerksamkeit', 'Werbung und Markenaufschlag finanzieren das Produkt', 'Keine Werbung für ganz BtMM, geringer Aufschlag, ehrlich gerechnet'],
 ] as const
 
 const faq = [
@@ -118,6 +137,59 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div><b>Eigene KI</b><span>Anbieter und Modell selbst wählen, Kosten direkt beim Anbieter</span></div>
           <div><b>Permanent agentisch</b><span>parallel im Hintergrund, Stand und Kosten sichtbar</span></div>
           <div><b>Du entscheidest</b><span>Pause vor Folgen, Notaus und Übernahme jederzeit</span></div>
+        </div>
+      </section>
+
+
+      <section className="ed-band" id="produkthebel">
+        <div className="ed-wrap">
+          <span className="ed-label">Produkthebel</span>
+          <h2>Was Space Ride anders macht – ruhig gezeigt</h2>
+          <p className="ed-lead">
+            Keine laute Werbung. Die Hebel stehen hier sachlich nebeneinander, damit du
+            selbst prüfen kannst, ob sie für dich zählen.
+          </p>
+          <div className="ed-cols">
+            {produkthebel.map(([titel, text]) => (
+              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="ed-band" id="vergleich">
+        <div className="ed-wrap">
+          <span className="ed-label">Vergleich ohne Namen</span>
+          <h2>Typische Modelle, sachlich gegenübergestellt</h2>
+          <div style={{ overflowX: 'auto', marginTop: 24 }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 640 }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Bereich</th>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Übliche Computersteuerung</th>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Space Ride</th>
+                </tr>
+              </thead>
+              <tbody>
+                {vergleich.map(([bereich, ueblich, spaceRide]) => (
+                  <tr key={bereich}>
+                    <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{bereich}</th>
+                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{ueblich}</td>
+                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{spaceRide}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 20 }}>
+            Sachlicher Vergleich typischer Modelle, ohne einen Anbieter zu nennen und ohne
+            Abwertung. Space Ride ist eine Testversion; versprochen wird nur, was getestet ist.
+            Alle Leitplanken stehen im <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>.
+          </p>
+          <div className="ed-ctas" style={{ marginTop: 24 }}>
+            <a className="ed-btn ed-btn-solid" href="#interessiert">Ich bin interessiert</a>
+            <a className="ed-btn ed-btn-line" href="#kostenrechner">Kosten selbst schätzen</a>
+          </div>
         </div>
       </section>
 
@@ -211,6 +283,11 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
             Jobcenter-Klärung kann eine Lizenz angeboten werden.
           </p>
+          <div id="kostenrechner" style={{ marginTop: 36 }}>
+            <h3>Kostenrechner mit deinen eigenen Zahlen</h3>
+            <SpaceRideKostenrechner />
+          </div>
+
         </div>
       </section>
 
