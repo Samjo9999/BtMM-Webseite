@@ -26,12 +26,12 @@ const TEXTE: Record<string, Texte> = {
   de: {
     label: 'Softwarelösungen',
     slogan: 'Wirtschaften auf Augenhöhe · Start in Freiburg, Ziel weltweit',
-    titel: 'Unsere Software – jedes Standbein eine eigene Webseite',
+    titel: 'Unsere Software – klar, ehrlich, ohne Werbung',
     lead: 'Von hier geht es direkt zu Space Ride und allen anderen Softwarelösungen. Jede Lösung hat eine eigene Seite mit Stand, Zugang und nächsten Schritten.',
     alle: 'Alle Softwarelösungen',
     ansehen: 'Ansehen',
     beschreibungen: [
-      'Computer und Android per Sprache steuern, mit Leitplanken, Stimmenkatalog und Testhören.',
+      'Computer und Android per Sprache bedienen – lokal mit whisper.cpp und Piper, mit klaren Leitplanken.',
       'Gemeinschaft, Bildung, Zeit und Entscheidungen in einer App. Einladungscode bleibt.',
       'Tagebuch für Stimmung, Körper, Schlaf, Ziele und Phasen mit eigener Symbolbibliothek.',
       'Rhythmus, Takt und Bewegung als Web- und Android-Lösung.',

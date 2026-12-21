@@ -15,7 +15,7 @@ test('jedes Software-Standbein hat eigene Seite und Tab', () => {
 })
 
 test('Allkreis ist die Universe App, Einladungscode bleibt', () => {
-  assert.ok(comp.includes('Allkreis ist die Universe App'))
+  assert.ok(comp.includes('Allkreis ist der gemeinsame digitale Raum'))
   assert.ok(comp.includes('Der Einladungscode bleibt'))
   assert.ok(comp.includes('Login in Allkreis'))
 })
