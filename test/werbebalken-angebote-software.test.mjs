@@ -14,6 +14,7 @@ test('Kein Werbebalken und kein Status-Text im Header (Samjo, 21.12.2026)', () =
   assert.match(header, /ed-top/)
   assert.doesNotMatch(header, /topBar\.software/)
   assert.doesNotMatch(header, /topBar\.status/)
+  assert.match(header, /ed-brandline">BtMM – Wirtschaften auf Augenhöhe/)
 })
 
 test('Angebote haben Software-Button und alle Softwarelösungen', () => {

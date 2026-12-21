@@ -85,6 +85,7 @@ export function EditorialHeader({ locale }: { locale: Locale }) {
   return (
     <>
       <div className="ed-top">
+        <span className="ed-brandline">BtMM – Wirtschaften auf Augenhöhe</span>
         <nav aria-label={te('aria.weitereSeiten')}>
           {EDITORIAL_TOP_NAV.map((item) => (
             <Link
