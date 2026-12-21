@@ -7,11 +7,11 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
 
-  const titel = 'Space Ride – Computer per Sprache bedienen, jede KI, eigene Kosten'
+  const titel = 'Space Ride – Computer per Sprache bedienen'
 
   const beschreibung =
 
-    'BtMM Space Ride: Stay in the saddle. Dive the Ride. Sprachsteuerung für den ganzen Computer mit Leitplanken, freier Modellwahl (Anthropic, jede andere API oder lokal; OpenAI ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium), eigenen API-Kosten ohne BtMM-Aufschlag, Use Cases als PDF, FAQ und Support. Testversion, noch nichts zu kaufen. BtMM ist noch nicht gegründet.'
+    'Space Ride – Stay in the saddle. Dive the Ride. Sprachsteuerung für Computer und Android mit klaren Leitplanken, freier Modellwahl und eigenen API-Kosten ohne Aufschlag. Testversion, kein Verkauf.'
 
   return {
 
@@ -30,27 +30,27 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 const useCases = [
 
-  ['1. Den ganzen PC, alle Programme und alle Software beherrschen', 'Mastering the whole PC, all programs, all software: Space Ride steuert den kompletten PC, alle Programme und alle Software per Sprache und redet normal mit dir wie ein Mensch – ein Jarvis über die gewählte KI-API. Es kann nicht nur zuhören, sondern auch sprechen und sich unterhalten: Das zeigt das Symbol auch an – nur die verschiebbare, blinkende Welle, kein Mikrofon-Symbol, eigene Symbolfarbe angelehnt an die Taktwelle-Welle. Bei Unsicherheit stoppt Space Ride und fragt, statt zu raten.'],
+  ['1. Den Computer per Sprache bedienen', 'Space Ride soll Programme öffnen, Dateien finden, Texte bearbeiten und Aufgaben am Computer per Sprache ausführen – Schritt für Schritt und nur innerhalb klarer Grenzen. Eine verschiebbare, blinkende Welle zeigt an, wenn Space Ride zuhört oder spricht. Bei Unsicherheit stoppt das Programm und fragt nach, statt zu raten.'],
 
   ['2. Professionell und kreativ arbeiten', 'Texte, Dokumente, Tabellen, Präsentationen, Bilder, Code, Webseiten, Konzepte und ganze Projekte im Dialog. Der Kreativität sind keine Grenzen gesetzt – der Mensch entscheidet Richtung, Stil und Freigabe, fremde Rechte werden nicht kopiert.'],
 
-  ['3. Recherchieren, KI nutzen, Hintergrund-Agenten', 'Suchen, Quellen vergleichen, zusammenfassen – und eigene Agenten im Hintergrund, für jeden Task einen eigenen Agenten, damit es schnell vorwärtsgeht und der Progress sichtbar bleibt. Jeder Agent nur mit seinem Task, Kostenlimit und Stopp.'],
+  ['3. Recherchieren und permanent agentisch arbeiten', 'Space Ride sucht, vergleicht Quellen und fasst Ergebnisse zusammen. Es arbeitet permanent agentisch und parallel im Hintergrund weiter, bleibt dabei auf dem neuesten Stand und zeigt Fortschritt, Kostenlimit und Stopp jederzeit an.'],
 
-  ['4. Projekte, Tasks und Path', 'Bereiche für jedes Projekt und jeden Task: Space Ride merkt sich den Path und schließt über kurze Checkpoints wieder an, statt neu zu rechnen. Token- und Kostenminimierung, Skills geladen, Humanizing-Optimierung. Gedächtnis sichtbar, korrigierbar, löschbar.'],
+  ['4. Projekte und Aufgaben im Blick behalten', 'Für jedes Projekt speichert Space Ride den aktuellen Stand. So kann die Arbeit später an derselben Stelle fortgesetzt werden, ohne alles neu zu berechnen. Das Gedächtnis bleibt sichtbar, korrigierbar und löschbar.'],
 
   ['5. Das Android-Smartphone steuern', 'Nicht nur PC: Space Ride kann auch ein Smartphone steuern, Apps bedienen und im Alltag helfen. Nur Android, nicht Apple. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
 
   ['6. Flüssig bei schwacher Hardware und schwachem Internet', 'Die Rechenleistung liegt in den KI-Rechenzentren, die Datenschnittstelle ist so gering wie möglich: semantische Bedienelemente statt Dauer-Screenshots, Sprache komprimiert, Ergebnisse kurz.'],
 
-  ['7. Passwort-Safe mit Smartphone-Freigabe', 'Wie bei Norton, nur strenger: Space Ride bereitet die Anmeldung vor, bestätigt wird über das Smartphone mit Masterpasswort, sicherste Verschlüsselung. Die KI kann den Zugriff selbst nicht bestätigen und sieht nie ein Passwort.'],
+  ['7. Passwort-Safe mit Smartphone-Freigabe', 'Geplant ist ein Passwort-Safe, bei dem Space Ride eine Anmeldung nur vorbereitet. Freigegeben wird ausschließlich durch die berechtigte Person am Smartphone. Die KI sieht kein Passwort und kann den Zugriff nicht selbst bestätigen.'],
 
-  ['8. Denken fördern, philosophieren, Werte weiterentwickeln', 'Ethisches Handeln fördern, die Würde des Menschen ist unantastbar, eigene Werte hinterfragen, Geist schulen, Ängste und Ekel loslassen. Leitplanke: nicht zu spirituell abheben – „Feet on solid ground“. Scharfe oder gefährliche Trends werden gebremst, nicht befeuert.'],
+  ['8. Denken fördern und Werte reflektieren', 'Space Ride soll zum eigenen Denken anregen, Fragen stellen und unterschiedliche Sichtweisen verständlich machen. Die Würde jedes Menschen bleibt dabei unantastbar – mit beiden Füßen auf dem Boden: „Feet on solid ground“.'],
 
-  ['9. Begleitung und therapeutisches Arbeiten', 'Wie eine Mutter mit ihrem Kind: erziehen, begleiten, therapeutisch arbeiten. Therapie freischaltbar als Medizinprodukt, Kauf mit mittlerer Marge, nach einem Test Abrechnung über die Kasse angedacht. Kooperation und Verbindung mit BtMM-Mittelspur. Nur Fachpersonen dürfen über Space Ride Therapie geben, und nur Ärzte können mit „Weiter behandeln“ Behandlung nutzen und Verbindung zu ihren Klienten erschaffen.'],
+  ['9. Begleitung – Therapie nur durch Fachpersonen', 'Eine spätere therapeutische Nutzung ist nur als geprüftes Medizinprodukt und ausschließlich durch Fachpersonen vorgesehen, in Kooperation und Verbindung mit BtMM-Mittelspur. Space Ride stellt keine Diagnosen, ersetzt keine Behandlung und macht keine Heilversprechen. Vor einer regulatorischen Klärung wird Therapie weder angeboten noch beworben.'],
 
-  ['10. Eigene KI, eigene Kosten, BtMM-Wert', 'Jede API: Anthropic oder jede andere KI, auch lokale KI, Modell selbst wählbar, jeder zahlt seine eigenen Kosten, geringe Gewinnmarge statt Namensaufschlag. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.'],
+  ['10. Eigene KI, eigene Kosten', 'Modell und Anbieter sind frei wählbar – auch lokal auf dem eigenen Gerät. Jede Person zahlt nur ihre eigenen API-Kosten direkt beim Anbieter. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium.'],
 
-  ['11. Feedback, Gremium und Zellen', 'Mit Space Ride reden, Feedback geben, Funktionen fordern, gemeinsam weiterarbeiten. Ein Gremium der Menschheit an sich entscheidet die Weiterentwicklung – alle können teilnehmen oder Blitzlichter geben, Abstimmungen bis zu bestimmten Daten und Uhrzeiten, rassistische oder nicht konstruktive Meinungen werden gesperrt. Menschen in Zellen statt Unternehmen, kleiner Kern, der sich ausbreitet; Politik wird nicht ersetzt, Menschen werden entwickelt, direkte Demokratie als Beispiel. Staatliches Recht plus BtMM-Regeln, Orientierung an UNO-Gesetzen – staatliches Recht wird nie ersetzt. BtMM schafft Arbeitsplätze: kreative und philosophische Dienste, Familienhilfe und mehr – später bezahlt angestrebt, Zeittausch ab 18 Jahren, Kinder in ihrer Entwicklung gefördert, keine Kinderarbeit. Kein Handel mit Drogen, Alkohol oder Nikotin; Gas und Chemie nur mit Zulassung. Externer Konsum bleibt eigene Entscheidung und eigene Kosten, nicht über BtMM.'],
+  ['11. Feedback und gemeinsame Weiterentwicklung', 'Nutzerinnen und Nutzer können Feedback geben und neue Funktionen vorschlagen. Über die Weiterentwicklung entscheidet ein offenes Gremium, nicht eine einzelne Person. Staatliches Recht gilt immer; BtMM-Regeln kommen nur ergänzend hinzu.'],
 
 ] as const
 
@@ -74,7 +74,7 @@ const faq = [
 
   ['Was ist BtMM Space Ride?', 'Eine Sprachsteuerung für den ganzen Computer. Internet, KI und Computer sind der offene Raum und der gefährliche Ritt – der Mensch bleibt im Sattel. Die KI schlägt eine klar begrenzte Aktion vor, ein lokaler Policy-Kern prüft Allowlist, Risiko und Kosten, und erst nach Bestätigung darf genau diese eine Aktion laufen. Die KI bekommt keinen freien Zugriff auf Shell, Maus, Tastatur oder Dateisystem.'],
 
-  ['Kann Space Ride schon alles bedienen?', 'Das Ziel ist: alle Programme perfekt bedienen, recherchieren und KI nutzen, mit eigenen Agenten im Hintergrund je Task. Ehrlich zum Stand: Es gibt eine Windows-Testversion. Erlaubte Apps und Webseiten öffnet sie wirklich (Stufe 1), Tippen, Klicken, Screenshot und Lautstärke sind noch Dry-Run mit Rückfrage. Sätze werden zuerst getippt, das Mikrofon kommt als nächster Schritt. Keine Stufe wird übersprungen.'],
+  ['Kann Space Ride schon alles bedienen?', 'Nein – und das wird hier nicht versprochen. Space Ride ist eine Testversion und wächst in geprüften Stufen. Erlaubte Apps und Webseiten können bereits geöffnet werden; weitergehende Aktionen laufen nur nach Bestätigung oder noch als Trockenlauf. Sprache ist lokal mit whisper.cpp und Piper möglich, ElevenLabs nur auf ausdrücklichen Wunsch.'],
 
   ['Welche KI kann ich verwenden?', 'Jede außer OpenAI: Anthropic, jede andere API, Google oder ein lokales Modell. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium. Das Modell ist selbst wählbar, auch ein günstiges als Standard und ein stärkeres nur bewusst für schwierige Fälle. Jede KI ist nur Planer – ein teureres Modell bekommt nicht mehr Rechte.'],
 
@@ -114,7 +114,7 @@ const leitplankenRunden = [
   'Keine heimliche Rangliste von Menschen. Keine Strafe für Langsamkeit. Ruhe ist produktiv. Kreativität braucht Freiheit. Fragen sind erlaubt. Widerspruch ist wertvoll. Gemeinschaft schützt den Einzelnen.',
   'Keine Lüge für einen guten Zweck. Keine versteckten Kosten. Keine Wegwerfprodukte ohne Grund. Reparieren vor Ersetzen. Teilen vor Besitzen. Qualität vor Menge. Mensch vor Gewinn.',
   'Keine Entscheidung ohne Betroffene. Minderheiten werden geschützt. Kinder dürfen Kinder sein. Alte Menschen werden geachtet. Kranke werden nicht ausgeschlossen. Fremde werden nicht gefürchtet. Jeder Mensch zählt.',
-  'Keine Sucht als Geschäftsmodell. Keine Aufmerksamkeit stehlen. Zeit gehört dem Menschen. Aufmerksamkeit ist wertvoll. Ruhe schützt den Geist. Natur heilt mit. Gemeinschaft trägt.',
+  'Keine Sucht als Geschäftsmodell. Keine Aufmerksamkeit stehlen. Zeit gehört dem Menschen. Aufmerksamkeit ist wertvoll. Ruhe schützt den Geist. Gemeinschaft trägt.',
   'Keine Daten als Ware. Privatsphäre ist Würde. Einwilligung muss frei sein. Löschen muss möglich sein. Vergessen ist ein Recht. Erinnerung gehört dem Menschen. Vertrauen wird verdient.',
 ] as const
 
@@ -145,7 +145,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               Space Ride soll den ganzen Computer per Sprache bedienbar machen: alle Programme,
 
-              Recherche und KI-Nutzung, mit eigenen Agenten im Hintergrund je Task. Internet, KI
+              Recherche und KI-Nutzung. Space Ride arbeitet permanent agentisch und parallel im Hintergrund. Internet, KI
 
               und Computer sind der offene Raum und der gefährliche Ritt – du bleibst im Sattel.
 
@@ -191,15 +191,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               noch unsigniert – Windows SmartScreen kann warnen; SHA-256-Prüfsumme liegt
 
-              beim Download). Android-APK ist noch nicht verfügbar und folgt als
-
-              Testversion. Ehrlicher Stand: Windows-Testversion, Sätze werden zuerst getippt, Mikrofon als
-
-              nächster Schritt. Erlaubte Apps und Webseiten öffnet Stufe 1 wirklich, der Rest ist
-
-              Dry-Run mit Rückfrage. BtMM ist noch nicht gegründet, es gibt hier nichts zu kaufen
-
-              und keine Einnahmen.
+              beim Download). Eine Android-Testversion steht für Tester bereit. Sprache läuft standardmäßig lokal mit whisper.cpp und Piper; ElevenLabs wird nur auf ausdrücklichen Wunsch genutzt. BtMM ist noch nicht gegründet – es gibt hier nichts zu kaufen und keine Einnahmen.
 
             </p>
 
@@ -305,9 +297,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <div>
 
-              <h3>3. Du bestätigst, Agenten arbeiten</h3>
+              <h3>3. Du bestätigst, Space Ride arbeitet weiter</h3>
 
-              <p>Bei Risiko fragt Space Ride mit Ziel, Inhalt, Folge und Rückweg nach. Für jeden Task kann ein eigener Agent im Hintergrund arbeiten, damit es schnell vorwärtsgeht – jeder mit eigenem Budget, eigenem Checkpoint und Notaus.</p>
+              <p>Bei Risiko fragt Space Ride mit Ziel, Inhalt, Folge und Rückweg nach. Space Ride arbeitet permanent agentisch und parallel im Hintergrund weiter – mit Kostenlimit, gespeichertem Stand und Notaus.</p>
 
             </div>
 
@@ -334,7 +326,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
           <span className="ed-label">Use Cases</span>
 
-          <h2>Die echten Use Cases</h2>
+          <h2>Anwendungsbereiche</h2>
 
           <div className="ed-cols">
 
@@ -364,7 +356,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
           <p className="ed-hint">
 
-            Die PDF enthält die elf echten Use Cases, jeder nur einmal, Stand 2026-12-19. Die Fassung in allen
+            Die PDF beschreibt die elf Anwendungsbereiche ausführlich. Die Fassung in allen
 
             11 Sprachen mit anklickbarem Inhaltsverzeichnis gibt es auf Anfrage über den Support
 
@@ -652,9 +644,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <div>
 
-              <h3>Telefonagent</h3>
+              <h3>Support-Modul</h3>
 
-              <p>Professioneller Support über Telefon an einen Agenten ist geplant, der möglichst alles über Space Ride weiß. Die Nummer wird hier veröffentlicht, sobald sie wirklich erreichbar ist – bis dahin bitte per E-Mail, damit nichts ins Leere läuft.</p>
+              <p>Das eingebaute Support-Modul ist der Standardweg für Fragen und Probleme. Telefonisch werden nur Fälle aufgenommen, die sich dort nicht klären lassen – etwa bei Barrierefreiheit, einem Sicherheitsvorfall oder einer falschen Abbuchung.</p>
 
             </div>
 
@@ -695,27 +687,13 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
               <strong>Wirtschaften auf Augenhöhe.</strong> Mensch vor Gewinn, ehrlich rechnen,
 
-              kleine Schritte. Space Ride ist Open Source zu Selbstkosten gedacht: jede Person
-
-              zahlt nur ihre eigenen KI-Kosten, ohne Aufschlag, damit möglichst viele es nutzen
-
-              können – als faire Konkurrenz zu teuren Angeboten. Ob später eine geringe Marge
-
-              für Entwicklung und Support dazukommt, entscheidet die Genossenschaft offen, nicht
-
-              das Kleingedruckte.
+              kleine Schritte. Jede Person zahlt nur ihre eigenen KI-Kosten direkt beim gewählten Anbieter, ohne Aufschlag. Später ist eine monatlich kündbare Lizenz mit geringer Marge für Updates, Cloud-Funktionen und Support vorgesehen – ohne Jahrespreise und ohne automatische Verlängerungsfalle.
 
             </p>
 
             <p>
 
-              Über diesen Tab kommst du mit der geplanten Genossenschaft in Kontakt: Space Ride
-
-              schafft Reichweite und Sichtbarkeit für BtMM, und BtMM gibt Space Ride die Werte –
-
-              nur helfen, nicht schaden, gleiche Augenhöhe für Mensch und Maschine, Start in
-
-              Freiburg, Ziel weltweit.
+              BtMM gibt Space Ride die Werte: nur helfen, nicht schaden, Mensch vor Gewinn und ehrlich rechnen – Start in Freiburg, Ziel weltweit.
 
             </p>
 

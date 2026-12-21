@@ -1,28 +1,28 @@
 {
   "meta": {
     "title": "Angebote",
-    "description": "Angebote in BtMM: was Mitglieder einander anbieten, durchsuchbar nach Kategorie und Ort."
+    "description": "Die Angebote von BtMM im Überblick: Körperarbeit, Software und geplante Standbeine – durchsuchbar nach Kategorie und Ort, ohne Werbung und ohne Verkauf."
   },
   "hero": {
     "titel": "Angebote",
-    "untertitel": "Was Mitglieder in BtMM anbieten"
+    "untertitel": "Wirtschaften auf Augenhöhe – ehrlich beschrieben, ohne Werbung"
   },
   "weitere": {
     "titel": "Weitere Angebote",
-    "text": "Weitere Angebote sind in Planung. Bleiben Sie informiert und werden Sie Teil der Bewegung.",
+    "text": "Weitere Angebote entstehen Schritt für Schritt. Was noch nicht verfügbar ist, ist als geplant gekennzeichnet.",
     "cta": "Mitmachen"
   },
   "shop": {
     "titel": "BtMM-Shop",
     "status": "Im Aufbau",
-    "beschreibung": "Der BtMM-Shop wird gerade aufgebaut. Ein öffentlicher Verkauf findet noch nicht statt.",
+    "beschreibung": "Der Shop ist in Vorbereitung. Derzeit findet kein öffentlicher Verkauf statt.",
     "sortimentToggle": "Geplantes Sortiment ansehen",
     "startTitel": "Zum Start: Bio-T-Shirts (Print-on-Demand)",
     "startText": "Bio-Baumwoll-T-Shirts von Stanley/Stella für Erwachsene und Kinder mit BtMM-Motiven – unter anderem Natur und Tiere, spirituelle und symbolische Motive, „We Are All One Family“ und der brennende Lotus – sowie Uni-Bio-Shirts ohne Motiv.",
     "ausbauTitel": "Geplanter Ausbau: Öko-Alltagssortiment",
     "ausbauText": "Nachhaltige Alltagsprodukte im Direktversand, zum Beispiel Wasch- und Reinigungsmittel wie Sonett in Großgebinden, Naturkosmetik und Deos, Naturzahnbürsten sowie Öko-Klebeband und -Stifte.",
     "cta": "Mitmachen",
-    "ctaHinweis": "Interesse am Shop-Start? Über Mitmachen bleibst du auf dem Laufenden."
+    "ctaHinweis": "Interesse am Start? Über die Mitmachen-Seite bleibst du auf dem Laufenden."
   },
   "zehnfinger": {
     "titel": "10-Finger-Trainer",

@@ -17,8 +17,8 @@ const APK = '/app#apk-downloads'
 
 export const SOFTWARE: Record<string, Software> = {
   allkreis: {
-    name: 'Allkreis', slug: 'allkreis', claim: 'die Universe App',
-    lead: 'Allkreis ist die Universe App: der gemeinsame digitale Raum für Gemeinschaft, Aufgaben, Termine, Wissen, Bildung, Zeiterfassung und Entscheidungen. Nur echte Mitglieder testen Allkreis.',
+    name: 'Allkreis', slug: 'allkreis', claim: 'Gemeinschaft, Bildung und Entscheidungen',
+    lead: 'Allkreis ist der gemeinsame digitale Raum von BtMM für Gemeinschaft, Aufgaben, Termine, Wissen, Bildung, Zeiterfassung und Entscheidungen. Getestet wird mit echten Mitgliedern.',
     status: 'Live im Browser. Der Einladungscode bleibt: Neue Konten brauchen immer einen Einladungscode. Login über den Login-Button auf der Startseite oder direkt hier.',
     punkte: [
       ['Gemeinschaft', 'Zellen, Aufgaben, Termine, Nachrichten und Entscheidungen an einem Ort, in elf Sprachen.'],
@@ -33,7 +33,7 @@ export const SOFTWARE: Record<string, Software> = {
   },
   mittelspur: {
     name: 'Mittelspur', slug: 'mittelspur', claim: 'Tagebuch für Stimmung, Körper und Phasen',
-    lead: 'Mittelspur hilft, Stimmung, Schlaf, Medikamente, Ziele, körperliche Gesundheit, Gefühle, Hobbys, soziale Aktivitäten und Nebenwirkungen festzuhalten – mit eigener Symbolbibliothek, Buchstaben und Zahlen.',
+    lead: 'Mittelspur ist ein persönliches Tagebuch für Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten – mit eigener Symbolbibliothek, Buchstaben und Zahlen.',
     status: 'Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen und keine Notfallfunktion. Die ganze Symbolbibliothek steht beim Erstellen und Ändern jeder Aktivität zur Auswahl, dazu das Beispiel SamJo.',
     punkte: [
       ['285 Symbole', 'Eigene weiße Linien auf Lila in 21 Kategorien, von Gefühlen und Phasen bis zu Buchstaben und Zahlen.'],
@@ -47,7 +47,7 @@ export const SOFTWARE: Record<string, Software> = {
   },
   taktwelle: {
     name: 'Taktwelle', slug: 'taktwelle', claim: 'Rhythmus, Takt und Bewegung',
-    lead: 'Taktwelle ist das Software-Standbein für Rhythmus und Bewegung. Das Wellen-Logo bleibt: kleine Spitze, hohe Mitte, tiefes Tal – als weiße Linie auf Lila.',
+    lead: 'Taktwelle verbindet Rhythmus, Takt und Bewegung in einer ruhigen, klaren Oberfläche für Web und Android.',
     status: 'Web-Version live, Gerätetest läuft. Anmeldung mit Google oder E-Mail, Registrierung in Taktwelle selbst.',
     punkte: [
       ['Eigene Anmeldung', 'Gleiche Login-Maske und gleiche Prozedur wie überall, aber kein Einheitslogin: Registrierung je App einzeln.'],
@@ -61,8 +61,8 @@ export const SOFTWARE: Record<string, Software> = {
   },
   wahrerPreis: {
     name: 'Wahrer Preis', slug: 'wahrer-preis', claim: 'was ein Produkt wirklich kostet',
-    lead: 'Wahrer Preis zeigt den wahren Preis: Einkauf, Arbeit, Transport, Verpackung und Folgen ehrlich eingerechnet statt nur den Regalpreis. Preis-Erklär-QR und Glas-Rückgabe-QR sind als Simulation geprüft.',
-    status: 'Teststand. Scanner-Symbol: vier Rahmenecken um die Münze mit dem BtMM-Zeichen, keine Linse und kein Griff.',
+    lead: 'Wahrer Preis macht sichtbar, was ein Produkt wirklich kostet: Einkauf, Arbeit, Transport, Verpackung und Folgen – ehrlich eingerechnet statt nur den Regalpreis zu zeigen.',
+    status: 'Teststand. Preis-Erklär-QR und Glas-Rückgabe-QR sind als Simulation geprüft.',
     punkte: [
       ['Ehrlich rechnen', 'Alle Kosten und Arbeitszeit einrechnen, Qualität vor Menge: Wer billig kauft, kauft zweimal.'],
       ['Intern Selbstkosten', 'Innerhalb von BtMM zum Einkaufs- und Selbstkostenpreis, außen leicht unter Markt, nie unter Kosten.'],
@@ -72,8 +72,8 @@ export const SOFTWARE: Record<string, Software> = {
   },
   energiemanager: {
     name: 'Energiemanager', slug: 'energiemanager', claim: 'Strom verstehen, Kosten senken',
-    lead: 'Energiemanager zeigt PV-Prognose, Grundlast, Speicherstand und Preisniveau und empfiehlt Zeitfenster für Laden, Waschen, Trocknen, Spülen und Heizen – nur Empfehlungen, keine Steuerung.',
-    status: 'Stufe 1: nur Anzeige und Empfehlung, Werte bleiben lokal auf dem Gerät, kein Konto nötig. Web-Version folgt noch.',
+    lead: 'Energiemanager zeigt Photovoltaik-Prognose, Grundlast, Speicherstand und Preisniveau und empfiehlt günstige Zeitfenster für Laden, Waschen, Trocknen, Spülen und Heizen.',
+    status: 'Android-App und Web-Version sind als Testversion verfügbar. Werte bleiben lokal auf dem Gerät, ein Konto ist nicht nötig; Geräte werden nur nach ausdrücklicher Bestätigung geschaltet.',
     punkte: [
       ['Nur empfehlen', 'Energiemanager steuert nichts selbst. Der Mensch entscheidet, wann Geräte laufen.'],
       ['Lokal zuerst', 'Werte bleiben auf dem eigenen Gerät, solange kein Konto und keine Synchronisierung gebraucht werden.'],
@@ -83,8 +83,8 @@ export const SOFTWARE: Record<string, Software> = {
   },
   zehnfingerTrainer: {
     name: 'Zehnfinger-Trainer', slug: 'zehnfinger-trainer', claim: 'ein PC-Programm, keine App',
-    lead: 'Zehnfinger-Trainer ist ein PC-Programm zum Zehnfinger-Schreiben lernen, herunterladbar von der Webseite. Keine App: Tastatur-Symbol mit Tasten als Kreisen, langer Leertaste und geschwungenem Kabel.',
-    status: 'PC-Programm in Vorbereitung, Download folgt hier auf der Webseite. Ehrlich: Der Installer ist noch nicht fertig geprüft.',
+    lead: 'Der Zehnfinger-Trainer ist ein PC-Programm, mit dem sich das Schreiben mit zehn Fingern in Ruhe üben lässt.',
+    status: 'PC-Programm in Vorbereitung. Der geprüfte Download wird hier mit Version und Prüfsumme bereitgestellt.',
     punkte: [
       ['Am PC lernen', 'Große Tastatur, ruhiges Üben, Denken nicht verlernen: erst selbst versuchen, dann Hilfe.'],
       ['Ohne Konto', 'Stufe 1 ohne Konto und ohne Cloud, Fortschritt bleibt auf dem eigenen Rechner.'],
@@ -94,7 +94,7 @@ export const SOFTWARE: Record<string, Software> = {
   },
   pos: {
     name: 'POS', slug: 'pos', claim: 'Kasse für die Standbeine',
-    lead: 'POS ist die Kasse für Unverpackt, Gerichtskisten und die anderen Standbeine: Routenplanung, Schadstellen mit Rabatt und fairer Verteilung, Preisuntergrenze, die Kosten deckt.',
+    lead: 'POS ist die interne Kasse für die Standbeine – mit Routenplanung, fairer Verteilung von Schadstellen und einer Preisuntergrenze, die alle Kosten deckt.',
     status: 'Nur intern. Kein öffentlicher Download und keine öffentliche Registrierung, bis Rollen und Zugriffsrechte geschlossen sind.',
     punkte: [
       ['Fair verteilen', 'Schadstellen werden geprüft, mit Rabatt abgegeben und fair verteilt statt weggeworfen.'],
@@ -104,9 +104,9 @@ export const SOFTWARE: Record<string, Software> = {
     links: [{ label: 'Alle Software-Standbeine', href: '/software', solid: true }],
   },
   kronenhorn: {
-    name: 'Kronenhorn', slug: 'kronenhorn', claim: 'Das Spiel, nach dem du dich sehnst',
-    lead: 'Kronenhorn ist das Spiel-Standbein: Karte, Burg, Türme, Reiter und Wellen. Jede Runde würfelt eine eigene Karte, gleicher Seed ergibt gleiche Karte. Das Horn-Logo ist Samjos Hornsymbol als weiße Linie ohne Schnur.',
-    status: 'Testversion im Browser spielbar, geschlossener Test vorbereitet, noch nichts veröffentlicht und keine Einnahmen. Eigenwerbung nur dezent im Optionen-Menü, keine Werbung im Spielzug.',
+    name: 'Kronenhorn', slug: 'kronenhorn', claim: 'Strategie mit Karte, Burg und Reitern',
+    lead: 'Kronenhorn ist das Strategiespiel von BtMM: Jede Runde entsteht eine eigene Karte mit Burg, Türmen, Reitern und Angriffswellen.',
+    status: 'Testversion im Browser spielbar, geschlossener Test vorbereitet. Noch nichts veröffentlicht, keine Einnahmen und keine Werbung im Spiel.',
     punkte: [
       ['Karte pro Run', 'Gabelungen, Kreuzung, Serpentinen und Bauplätze werden je Runde neu gewürfelt; Tageskarte über das Datum.'],
       ['Bauen und verteidigen', 'Gebäude in der Bauleiste wählen, Bauplatz antippen, Reiter reitet hin und baut. Wellen kommen in Takten, das Horn ruft die nächste für Bonusgold.'],
@@ -206,7 +206,7 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
       <section className="ed-band ed-tint">
         <div className="ed-wrap">
           <span className="ed-label">Software-Standbeine</span>
-          <h2>Jedes Standbein hat seine eigene Webseite</h2>
+          <h2>Weitere Programme von BtMM</h2>
           <div className="ed-cols">
             {andere.map((x) => (
               <div key={x.slug}>
@@ -216,11 +216,11 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
             ))}
             <div>
               <h3><Link href={l('/space-ride')}>Space Ride</Link></h3>
-              <p>Computer per Sprache bedienen, mit Leitplanken</p>
+              <p>Computer und Android per Sprache bedienen – mit klaren Leitplanken</p>
             </div>
             <div>
               <h3><Link href={l('/software')}>Alle Software-Standbeine</Link></h3>
-              <p>Übersicht mit ehrlichem Stand je Standbein</p>
+              <p>Übersicht mit Entwicklungsstand und Zugang</p>
             </div>
           </div>
         </div>
@@ -237,8 +237,8 @@ export function SoftwareUebersicht({ locale }: { locale: string }) {
         <div className="ed-wrap">
           <div>
             <span className="ed-label">Software-Standbeine</span>
-            <h1>Software – <em>jedes Standbein eine eigene Webseite</em></h1>
-            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit. Jede Software hat ihre eigene Seite mit ehrlichem Stand, Download oder Login. Keine Werbung für ganz BtMM.</p>
+            <h1>Software – <em>klar, ehrlich, ohne Werbung</em></h1>
+            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit. Jedes Programm hat eine eigene Seite mit verständlicher Beschreibung, ehrlichem Entwicklungsstand und Zugang zur Testversion. Für BtMM gibt es keine Werbung und keine bezahlte Platzierung.</p>
             <p className="ed-hint">Testversionen, BtMM ist noch nicht gegründet, es gibt hier nichts zu kaufen und keine Einnahmen.</p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>

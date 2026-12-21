@@ -124,7 +124,7 @@ export default async function AngebotePage() {
             </h2>
             <p style={{ lineHeight: 1.7, marginBottom: '1.5rem' }}>
               {locale === 'de'
-                ? 'Körperarbeit, Shop, PC-Programm und alle Softwarelösungen in einer aufklappbaren Liste. Wirtschaften auf Augenhöhe – Start in Freiburg, Ziel weltweit.'
+                ? 'Körperarbeit, Software und geplante Standbeine in einer übersichtlichen Liste – mit ehrlichem Stand zu jedem Angebot. Derzeit findet kein Verkauf statt.'
                 : 'Bodywork, shop, PC program and all software solutions in one expandable list.'}
             </p>
             <AngeboteAccordion locale={locale}>
@@ -135,12 +135,10 @@ export default async function AngebotePage() {
                 Nur unverbindliches Interesse, keine Bestellung, keine Zahlung. */}
             <div style={{ marginTop: '2.5rem', borderTop: '2px solid var(--btb-oliv)', paddingTop: '1.5rem' }}>
               <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-oliv)', marginBottom: '0.75rem' }}>
-                Teststand: Standbeine kombiniert
+                In Vorbereitung: Standbeine kombiniert
               </h2>
               <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
-                Back to Balance + Unverpackt-Wochenkiste und Unverpackt + Bocadillos:
-                Stell dir deine Kiste zusammen und zeig unverbindlich Interesse –
-                keine Bestellung, keine Zahlung.
+                Back to Balance mit Unverpackt-Wochenkiste sowie Unverpackt mit Bocadillos werden vorbereitet. Unverbindliches Interesse ist möglich – keine Bestellung und keine Zahlung.
               </p>
               <Link href={`/${locale}/teststand`} style={{ color: 'var(--btb-rot)', fontWeight: 500 }}>
                 Zum Teststand

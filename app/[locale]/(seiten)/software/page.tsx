@@ -4,8 +4,8 @@ import { SoftwareUebersicht } from '@/components/software/SoftwareSeite'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/software`
-  const titel = 'Software – jedes Standbein eine eigene Webseite'
-  const beschreibung = 'Alle Software-Standbeine von BtMM mit eigener Webseite: Allkreis, Mittelspur, Taktwelle, Wahrer Preis, Energiemanager, Zehnfinger-Trainer als PC-Programm, POS, Kronenhorn mit Ingame-Bildern und Space Ride. Wirtschaften auf Augenhöhe, Start in Freiburg, Ziel weltweit. BtMM ist noch nicht gegründet.'
+  const titel = 'Software – klar, ehrlich, ohne Werbung'
+  const beschreibung = 'Die Software von BtMM im Überblick: Allkreis, Mittelspur, Taktwelle, Wahrer Preis, Energiemanager, Zehnfinger-Trainer, POS, Kronenhorn und Space Ride. Wirtschaften auf Augenhöhe, Start in Freiburg, Ziel weltweit. Testversionen, kein Verkauf.'
   return { title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` }, description: beschreibung, alternates: { canonical: url }, openGraph: { type: 'website', locale: 'de_DE', siteName: 'BtMM – Back to Meaning Maximization', title: titel, description: beschreibung, url } }
 }
 
