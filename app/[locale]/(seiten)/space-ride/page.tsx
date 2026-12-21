@@ -7,7 +7,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
   const titel = 'Space Ride – Sprechen. Zusehen. Eingreifen.'
   const beschreibung =
-    'Space Ride: Stay in the saddle. Dive the Ride. Computer per Sprache steuern, Arbeit live verfolgen und jederzeit übernehmen. Eigene KI, eigene Kosten, klare Leitplanken. Testversion, kein Verkauf.'
+    'Space Ride steuert deinen Computer oder dein Handy per Sprache. Stay in the saddle. Dive the Ride. Arbeit live verfolgen und jederzeit übernehmen. Eigene KI, eigene Kosten, klare Leitplanken. Ehrlicher Teststand, kein Verkauf.'
   return {
     title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` },
     description: beschreibung,
@@ -80,10 +80,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
             <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
             <p className="ed-lead">
-              <strong>Sprechen. Zusehen. Eingreifen.</strong> Space Ride steuert Computer und Android
-              per Sprache, arbeitet permanent agentisch und parallel im
-              Hintergrund – und bleibt dabei jederzeit stoppbar. Du gibst die Richtung
-              vor. Space Ride macht die Schritte sichtbar.
+              <strong>Space Ride steuert deinen Computer oder dein Handy per Sprache.</strong>{' '}
+              Sprechen. Zusehen. Eingreifen. Space Ride arbeitet permanent agentisch und
+              parallel im Hintergrund – und bleibt dabei jederzeit stoppbar. Du gibst die
+              Richtung vor. Space Ride macht die Schritte sichtbar.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               <a className="ed-btn ed-btn-solid" href="https://btmm-space-ride.fly.dev/download/Space-Ride-Installer.exe" download>

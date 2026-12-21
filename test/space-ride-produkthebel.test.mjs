@@ -15,6 +15,8 @@ test('Space Ride: Produkthebel und Vergleich ohne Konkurrenzname', () => {
     'Kostenrechner mit deinen eigenen Zahlen',
     'InteressentenCta',
     'Ich bin interessiert',
+    'Space Ride steuert deinen Computer oder dein Handy per Sprache',
+    'Ehrlicher Teststand',
   ]) {
     assert.ok(seite.includes(s), s)
   }
