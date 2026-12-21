@@ -78,7 +78,7 @@ const faq = [
 
   ['Welche KI kann ich verwenden?', 'Jede außer OpenAI: Anthropic, jede andere API, Google oder ein lokales Modell. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium. Das Modell ist selbst wählbar, auch ein günstiges als Standard und ein stärkeres nur bewusst für schwierige Fälle. Jede KI ist nur Planer – ein teureres Modell bekommt nicht mehr Rechte.'],
 
-  ['Wer bezahlt die KI-Kosten?', 'Jede Person nur ihre eigenen, direkt beim gewählten Anbieter, mit eigenem Konto, eigenem API-Key und eigenen Limits. BtMM betreibt keinen Zwischen-Server, sammelt keine Keys und schlägt nichts auf die API-Kosten auf. Lokale Modelle kosten keine API-Gebühren. Ob später ein kleiner Beitrag für Entwicklung und Support erhoben wird, ist eine getrennte Entscheidung – bis dahin gibt es hier nichts zu kaufen, keine Abos und keine Einnahmen.'],
+  ['Wer bezahlt die KI-Kosten?', 'Jede Person nur ihre eigenen, direkt beim gewählten Anbieter, mit eigenem Konto, eigenem API-Key und eigenen Limits. BtMM betreibt keinen Zwischen-Server, sammelt keine Keys und schlägt nichts auf die API-Kosten auf. Lokale Modelle kosten keine API-Gebühren. Später kann ein Account eine Echtheits- oder BtMM-Lizenz nur als Monatslizenz mit geringer Marge kaufen, monatlich kündbar und ohne Jahrespreise. Support ist erst nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher kann ein einzelner Supportfall nach dem Supportmodell bezahlt werden. Dauerlizenz lohnt sich durch Updates, Cloud und BtMM-Gemeinschaft/Panel. Bis zur Jobcenter-Klärung gibt es hier nichts zu kaufen und keine Abrechnung.'],
 
   ['Wo gehört mein API-Key hin?', 'Nur auf das eigene Gerät: in den verschlüsselten Space-Ride-Vault (Argon2id und XChaCha20-Poly1305) oder den Schlüsselbund des Betriebssystems. Niemals in Chat, E-Mail, Support-Nachricht, GitHub oder Screenshot. Ein versehentlich veröffentlichter Key wird beim Anbieter sofort widerrufen.'],
 
@@ -655,6 +655,14 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <h3>Telefonagent</h3>
 
               <p>Professioneller Support über Telefon an einen Agenten ist geplant, der möglichst alles über Space Ride weiß. Die Nummer wird hier veröffentlicht, sobald sie wirklich erreichbar ist – bis dahin bitte per E-Mail, damit nichts ins Leere läuft.</p>
+
+            </div>
+
+            <div>
+
+              <h3>Faire Support-Lizenz</h3>
+
+              <p>Support ist erst nach 14 Tagen ununterbrochener Monatslizenz inklusive. Wer die Lizenz erst bei einem Problem startet, kann vorher später einen einzelnen Supportfall nach dem Supportmodell bezahlen. Dauerlizenz lohnt sich durch Updates, Cloud und BtMM-Gemeinschaft/Panel. Nur Monatslizenz, monatlich kündbar, keine Jahrespreise. Derzeit kein Verkauf und keine Abrechnung vor Jobcenter-Klärung.</p>
 
             </div>
 
