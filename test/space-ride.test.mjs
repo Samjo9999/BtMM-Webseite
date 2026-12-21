@@ -20,7 +20,7 @@ test('Nav-Label Space Ride in allen Sprachen vorhanden', () => {
 
 test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => {
   for (const marker of [
-    'Stay in the saddle. Ride the open space.',
+    'Dive the Ride',
     'Wirtschaften auf Augenhöhe',
     'Use Cases',
     'Mastering the whole PC, all programs, all software',

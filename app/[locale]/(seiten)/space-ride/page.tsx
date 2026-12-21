@@ -11,7 +11,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
   const beschreibung =
 
-    'BtMM Space Ride: Stay in the saddle. Ride the open space. Sprachsteuerung für den ganzen Computer mit Leitplanken, freier Modellwahl (Anthropic, jede andere API oder lokal; OpenAI ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium), eigenen API-Kosten ohne BtMM-Aufschlag, Use Cases als PDF, FAQ und Support. Testversion, noch nichts zu kaufen. BtMM ist noch nicht gegründet.'
+    'BtMM Space Ride: Dive the Ride. Sprachsteuerung für den ganzen Computer mit Leitplanken, freier Modellwahl (Anthropic, jede andere API oder lokal; OpenAI ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium), eigenen API-Kosten ohne BtMM-Aufschlag, Use Cases als PDF, FAQ und Support. Testversion, noch nichts zu kaufen. BtMM ist noch nicht gegründet.'
 
   return {
 
@@ -137,7 +137,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <span className="ed-label">BtMM · Space Ride</span>
 
-            <h1>Space Ride – <em>Stay in the saddle.</em> Ride the open space.</h1>
+            <h1>Space Ride – <em>Dive the Ride</em></h1>
 
             <p className="ed-lead">
 
