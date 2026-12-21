@@ -263,7 +263,7 @@ export function SoftwareUebersicht({ locale }: { locale: string }) {
             <div>
               <span className="ed-label">Space Ride</span>
               <h3><Link href={l('/space-ride')}>Space Ride – Computer per Sprache bedienen</Link></h3>
-              <p>Dive the Ride. Sprachsteuerung mit Leitplanken, eigener KI und eigenen Kosten.</p>
+              <p>Stay in the saddle. Dive the Ride. Sprachsteuerung mit Leitplanken, eigener KI und eigenen Kosten.</p>
               <p className="ed-hint"><Link href={l('/space-ride/leitplanken')}>Space Ride Leitplanken</Link></p>
             </div>
           </div>
