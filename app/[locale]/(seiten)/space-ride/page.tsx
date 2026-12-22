@@ -1,12 +1,13 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
+import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
   const titel = 'Space Ride – Sprechen. Zusehen. Eingreifen.'
   const beschreibung =
-    'Space Ride: Stay in the saddle. Dive the Ride. Computer per Sprache steuern, Arbeit live verfolgen und jederzeit übernehmen. Eigene KI, eigene Kosten, klare Leitplanken. Testversion, kein Verkauf.'
+    'Space Ride steuert deinen Computer oder dein Handy per Sprache. Stay in the saddle. Dive the Ride. Arbeit live verfolgen und jederzeit übernehmen. Eigene KI, eigene Kosten, klare Leitplanken. Ehrlicher Teststand, kein Verkauf.'
   return {
     title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` },
     description: beschreibung,
@@ -38,6 +39,24 @@ const sicherheit = [
   ['Kosten unter Kontrolle', 'Vor kostenpflichtigen Aufrufen stehen Schätzung, Modell und Limit. Du trägst deine Bremse selbst ein; Tageslimits zählen pro Kalendertag, nicht rollierend.'],
 ] as const
 
+const produkthebel = [
+  ['351 Leitplanken', 'Jede Regel einzeln erklärt und im Leitplanken-Tab prüfbar. Nicht ein Versprechen, sondern ein nachlesbares Regelwerk: Pause vor Folgen, klare Verbote, Notaus.'],
+  ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM schlägt nichts auf und sammelt keine Keys. Standard ist das kleinstmögliche Modell.'],
+  ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
+  ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
+  ['Keine Werbung', 'Keine Werbung für ganz BtMM, kein hoher Markenaufschlag, keine bezahlte Platzierung. Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
+  ['Offenes Gremium', 'Weiterentwicklung entscheidet nicht eine Person allein. Ein offenes Gremium sammelt Rückmeldung, Wünsche und Blitzlichter und stimmt über neue Funktionen ab.'],
+] as const
+
+const vergleich = [
+  ['Kostenmodell', 'Gebündeltes Paket, Preis und Modell vom Anbieter festgelegt', 'Eigene API direkt beim Anbieter, BtMM ohne Aufschlag; Lizenz später nur monatlich'],
+  ['Kontrolle', 'Aktionen laufen oft durch, Korrektur hinterher', 'Pause vor Folgen: Ziel, Inhalt, Kosten und Rückweg werden gezeigt, dein Ja entscheidet'],
+  ['Daten', 'Konto und Verlauf in der Cloud des Anbieters', 'Gedächtnis lokal und verschlüsselt, sichtbar, korrigierbar, löschbar; Cloud nur Durchlauf (§17)'],
+  ['Sprache', 'Cloud-Sprache nach Minuten abgerechnet', 'Lokale Sprache als Ziel: whisper.cpp und Piper ohne Minutenkosten, Teststand ehrlich benannt'],
+  ['Weiterentwicklung', 'Anbieter entscheidet allein über Funktionen', 'Offenes Gremium: Rückmeldung, Wünsche und Abstimmungen über neue Funktionen'],
+  ['Aufmerksamkeit', 'Werbung und Markenaufschlag finanzieren das Produkt', 'Keine Werbung für ganz BtMM, geringer Aufschlag, ehrlich gerechnet'],
+] as const
+
 const faq = [
   ['Was ist Space Ride?', 'Eine Sprachsteuerung für den Computer, die Aufgaben in einzelne geprüfte Schritte zerlegt. Du sprichst, siehst die Arbeit live und kannst jederzeit eingreifen oder übernehmen.'],
   ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion in geprüften Stufen. Ziel bleibt: Mastering the whole PC, all programs, all software – sichere Bedienung des ganzen Computers und aller Programme – versprochen wird nur, was getestet ist.'],
@@ -46,6 +65,7 @@ const faq = [
   ['Geht Android schon?', 'Android-Bedienung ist Teil des Ziels und der Testversion. Vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
   ['Was kostet Space Ride?', 'Tester nutzen ihre eigenen APIs und zahlen direkt beim Anbieter, ohne BtMM-Aufschlag. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise. Preis steht noch nicht fest; derzeit kein Verkauf und keine Abrechnung.'],
   ['Wie funktioniert Support?', 'Das eingebaute Support-Modul ist der Standardweg. Support ist nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher ist ein einzelner Supportfall möglich. Telefonisch werden nur Fälle aufgenommen, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung.'],
+  ['Warum kein Apple oder OpenAI?', 'Aus ethischen Gründen und nach prüfbaren Kriterien: OpenAI ist wegen der Kooperation mit dem Verteidigungsministerium ausgeschlossen. Apple steht für ein geschlossenes Ökosystem mit starker Anbieterbindung und hohem Markenaufschlag; BtMM will offene Schnittstellen, eigene Wahl und Android und Web zuerst. Für andere Firmen gelten dieselben Kriterien statt einer pauschalen Liste.'],
   ['Was passiert bei „Stopp“?', '„Stopp“, „Nein“ und Widerruf brechen jede laufende Aktion sofort ab. Sie schlagen jede Automatik, jederzeit.'],
 ] as const
 
@@ -61,10 +81,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
             <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
             <p className="ed-lead">
-              <strong>Sprechen. Zusehen. Eingreifen.</strong> Space Ride steuert Computer und Android
-              per Sprache, arbeitet permanent agentisch und parallel im
-              Hintergrund – und bleibt dabei jederzeit stoppbar. Du gibst die Richtung
-              vor. Space Ride macht die Schritte sichtbar.
+              <strong>Sprechen, zusehen, eingreifen.</strong> Space Ride steuert deinen
+              Computer oder dein Handy per Sprache, arbeitet permanent agentisch und parallel
+              im Hintergrund und bleibt jederzeit stoppbar. Du gibst die Richtung vor.
+              Space Ride macht die Schritte sichtbar.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               <a className="ed-btn ed-btn-solid" href="https://btmm-space-ride.fly.dev/download/Space-Ride-Installer.exe" download>
@@ -84,6 +104,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               Ehrlicher Teststand: Windows-Testversion, noch unsigniert. Lokale Sprache
               und Android-Bedienung werden eingerichtet und auf Geräten getestet.
               BtMM ist noch nicht gegründet; hier gibt es nichts zu kaufen.
+            </p>
+
+            <p className="ed-lead" style={{ marginTop: 24 }}>
+              Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen – aus ethischen
+              Gründen. Es gibt weitere Firmen, mit denen BtMM nicht zusammenarbeitet. Entscheidend
+              sind nicht Namen, sondern prüfbare Kriterien aus unseren Werten und Leitplanken.
             </p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
@@ -118,6 +144,59 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div><b>Eigene KI</b><span>Anbieter und Modell selbst wählen, Kosten direkt beim Anbieter</span></div>
           <div><b>Permanent agentisch</b><span>parallel im Hintergrund, Stand und Kosten sichtbar</span></div>
           <div><b>Du entscheidest</b><span>Pause vor Folgen, Notaus und Übernahme jederzeit</span></div>
+        </div>
+      </section>
+
+
+      <section className="ed-band" id="produkthebel">
+        <div className="ed-wrap">
+          <span className="ed-label">Produkthebel</span>
+          <h2>Was Space Ride anders macht – ruhig gezeigt</h2>
+          <p className="ed-lead">
+            Keine laute Werbung. Die Hebel stehen hier sachlich nebeneinander, damit du
+            selbst prüfen kannst, ob sie für dich zählen.
+          </p>
+          <div className="ed-cols">
+            {produkthebel.map(([titel, text]) => (
+              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="ed-band" id="vergleich">
+        <div className="ed-wrap">
+          <span className="ed-label">Vergleich ohne Namen</span>
+          <h2>Typische Modelle, sachlich gegenübergestellt</h2>
+          <div style={{ overflowX: 'auto', marginTop: 24 }}>
+            <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 640 }}>
+              <thead>
+                <tr>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Bereich</th>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Übliche Computersteuerung</th>
+                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Space Ride</th>
+                </tr>
+              </thead>
+              <tbody>
+                {vergleich.map(([bereich, ueblich, spaceRide]) => (
+                  <tr key={bereich}>
+                    <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{bereich}</th>
+                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{ueblich}</td>
+                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{spaceRide}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 20 }}>
+            Sachlicher Vergleich typischer Modelle, ohne einen Anbieter zu nennen und ohne
+            Abwertung. Space Ride ist eine Testversion; versprochen wird nur, was getestet ist.
+            Alle Leitplanken stehen im <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>.
+          </p>
+          <div className="ed-ctas" style={{ marginTop: 24 }}>
+            <a className="ed-btn ed-btn-solid" href="#interessiert">Ich bin interessiert</a>
+            <a className="ed-btn ed-btn-line" href="#kostenrechner">Kosten selbst schätzen</a>
+          </div>
         </div>
       </section>
 
@@ -211,6 +290,11 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
             Jobcenter-Klärung kann eine Lizenz angeboten werden.
           </p>
+          <div id="kostenrechner" style={{ marginTop: 36 }}>
+            <h3>Kostenrechner mit deinen eigenen Zahlen</h3>
+            <SpaceRideKostenrechner />
+          </div>
+
         </div>
       </section>
 
@@ -221,6 +305,57 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
           <p>Wie bei Pocket bleibt das Gesamte nur Millisekunden auf Server oder Cloud. Cloud ist nur Durchlauf, kein Speicher. Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar und löschbar. Nichts versprechen, was nicht gehalten werden kann.</p>
         </div></div>
+      </section>
+
+
+      <section className="ed-band" id="werte-partner">
+        <div className="ed-wrap">
+          <span className="ed-label">Werte und Partner</span>
+          <h2>Warum wir mit manchen Firmen nicht zusammenarbeiten</h2>
+          <p className="ed-lead">
+            Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen – aus ethischen
+            Gründen. Das ist keine Abwertung von Menschen, die diese Produkte nutzen. Es ist
+            eine Entscheidung darüber, wessen Regeln, Preise und Interessen in BtMM-Software
+            eingebaut werden.
+          </p>
+          <div className="ed-cols">
+            <div>
+              <h3>OpenAI: Gewalt und Schaden abwenden</h3>
+              <p>
+                OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium
+                und wird in Space Ride nicht angeboten. BtMM-Leitplanken sagen: nur helfen, nicht
+                schaden, Schaden aktiv abwenden und den Menschen vor Gewinn stellen. Eine KI, die
+                zugleich militärischen Zwecken dient, passt nicht zu diesem Anspruch.
+              </p>
+            </div>
+            <div>
+              <h3>Apple: geschlossen statt Augenhöhe</h3>
+              <p>
+                BtMM steht für eigene Wahl, offene Schnittstellen, Reparierbarkeit und geringen
+                Aufschlag statt hohem Markenaufschlag. Ein geschlossenes Ökosystem mit starker
+                Bindung an einen Anbieter, eigenen Regeln für Apps und Zahlung und teuren Geräten
+                widerspricht Wirtschaften auf Augenhöhe. Deshalb gilt bei uns: Android und Web
+                zuerst, kein Zwang in ein einziges System.
+              </p>
+            </div>
+            <div>
+              <h3>Kriterien statt Firmenliste</h3>
+              <p>
+                Für Firmen wie diese prüfen wir: Kooperation mit Militär oder Überwachung,
+                geschlossene Systeme mit Lock-in, Werbung und Verkauf von Aufmerksamkeit, hoher
+                Markenaufschlag ohne erkennbaren Gegenwert, keine prüfbare Löschung oder Zero
+                Data Retention und Entscheidungen ohne Mitsprache der Nutzer. Wer diese Kriterien
+                erfüllt, ist kein Partner für BtMM – unabhängig vom Namen. Wer offen, fair und
+                prüfbar arbeitet, kann es werden.
+              </p>
+            </div>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 24 }}>
+            Sachlich und ohne Abwertung: Andere Menschen dürfen andere Entscheidungen treffen.
+            Space Ride bleibt bei eigener KI-Wahl, eigenen Kosten, lokalen Daten und Leitplanken,
+            die jeder nachlesen kann.
+          </p>
+        </div>
       </section>
 
       <section className="ed-band" id="support">
