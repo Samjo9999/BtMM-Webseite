@@ -29,7 +29,7 @@ const useCases = [
   ['Routine am Computer', 'Dateien finden und sortieren, Termine vorbereiten, Informationen zwischen Programmen übertragen, wiederkehrende Schritte als geprüften Ablauf speichern.'],
   ['Kreative Arbeit', 'Ideen entwickeln, Varianten vergleichen, Bilder, Texte und Präsentationen schrittweise verfeinern – mit deiner Rückmeldung bei jedem Zwischenschritt.'],
   ['Barrierefreiheit', 'Computerbedienung mit weniger Maus- und Tastaturarbeit. Sprache, große Ziele, klare Bestätigungen und ein sichtbarer Notaus senken Hürden im Alltag.'],
-  ['Projekte im Hintergrund', 'Space Ride arbeitet permanent agentisch und parallel im Hintergrund. Fortschritt, Entscheidungen und offene Punkte bleiben gespeichert, damit Arbeit später an derselben Stelle weitergeht.'],
+  ['Projekte im Hintergrund', 'Space Ride arbeitet parallel im Hintergrund. Stand und Kosten bleiben sichtbar, Entscheidungen und offene Punkte gespeichert.'],
 ] as const
 
 const sicherheit = [
@@ -80,10 +80,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div>
             <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
             <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
-            <p className="ed-lead">
-              <strong>Sprechen, zusehen, eingreifen.</strong> Space Ride steuert deinen
-              Computer oder dein Handy per Sprache, arbeitet permanent agentisch und parallel
-              im Hintergrund und bleibt jederzeit stoppbar. Du gibst die Richtung vor.
+            <p className="ed-lead" style={{ maxWidth: '42rem', lineHeight: 1.65 }}>
+              <strong style={{ display: 'block', marginBottom: 12 }}>
+                Sprechen, zusehen, eingreifen.
+              </strong>
+              Space Ride steuert deinen Computer oder dein Handy per Sprache und arbeitet
+              parallel im Hintergrund. Jederzeit stoppbar. Du gibst die Richtung vor.
               Space Ride macht die Schritte sichtbar.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
@@ -142,7 +144,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         <div className="ed-wrap">
           <div><b>Sprache zuerst</b><span>Ziel eingeben, Schritte live verfolgen, jederzeit korrigieren</span></div>
           <div><b>Eigene KI</b><span>Anbieter und Modell selbst wählen, Kosten direkt beim Anbieter</span></div>
-          <div><b>Permanent agentisch</b><span>parallel im Hintergrund, Stand und Kosten sichtbar</span></div>
+          <div><b>Parallel im Hintergrund</b><span>Stand und Kosten sichtbar</span></div>
           <div><b>Du entscheidest</b><span>Pause vor Folgen, Notaus und Übernahme jederzeit</span></div>
         </div>
       </section>
