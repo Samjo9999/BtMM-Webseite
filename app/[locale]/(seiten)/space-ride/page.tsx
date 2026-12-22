@@ -44,7 +44,6 @@ const produkthebel = [
   ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
   ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
   ['Keine Werbung', 'Keine Werbung für ganz BtMM, kein hoher Markenaufschlag, keine bezahlte Platzierung. Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
-  ['Offenes Gremium', 'Weiterentwicklung entscheidet nicht eine Person allein. Ein offenes Gremium sammelt Rückmeldung, Wünsche und Blitzlichter und stimmt über neue Funktionen ab.'],
 ] as const
 
 const vergleich = [
