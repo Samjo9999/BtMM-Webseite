@@ -23,6 +23,10 @@ test('Space Ride: Produkthebel und Vergleich ohne Konkurrenzname', () => {
     'Kriterien statt Firmenliste',
     'Parallel im Hintergrund',
     'Stand und Kosten sichtbar',
+    'Anbieter und Modell selbst',
+    'Kosten direkt beim Anbieter',
+    'Lokale Modelle',
+    'Deine Kontrolle.',
     'geschlossenes Ökosystem',
   ]) {
     assert.ok(seite.includes(s), s)
