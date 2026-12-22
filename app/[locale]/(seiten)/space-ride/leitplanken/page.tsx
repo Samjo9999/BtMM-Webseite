@@ -5,6 +5,8 @@ import { setRequestLocale } from 'next-intl/server'
 import { leitplanken120, leitplanken231, leitplankenRunden } from './leitplanken-data'
 import type { LeitplankenKategorie } from './leitplanken-data'
 
+import { LeitplankenSuche } from '@/components/editorial/LeitplankenSuche'
+
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
 
@@ -80,6 +82,15 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
   const l = (pfad: string) => `/${locale}${pfad}`
 
+  const allePunkte = [
+    ...leitplanken231.flatMap((k) =>
+      k.punkte.map((punkt) => ({ ...punkt, kategorie: k.kategorie, liste: '231' })),
+    ),
+    ...leitplanken120.flatMap((k) =>
+      k.punkte.map((punkt) => ({ ...punkt, kategorie: k.kategorie, liste: '120' })),
+    ),
+  ]
+
   return (
 
     <>
@@ -119,6 +130,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <div className="ed-ctas" style={{ marginTop: 32 }}>
 
               <a className="ed-btn ed-btn-solid" href="#alle-runden">Alle abgenommenen Runden</a>
+
+              <a className="ed-btn ed-btn-line" href="#leitplanken-suchen">Leitplanken suchen</a>
 
               <a className="ed-btn ed-btn-line" href="#leitplanken-231">231 Leitplanken</a>
 
@@ -290,6 +303,29 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </p>
 
           </div>
+
+        </div>
+
+      </section>
+
+
+      <section className="ed-band" id="leitplanken-suchen">
+
+        <div className="ed-wrap">
+
+          <span className="ed-label">Suche</span>
+
+          <h2>Leitplanken durchsuchen</h2>
+
+          <p className="ed-lead">
+
+            Alle 351 Leitplanken stehen auf dieser Seite – durchsuchbar, ohne Download.
+
+            Einfach einen Begriff eingeben, zum Beispiel „Notaus“, „Kinder“ oder „Werbung“.
+
+          </p>
+
+          <LeitplankenSuche punkte={allePunkte} />
 
         </div>
 
