@@ -95,3 +95,14 @@ test('Leitplanken: alle abgenommenen Punkte und Hinweise', () => {
   assert.equal((leitplankenData.match(/"nr":/g) || []).length, 351)
   assert.ok(!leitplankenData.includes('"titel": "Kontakt-Allowlist"'))
 })
+
+test('Leitplanken-Suche: Komponente eingebaut und durchsuchbar', () => {
+  const suche = readFileSync(join(root, 'components/editorial/LeitplankenSuche.tsx'), 'utf8')
+  assert.ok(suche.includes("'use client'"))
+  assert.ok(suche.includes('aria-live'))
+  assert.ok(leitplankenPage.includes('LeitplankenSuche'))
+  assert.ok(leitplankenPage.includes('id="leitplanken-suchen"'))
+  assert.ok(leitplankenPage.includes('Leitplanken durchsuchen'))
+  assert.ok(leitplankenPage.includes('href="#leitplanken-suchen"'))
+  assert.ok(leitplankenPage.includes('Leitplanken suchen'))
+})
