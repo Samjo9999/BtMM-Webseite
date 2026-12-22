@@ -278,10 +278,10 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
     padding: '0.7rem 0.9rem',
     borderRadius: 10,
     border: '1.5px solid rgba(var(--btmm-glow-rgb),0.35)',
-    background: 'var(--btb-weiss)',
+    background: 'var(--paper2)',
     fontFamily: 'inherit',
     fontSize: '0.95rem',
-    color: 'var(--btb-dunkel)',
+    color: 'var(--ink)',
   }
 
   return (
@@ -304,24 +304,24 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
           {orte.map(o => <option key={o} value={o}>{o}</option>)}
         </select>
       </div>
-      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--btb-dunkel)' }}>Was suchst du?</p>
+      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--ink)' }}>Was suchst du?</p>
       <div role="group" aria-label="Art auswählen" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
-        <button onClick={() => { setArt(''); setLebensbereich('') }} aria-pressed={art === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === '' ? 700 : 400, background: art === '' ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: art === '' ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+        <button onClick={() => { setArt(''); setLebensbereich('') }} aria-pressed={art === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === '' ? 700 : 400, background: art === '' ? 'var(--btb-oliv)' : 'var(--paper2)', color: art === '' ? 'var(--btb-weiss)' : 'var(--ink)' }}>
           Alle ({alle.length})
         </button>
         {arten.map(x => (
-          <button key={x.name} onClick={() => { setArt(x.name); setLebensbereich('') }} aria-pressed={art === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === x.name ? 700 : 400, background: art === x.name ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: art === x.name ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+          <button key={x.name} onClick={() => { setArt(x.name); setLebensbereich('') }} aria-pressed={art === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: art === x.name ? 700 : 400, background: art === x.name ? 'var(--btb-oliv)' : 'var(--paper2)', color: art === x.name ? 'var(--btb-weiss)' : 'var(--ink)' }}>
             {x.name} ({x.anzahl})
           </button>
         ))}
       </div>
-      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--btb-dunkel)' }}>Wofür?</p>
+      <p style={{ fontWeight: 700, margin: '0.25rem 0 0.4rem', color: 'var(--ink)' }}>Wofür?</p>
       <div role="group" aria-label="Lebensbereich auswählen" style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
-        <button onClick={() => setLebensbereich('')} aria-pressed={lebensbereich === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === '' ? 700 : 400, background: lebensbereich === '' ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: lebensbereich === '' ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+        <button onClick={() => setLebensbereich('')} aria-pressed={lebensbereich === ''} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === '' ? 700 : 400, background: lebensbereich === '' ? 'var(--btb-oliv)' : 'var(--paper2)', color: lebensbereich === '' ? 'var(--btb-weiss)' : 'var(--ink)' }}>
           Alle Bereiche
         </button>
         {bereiche.map(x => (
-          <button key={x.name} onClick={() => setLebensbereich(x.name)} aria-pressed={lebensbereich === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === x.name ? 700 : 400, background: lebensbereich === x.name ? 'var(--btb-oliv)' : 'var(--btb-weiss)', color: lebensbereich === x.name ? 'var(--btb-weiss)' : 'var(--btb-dunkel)' }}>
+          <button key={x.name} onClick={() => setLebensbereich(x.name)} aria-pressed={lebensbereich === x.name} style={{ ...feldStil, cursor: 'pointer', fontWeight: lebensbereich === x.name ? 700 : 400, background: lebensbereich === x.name ? 'var(--btb-oliv)' : 'var(--paper2)', color: lebensbereich === x.name ? 'var(--btb-weiss)' : 'var(--ink)' }}>
             {x.name} ({x.anzahl})
           </button>
         ))}
@@ -347,7 +347,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
             style={{
               borderRadius: 12,
               border: `2px solid ${isOpen ? 'var(--btb-oliv)' : 'rgba(var(--btmm-glow-rgb),0.3)'}`,
-              background: isOpen ? 'var(--btb-weiss)' : 'rgba(255,255,255,0.5)',
+              background: isOpen ? 'var(--paper2)' : 'color-mix(in srgb, var(--paper2) 55%, transparent)',
               overflow: 'hidden',
               transition: 'border-color 0.3s, background 0.3s',
             }}
@@ -418,7 +418,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                 <h3 style={{
                   fontFamily: 'var(--font-garamond)',
                   fontSize: '1.3rem',
-                  color: 'var(--btb-dunkel)',
+                  color: 'var(--ink)',
                   margin: 0,
                 }}>
                   {angebot.titel}
@@ -458,6 +458,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                 <p style={{
                   fontSize: '0.95rem',
                   lineHeight: 1.7,
+                  color: 'var(--ink)',
                   opacity: 0.8,
                   marginBottom: '1rem',
                 }}>
@@ -475,7 +476,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                   {angebot.details.map((detail, i) => (
                     <li key={i} style={{
                       fontSize: '0.9rem',
-                      color: 'var(--btb-dunkel)',
+                      color: 'var(--ink)',
                       opacity: 0.75,
                       paddingLeft: '1.75rem',
                       position: 'relative',
@@ -495,7 +496,7 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
                 </ul>
 
                 {angebot.hinweis && (
-                  <p style={{ fontSize: '0.95rem', fontStyle: 'italic', color: 'var(--btb-dunkel)', margin: '0 0 1.25rem' }}>
+                  <p style={{ fontSize: '0.95rem', fontStyle: 'italic', color: 'var(--ink)', margin: '0 0 1.25rem' }}>
                     {angebot.hinweis}
                   </p>
                 )}
@@ -563,12 +564,12 @@ export function AngeboteAccordion({ domain = 'b-t-m-m.com', locale = 'de', child
         marginTop: '1.5rem',
         padding: '1.25rem 1.5rem',
         borderRadius: 12,
-        background: 'rgba(255,255,255,0.5)',
+        background: 'var(--paper2)',
         border: '1px dashed var(--btb-oliv)',
         textAlign: 'center',
         opacity: 0.8,
       }}>
-        <p style={{ fontSize: '0.95rem', color: 'var(--btb-dunkel)' }}>
+        <p style={{ fontSize: '0.95rem', color: 'var(--ink)' }}>
           Weitere Angebote sind in Planung. Je mehr Berufe und Fähigkeiten im System vertreten sind, desto breiter wird das Sortiment.
         </p>
         <Link href="/mitmachen" style={{
