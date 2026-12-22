@@ -4,6 +4,15 @@
 html{scroll-behavior:smooth;scroll-padding-top:88px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body.ed-body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
+/* Pergament-Standardhintergrund (BtMM-Marke, 22.12.2026): Papierstruktur unter
+   einer Schicht in Papierfarbe (80 %), damit dunkle Tintenschrift (#2b1630)
+   und Kartenflaechen ueberall klar lesbar bleiben. Im Dark Mode dunkelt
+   dieselbe Schicht (dunkles --paper) das helle Pergament ab, sodass die
+   helle Schrift lesbar bleibt; dunkle Flaechen (z. B. .ed-top, .ed-join)
+   bleiben unveraendert. */
+body.ed-body{background-image:linear-gradient(color-mix(in srgb,var(--paper) 80%,transparent),color-mix(in srgb,var(--paper) 80%,transparent)),url("/images/pergament-hintergrund.webp");background-size:cover;background-position:center top;background-attachment:fixed}
+@media(min-width:1100px){body.ed-body{background-image:linear-gradient(color-mix(in srgb,var(--paper) 80%,transparent),color-mix(in srgb,var(--paper) 80%,transparent)),url("/images/pergament-hintergrund-breit.webp")}}
+@media(max-width:760px){body.ed-body{background-attachment:scroll}}
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{font-weight:400;margin:0;line-height:1.05;letter-spacing:-.015em}
