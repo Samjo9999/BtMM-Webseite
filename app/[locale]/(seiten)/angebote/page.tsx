@@ -115,14 +115,14 @@ export default async function AngebotePage() {
       </section>
 
       {/* Angebote als Akkordeon-Liste, Softwarelösungen sind eigene Einträge darin */}
-      <section id="software" className="section" style={{ background: 'var(--btb-creme)', position: 'relative', overflow: 'hidden' }}>
+      <section id="software" className="section" style={{ background: 'var(--paper)', position: 'relative', overflow: 'hidden' }}>
         <div className="container-btb" style={{ maxWidth: 800, position: 'relative', zIndex: 1 }}>
           <SectionReveal>
             {/* Reihenfolge: zuerst Back to Balance (Liste), darunter Shop und Trainer. */}
-            <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-dunkel)', marginBottom: '0.5rem' }}>
+            <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--ink)', marginBottom: '0.5rem' }}>
               {locale === 'de' ? 'Alle Angebote' : 'All offerings'}
             </h2>
-            <p style={{ lineHeight: 1.7, marginBottom: '1.5rem' }}>
+            <p style={{ lineHeight: 1.7, marginBottom: '1.5rem', color: 'var(--ink)' }}>
               {locale === 'de'
                 ? 'Körperarbeit, Software und geplante Standbeine in einer übersichtlichen Liste – mit ehrlichem Stand zu jedem Angebot. Derzeit findet kein Verkauf statt.'
                 : 'Bodywork, shop, PC program and all software solutions in one expandable list.'}
@@ -132,10 +132,10 @@ export default async function AngebotePage() {
               <ZehnfingerTrainerKarte />
             </AngeboteAccordion>
             <div style={{ marginTop: '2.5rem', borderTop: '2px solid var(--btb-oliv)', paddingTop: '1.5rem' }}>
-              <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-oliv)', marginBottom: '0.75rem' }}>
+              <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--plum)', marginBottom: '0.75rem' }}>
                 Ich bin interessiert
               </h2>
-              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+              <p style={{ lineHeight: 1.7, marginBottom: '1rem', color: 'var(--ink)' }}>
                 Einfach kurz schreiben: „Ich bin interessiert.“ Wir kommen auf dich zu,
                 wenn es so weit ist. Keine Verpflichtung, kein Verkauf und keine
                 Beiträge vor Gründung und Jobcenter-Klärung.
@@ -144,10 +144,10 @@ export default async function AngebotePage() {
                 <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Back%20to%20Balance&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20an%20Back%20to%20Balance%20und%20h%C3%A4tte%20gern%20Kontakt.%0A%0AName%3A%0AAnliegen%3A%0A" style={{ display: 'inline-block', background: '#2b1630', color: '#ffffff', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Back to Balance kontaktieren
                 </a>
-                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Tester%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Tester%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AWas%20ich%20testen%20m%C3%B6chte%3A%0A" style={{ display: 'inline-block', border: '2px solid #2b1630', color: '#2b1630', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
+                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Tester%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Tester%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AWas%20ich%20testen%20m%C3%B6chte%3A%0A" style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Tester werden
                 </a>
-                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20BtMM-Mitglied%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%2C%20BtMM-Mitglied%20zu%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AOrt%3A%0A" style={{ display: 'inline-block', border: '2px solid #2b1630', color: '#2b1630', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
+                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20BtMM-Mitglied%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%2C%20BtMM-Mitglied%20zu%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AOrt%3A%0A" style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Ich bin interessiert: Mitglied werden
                 </a>
               </p>
@@ -155,13 +155,13 @@ export default async function AngebotePage() {
             {/* Teststand: Kombinationen Back to Balance + Unverpackt und Unverpackt + Bocadillos.
                 Nur unverbindliches Interesse, keine Bestellung, keine Zahlung. */}
             <div style={{ marginTop: '2.5rem', borderTop: '2px solid var(--btb-oliv)', paddingTop: '1.5rem' }}>
-              <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--btb-oliv)', marginBottom: '0.75rem' }}>
+              <h2 style={{ fontFamily: 'var(--font-garamond)', color: 'var(--plum)', marginBottom: '0.75rem' }}>
                 In Vorbereitung: Standbeine kombiniert
               </h2>
-              <p style={{ lineHeight: 1.7, marginBottom: '1rem' }}>
+              <p style={{ lineHeight: 1.7, marginBottom: '1rem', color: 'var(--ink)' }}>
                 Back to Balance mit Unverpackt-Wochenkiste sowie Unverpackt mit Bocadillos werden vorbereitet. Unverbindliches Interesse ist möglich – keine Bestellung und keine Zahlung.
               </p>
-              <Link href={`/${locale}/teststand`} style={{ color: 'var(--btb-rot)', fontWeight: 500 }}>
+              <Link href={`/${locale}/teststand`} style={{ color: 'var(--plum)', fontWeight: 500 }}>
                 Zum Teststand
               </Link>
             </div>

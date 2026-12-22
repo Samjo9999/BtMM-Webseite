@@ -8,7 +8,7 @@ const css = `
 .zehnfinger-karte {
   border-radius: 12px;
   border: 2px solid var(--btb-oliv);
-  background: var(--btb-weiss);
+  background: var(--paper2);
   padding: 1.25rem 1.5rem 1.5rem;
   margin-bottom: 1.5rem;
 }
@@ -32,7 +32,7 @@ const css = `
 .zehnfinger-karte__titel {
   font-family: var(--font-garamond);
   font-size: 1.3rem;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   margin: 0 0 0.75rem;
   display: flex;
   align-items: center;
@@ -45,7 +45,7 @@ const css = `
 .zehnfinger-karte__text {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   opacity: 0.8;
   margin: 0 0 1.1rem;
 }

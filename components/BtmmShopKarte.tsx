@@ -6,7 +6,7 @@ const css = `
 .btmm-shop-karte {
   border-radius: 12px;
   border: 2px solid var(--btb-oliv);
-  background: var(--btb-weiss);
+  background: var(--paper2);
   padding: 1.25rem 1.5rem 1.5rem;
   margin-bottom: 1.5rem;
 }
@@ -30,7 +30,7 @@ const css = `
 .btmm-shop-karte__titel {
   font-family: var(--font-garamond);
   font-size: 1.3rem;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   margin: 0 0 0.75rem;
   display: flex;
   align-items: center;
@@ -43,14 +43,14 @@ const css = `
 .btmm-shop-karte__text {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   opacity: 0.8;
   margin: 0 0 1.1rem;
 }
 .btmm-shop-karte details {
   border: 1px solid rgba(var(--btmm-glow-rgb), 0.3);
   border-radius: 10px;
-  background: rgba(255, 255, 255, 0.6);
+  background: var(--paper);
   padding: 0 1.1rem;
   margin: 0 0 1.25rem;
 }
@@ -64,7 +64,7 @@ const css = `
   padding: 0.95rem 0;
   font-weight: 600;
   font-size: 0.95rem;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   font-family: inherit;
 }
 .btmm-shop-karte summary::-webkit-details-marker,
@@ -94,20 +94,20 @@ const css = `
 .btmm-shop-karte__sortiment h3 {
   font-family: var(--font-garamond);
   font-size: 1.05rem;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   margin: 0 0 0.35rem;
 }
 .btmm-shop-karte__sortiment p {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   opacity: 0.8;
   margin: 0;
 }
 .btmm-shop-karte__cta-hinweis {
   font-size: 0.95rem;
   line-height: 1.7;
-  color: var(--btb-dunkel);
+  color: var(--ink);
   opacity: 0.8;
   margin: 0 0 0.75rem;
 }
