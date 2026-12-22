@@ -72,6 +72,7 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       dir={isRtl ? 'rtl' : 'ltr'}
+      data-theme="light"
       className={`${garamond.variable} ${spaceMono.variable}`}
     >
       <head>
