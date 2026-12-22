@@ -4,21 +4,23 @@ import { readFileSync } from 'node:fs'
 
 const lies = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
-test('Space Ride: Produkthebel und Vergleich ohne Konkurrenzname', () => {
+test('Space Ride: Unterschiede und Vergleich ohne Konkurrenzname', () => {
   const seite = lies('app/[locale]/(seiten)/space-ride/page.tsx')
   for (const s of [
-    'Produkthebel',
+    'Was Space Ride anders macht',
     '351 Leitplanken',
     'Vergleich ohne Namen',
     'Übliche Computersteuerung',
     'Sachlicher Vergleich typischer Modelle, ohne einen Anbieter zu nennen',
     'Kostenrechner mit deinen eigenen Zahlen',
-    'InteressentenCta',
-    'Ich bin interessiert',
+    'Space Ride testen',
+    'Download Windows (Testversion)',
+    'Download Android APK (Testversion)',
+    'mit Unternehmen wie Apple oder OpenAI',
     'Space Ride steuert deinen Computer oder dein Handy per Sprache',
     'Ehrlicher Teststand',
     'Sprechen, zusehen, eingreifen',
-    'Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen',
+    'Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen',
     'OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium',
     'Kriterien statt Firmenliste',
     'Parallel im Hintergrund',
@@ -32,13 +34,22 @@ test('Space Ride: Produkthebel und Vergleich ohne Konkurrenzname', () => {
     assert.ok(seite.includes(s), s)
   }
   assert.ok(!seite.toLowerCase().includes('skydive'), 'kein Konkurrenzname')
+  assert.ok(!seite.includes('Ich bin interessiert'), 'keine Interessenten-CTA auf der Space-Ride-Seite')
+  assert.ok(!seite.includes('InteressentenCta'), 'keine InteressentenCta auf der Space-Ride-Seite')
+  assert.ok(!seite.includes('Leitplanken-Tab'), 'Tab heißt nur Leitplanken')
+  assert.ok(!seite.includes('Produkthebel'), 'Begriff Produkthebel entfernt')
+  assert.ok(!seite.includes('Keine laute Werbung'), 'Formulierung entfernt')
+  assert.ok(!seite.includes('BtMM ohne Aufschlag'), 'Formulierung entfernt')
+  assert.ok(!seite.includes('ohne BtMM-Aufschlag'), 'Formulierung entfernt')
+  assert.ok(!seite.includes('schlägt nichts auf'), 'Formulierung entfernt')
+  assert.ok(seite.includes('standardmäßig wird immer das sparsamste für den Anwendungsfall genutzt.'), 'exakter Modellsatz')
 })
 
 test('Kostenrechner: eigene Zahlen, keine Preisgarantie, kein Verkauf', () => {
   const rechner = lies('components/editorial/SpaceRideKostenrechner.tsx')
   for (const s of [
     'Dein Preis pro 1 Mio. Token',
-    'ohne BtMM-Aufschlag',
+    'direkt bei deinem',
     'keine Preisgarantie',
     'Derzeit kein',
     'Verkauf und keine Abrechnung',
@@ -46,4 +57,5 @@ test('Kostenrechner: eigene Zahlen, keine Preisgarantie, kein Verkauf', () => {
     assert.ok(rechner.includes(s), s)
   }
   assert.ok(!rechner.toLowerCase().includes('skydive'), 'kein Konkurrenzname')
+  assert.ok(!rechner.includes('BtMM-Aufschlag'), 'Formulierung entfernt')
 })

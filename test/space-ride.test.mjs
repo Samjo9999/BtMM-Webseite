@@ -66,7 +66,8 @@ const leitplankenData = readFileSync(join(root, 'app/[locale]/(seiten)/space-rid
 
 test('Space Ride Leitplanken hat eigenen Tab in der Navigation', () => {
   assert.match(nav, /href: '\/space-ride\/leitplanken', key: 'spaceRideLeitplanken'/)
-  assert.ok(page.includes('Leitplanken-Tab'))
+  assert.ok(page.includes('Leitplanken'))
+  assert.ok(!page.includes('Leitplanken-Tab'), 'Tab heißt nur Leitplanken')
 })
 
 test('Nav-Label Space Ride Leitplanken in allen Sprachen vorhanden', () => {
@@ -76,7 +77,7 @@ test('Nav-Label Space Ride Leitplanken in allen Sprachen vorhanden', () => {
   }
 })
 
-test('Leitplanken-Tab: alle abgenommenen Punkte und Hinweise', () => {
+test('Leitplanken: alle abgenommenen Punkte und Hinweise', () => {
   for (const marker of [
     'Space Ride Leitplanken',
     'überschneiden sich',
