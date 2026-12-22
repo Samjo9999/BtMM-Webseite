@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
@@ -40,16 +39,15 @@ const sicherheit = [
 ] as const
 
 const produkthebel = [
-  ['351 Leitplanken', 'Jede Regel einzeln erklärt und im Leitplanken-Tab prüfbar. Nicht ein Versprechen, sondern ein nachlesbares Regelwerk: Pause vor Folgen, klare Verbote, Notaus.'],
-  ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM schlägt nichts auf und sammelt keine Keys. Standard ist das kleinstmögliche Modell.'],
+  ['351 Leitplanken', 'Jede Regel einzeln erklärt und unter Leitplanken prüfbar. Nicht ein Versprechen, sondern ein nachlesbares Regelwerk: Pause vor Folgen, klare Verbote, Notaus.'],
+  ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM sammelt keine Keys.'],
   ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
   ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
   ['Keine Werbung', 'Keine Werbung für ganz BtMM, kein hoher Markenaufschlag, keine bezahlte Platzierung. Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
-  ['Offenes Gremium', 'Weiterentwicklung entscheidet nicht eine Person allein. Ein offenes Gremium sammelt Rückmeldung, Wünsche und Blitzlichter und stimmt über neue Funktionen ab.'],
 ] as const
 
 const vergleich = [
-  ['Kostenmodell', 'Gebündeltes Paket, Preis und Modell vom Anbieter festgelegt', 'Eigene API direkt beim Anbieter, BtMM ohne Aufschlag; Lizenz später nur monatlich'],
+  ['Kostenmodell', 'Gebündeltes Paket, Preis und Modell vom Anbieter festgelegt', 'Eigene API direkt beim Anbieter; Lizenz später nur monatlich'],
   ['Kontrolle', 'Aktionen laufen oft durch, Korrektur hinterher', 'Pause vor Folgen: Ziel, Inhalt, Kosten und Rückweg werden gezeigt, dein Ja entscheidet'],
   ['Daten', 'Konto und Verlauf in der Cloud des Anbieters', 'Gedächtnis lokal und verschlüsselt, sichtbar, korrigierbar, löschbar; Cloud nur Durchlauf (§17)'],
   ['Sprache', 'Cloud-Sprache nach Minuten abgerechnet', 'Lokale Sprache als Ziel: whisper.cpp und Piper ohne Minutenkosten, Teststand ehrlich benannt'],
@@ -63,7 +61,7 @@ const faq = [
   ['Welche KI kann ich verwenden?', 'Anthropic, andere APIs, Google oder ein lokales Modell wie Ollama. Anbieter und Modell wählst du selbst, standardmäßig das kleinstmögliche Modell für die Aufgabe. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
   ['Wie funktioniert die Sprache?', 'Ziel ist lokale Sprache auf dem eigenen Gerät: whisper.cpp zum Hören, Piper zum Sprechen, ohne Minutenkosten. Einrichtung und Gerätetest laufen noch; bis dahin gilt dieser Teil als Teststand, nicht als fertige Zusage. ElevenLabs ist nur eine ausdrückliche Wunsch-Option.'],
   ['Geht Android schon?', 'Android-Bedienung ist Teil des Ziels und der Testversion. Vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
-  ['Was kostet Space Ride?', 'Tester nutzen ihre eigenen APIs und zahlen direkt beim Anbieter, ohne BtMM-Aufschlag. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise. Preis steht noch nicht fest; derzeit kein Verkauf und keine Abrechnung.'],
+  ['Was kostet Space Ride?', 'Tester nutzen ihre eigenen APIs und zahlen direkt beim Anbieter. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise. Preis steht noch nicht fest; derzeit kein Verkauf und keine Abrechnung.'],
   ['Wie funktioniert Support?', 'Das eingebaute Support-Modul ist der Standardweg. Support ist nach 14 Tagen ununterbrochener Monatslizenz inklusive; vorher ist ein einzelner Supportfall möglich. Telefonisch werden nur Fälle aufgenommen, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung.'],
   ['Warum kein Apple oder OpenAI?', 'Aus ethischen Gründen und nach prüfbaren Kriterien: OpenAI ist wegen der Kooperation mit dem Verteidigungsministerium ausgeschlossen. Apple steht für ein geschlossenes Ökosystem mit starker Anbieterbindung und hohem Markenaufschlag; BtMM will offene Schnittstellen, eigene Wahl und Android und Web zuerst. Für andere Firmen gelten dieselben Kriterien statt einer pauschalen Liste.'],
   ['Was passiert bei „Stopp“?', '„Stopp“, „Nein“ und Widerruf brechen jede laufende Aktion sofort ab. Sie schlagen jede Automatik, jederzeit.'],
@@ -89,17 +87,17 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               Space Ride macht die Schritte sichtbar.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
-              <a className="ed-btn ed-btn-solid" href="https://btmm-space-ride.fly.dev/download/Space-Ride-Installer.exe" download>
+              <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
                 Windows-Testversion herunterladen
               </a>
               <a className="ed-btn ed-btn-line" href={l('/space-ride/use-cases-pdf')} download>
                 Use Cases als PDF
               </a>
               <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
-                Leitplanken-Tab
+                Leitplanken
               </a>
-              <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Space%20Ride%20testen&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Space%20Ride%20testen.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AGer%C3%A4t%20(Windows%2FAndroid)%3A%0A">
-                Ich bin interessiert: Space Ride testen
+              <a className="ed-btn ed-btn-line" href="#testen">
+                Space Ride testen
               </a>
             </div>
             <p className="ed-hint">
@@ -109,9 +107,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </p>
 
             <p className="ed-lead" style={{ marginTop: 24 }}>
-              Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen – aus ethischen
-              Gründen. Es gibt weitere Firmen, mit denen BtMM nicht zusammenarbeitet. Entscheidend
-              sind nicht Namen, sondern prüfbare Kriterien aus unseren Werten und Leitplanken.
+              Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen –
+              aus ethischen Gründen. Es gibt weitere Firmen, mit denen BtMM nicht
+              zusammenarbeitet. Entscheidend sind nicht Namen, sondern prüfbare Kriterien
+              aus unseren Werten und Leitplanken.
             </p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
@@ -147,22 +146,17 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <span style={{ display: 'block' }}>Deine Kosten.</span>
             <span style={{ display: 'block' }}>Deine Kontrolle.</span>
           </h2>
-          <div><b>Anbieter und Modell selbst</b><span>Du wählst KI-Anbieter und Modell, standardmäßig das kleinstmögliche</span></div>
-          <div><b>Kosten direkt beim Anbieter</b><span>Eigene API, Rechnung direkt dort, BtMM ohne Aufschlag</span></div>
-          <div><b>Lokale Modelle</b><span>whisper.cpp, Piper und lokale KI als Ziel – ehrlich als Teststand benannt</span></div>
-          <div><b>Parallel im Hintergrund</b><span>Stand und Kosten sichtbar, jederzeit stoppbar</span></div>
+          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Anbieter und Modell selbst</b><span style={{ display: 'block', lineHeight: 1.55 }}>Du wählst KI-Anbieter und Modell, standardmäßig wird immer das sparsamste für den Anwendungsfall genutzt.</span></div>
+          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Kosten direkt beim Anbieter</b><span style={{ display: 'block', lineHeight: 1.55 }}>Eigene API, Rechnung direkt dort</span></div>
+          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Lokale Modelle</b><span style={{ display: 'block', lineHeight: 1.55 }}>whisper.cpp, Piper und lokale KI als Ziel – ehrlich als Teststand benannt</span></div>
+          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Parallel im Hintergrund</b><span style={{ display: 'block', lineHeight: 1.55 }}>Stand und Kosten sichtbar, jederzeit stoppbar</span></div>
         </div>
       </section>
 
 
       <section className="ed-band" id="produkthebel">
         <div className="ed-wrap">
-          <span className="ed-label">Produkthebel</span>
           <h2>Was Space Ride anders macht – ruhig gezeigt</h2>
-          <p className="ed-lead">
-            Keine laute Werbung. Die Hebel stehen hier sachlich nebeneinander, damit du
-            selbst prüfen kannst, ob sie für dich zählen.
-          </p>
           <div className="ed-cols">
             {produkthebel.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
@@ -198,10 +192,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <p className="ed-hint" style={{ marginTop: 20 }}>
             Sachlicher Vergleich typischer Modelle, ohne einen Anbieter zu nennen und ohne
             Abwertung. Space Ride ist eine Testversion; versprochen wird nur, was getestet ist.
-            Alle Leitplanken stehen im <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>.
+            Alle Leitplanken stehen unter <a href={l('/space-ride/leitplanken')}>Leitplanken</a>.
           </p>
           <div className="ed-ctas" style={{ marginTop: 24 }}>
-            <a className="ed-btn ed-btn-solid" href="#interessiert">Ich bin interessiert</a>
+            <a className="ed-btn ed-btn-solid" href="#testen">Space Ride testen</a>
             <a className="ed-btn ed-btn-line" href="#kostenrechner">Kosten selbst schätzen</a>
           </div>
         </div>
@@ -240,9 +234,13 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
             ))}
           </div>
-          <p className="ed-hint" style={{ marginTop: 24 }}>
-            Ausführlich in den <a href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a>.
-            Nur Umsetzbares wird versprochen.
+          <div className="ed-ctas" style={{ marginTop: 24 }}>
+            <a className="ed-btn ed-btn-line" href={l('/space-ride/use-cases-pdf')} download>
+              Use Cases als PDF herunterladen
+            </a>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 16 }}>
+            Ausführlich als PDF mit allen Kernfällen. Nur Umsetzbares wird versprochen.
           </p>
         </div>
       </section>
@@ -270,8 +268,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-prose" style={{ marginTop: 28 }}>
             <p>
-              Alle 351 Leitplanken stehen einzeln mit Erklärung im{' '}
-              <a href={l('/space-ride/leitplanken')}>Leitplanken-Tab</a>. Wo Regeln sich
+              Alle 351 Leitplanken stehen einzeln mit Erklärung unter{' '}
+              <a href={l('/space-ride/leitplanken')}>Leitplanken</a>. Wo Regeln sich
               überschneiden, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.
             </p>
             <p>
@@ -289,7 +287,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <span className="ed-label">API-Verwaltung · Preise und Limits</span>
           <h2>Eigene Kosten. Keine Kostenfalle.</h2>
           <div className="ed-cols">
-            <div><h3>Testversion</h3><p>Kostenlos testen. Tester nutzen ihre eigenen APIs und zahlen direkt beim gewählten Anbieter. BtMM schlägt nichts auf und sammelt keine Keys.</p></div>
+            <div><h3>Testversion</h3><p>Kostenlos testen. Tester nutzen ihre eigenen APIs und zahlen direkt beim gewählten Anbieter. BtMM sammelt keine Keys.</p></div>
             <div><h3>Monatslizenz später</h3><p>Echtheits- oder BtMM-Lizenz nur monatlich, mit geringer Marge und monatlich kündbar. Keine Jahrespreise, keine automatische Verlängerungsfalle. Preis noch offen.</p></div>
             <div><h3>Limits selbst setzen</h3><p>Modell, Tages- und Monatslimit bestimmst du. Standard ist das kleinstmögliche Modell; stärkere Modelle nur bewusst für schwierige Aufgaben.</p></div>
           </div>
@@ -320,8 +318,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <span className="ed-label">Werte und Partner</span>
           <h2>Warum wir mit manchen Firmen nicht zusammenarbeiten</h2>
           <p className="ed-lead">
-            Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen – aus ethischen
-            Gründen. Das ist keine Abwertung von Menschen, die diese Produkte nutzen. Es ist
+            Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen –
+            aus ethischen Gründen. Das ist keine Abwertung von Menschen, die diese Produkte nutzen. Es ist
             eine Entscheidung darüber, wessen Regeln, Preise und Interessen in BtMM-Software
             eingebaut werden.
           </p>
@@ -389,7 +387,32 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <InteressentenCta wege={['spaceRide', 'tester', 'mitglied', 'allkreis']} />
+      <section className="ed-band" id="testen">
+        <div className="ed-wrap">
+          <span className="ed-label">Testversion</span>
+          <h2>Space Ride testen</h2>
+          <p className="ed-lead">
+            Lade die Testversion herunter und probiere Space Ride auf deinem eigenen
+            Gerät aus: Windows-Testversion für den Computer, Android-APK fürs Handy.
+          </p>
+          <div className="ed-ctas" style={{ marginTop: 24 }}>
+            <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
+              Download Windows (Testversion)
+            </a>
+            <a className="ed-btn ed-btn-line" href={l('/space-ride/download-apk')} download>
+              Download Android APK (Testversion)
+            </a>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 20 }}>
+            Ehrlicher Teststand: Die Windows-Testversion ist noch unsigniert, die
+            Android-APK ist der Launcher in Version 0.1.3; der Gerätetest läuft noch.
+            Lokale Sprache und Android-Bedienung werden eingerichtet und auf Geräten
+            getestet. Kein Verkauf, keine Beiträge und keine Abrechnung – erst nach
+            Jobcenter-Klärung kann eine Lizenz angeboten werden. Tester nutzen ihre
+            eigenen APIs und zahlen direkt beim Anbieter.
+          </p>
+        </div>
+      </section>
 
       <section className="ed-band" id="werte">
         <div className="ed-wrap">

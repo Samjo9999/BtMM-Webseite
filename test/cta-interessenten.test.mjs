@@ -11,9 +11,12 @@ test('Interessentenliste: einfach, ohne Druck, ohne Verkauf', () => {
   }
 })
 
-test('CTAs sind auf Startseite, Space Ride, Software und Angebote eingebunden', () => {
+test('CTAs sind auf Startseite, Software und Angebote eingebunden; Space Ride hat Test-CTA', () => {
   assert.ok(lies('content/editorial-html/index.html').includes('Interessentenliste, ganz einfach'))
-  assert.ok(lies('app/[locale]/(seiten)/space-ride/page.tsx').includes('InteressentenCta'))
+  const spaceRide = lies('app/[locale]/(seiten)/space-ride/page.tsx')
+  assert.ok(!spaceRide.includes('InteressentenCta'), 'Space Ride ohne InteressentenCta')
+  assert.ok(spaceRide.includes('Space Ride testen'), 'Space Ride mit Test-CTA')
+  assert.ok(spaceRide.includes('Download Android APK (Testversion)'), 'Space Ride mit APK-Download')
   assert.ok(lies('components/software/SoftwareSeite.tsx').includes('InteressentenCta'))
   assert.ok(lies('app/[locale]/(seiten)/angebote/page.tsx').includes('Back to Balance kontaktieren'))
 })

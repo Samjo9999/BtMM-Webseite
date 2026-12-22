@@ -73,7 +73,7 @@ export function SpaceRideKostenrechner() {
       <p className="ed-lead" style={{ marginTop: 24 }} aria-live="polite">
         Geschätzte API-Kosten: <strong>{tag.toFixed(2).replace('.', ',')} € pro Tag</strong>,{' '}
         <strong>{monat.toFixed(2).replace('.', ',')} € pro Monat</strong> – direkt bei deinem
-        Anbieter, ohne BtMM-Aufschlag.
+        Anbieter.
       </p>
       <p className="ed-hint">
         Nur eine Schätzung mit deinen eigenen Zahlen, keine Preisgarantie. Lokale Sprache mit
