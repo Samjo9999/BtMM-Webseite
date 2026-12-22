@@ -21,6 +21,8 @@ test('Space Ride: Produkthebel und Vergleich ohne Konkurrenzname', () => {
     'Wir arbeiten prinzipiell nicht mit Apple oder OpenAI zusammen',
     'OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium',
     'Kriterien statt Firmenliste',
+    'Parallel im Hintergrund',
+    'Stand und Kosten sichtbar',
     'geschlossenes Ökosystem',
   ]) {
     assert.ok(seite.includes(s), s)
