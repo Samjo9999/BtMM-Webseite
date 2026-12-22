@@ -19,20 +19,6 @@ export async function generateMetadata(): Promise<Metadata> {
   }
 }
 
-const SOFTWARE_BUTTON: Record<string, string> = {
-  de: 'Softwarelösungen ansehen',
-  en: 'View software solutions',
-  es: 'Ver soluciones de software',
-  fr: 'Voir les solutions logicielles',
-  pt: 'Ver soluções de software',
-  ru: 'Смотреть программные решения',
-  zh: '查看软件方案',
-  ja: 'ソフトウェアソリューションを見る',
-  hi: 'सॉफ़्टवेयर समाधान देखें',
-  bn: 'সফটওয়্যার সমাধান দেখুন',
-  ar: 'عرض حلول البرمجيات',
-}
-
 export default async function AngebotePage() {
   const tHero = await getTranslations('heroBilder')
   const t = await getTranslations('angebote')
@@ -59,7 +45,7 @@ export default async function AngebotePage() {
           src={HERO.h07}
           alt={tHero('h07')}
         />
-        <div className="hero-text" style={{ maxWidth: 680, position: 'relative', zIndex: 2 }}>
+        <div className="hero-text angebote-hero" style={{ maxWidth: 560, position: 'relative', zIndex: 2 }}>
           <SectionReveal>
             <h1 style={{
               fontFamily: 'var(--font-garamond)',
@@ -78,37 +64,6 @@ export default async function AngebotePage() {
               textShadow: '0 1px 4px rgba(0,0,0,0.4)',
             }}>
               {t('hero.untertitel')}
-            </p>
-            <p style={{ marginTop: '1.5rem' }}>
-              <Link
-                href={`/${locale}/angebote#software`}
-                style={{
-                  display: 'inline-block',
-                  background: '#2b1630',
-                  color: '#ffffff',
-                  padding: '0.8rem 1.4rem',
-                  borderRadius: 999,
-                  fontWeight: 700,
-                  textDecoration: 'none',
-                }}
-              >
-                {SOFTWARE_BUTTON[locale] ?? SOFTWARE_BUTTON.en}
-              </Link>{' '}
-              <Link
-                href={`/${locale}/software`}
-                style={{
-                  display: 'inline-block',
-                  background: 'transparent',
-                  color: 'var(--btb-creme)',
-                  border: '2px solid var(--btb-creme)',
-                  padding: '0.8rem 1.4rem',
-                  borderRadius: 999,
-                  fontWeight: 700,
-                  textDecoration: 'none',
-                }}
-              >
-                Software
-              </Link>
             </p>
           </SectionReveal>
         </div>
