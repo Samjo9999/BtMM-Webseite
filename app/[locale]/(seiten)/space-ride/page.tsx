@@ -140,12 +140,17 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <section className="ed-facts" aria-label="Space Ride in vier Punkten">
+      <section className="ed-facts" aria-label="Space Ride USPs auf einen Blick">
         <div className="ed-wrap">
-          <div><b>Sprache zuerst</b><span>Ziel eingeben, Schritte live verfolgen, jederzeit korrigieren</span></div>
-          <div><b>Eigene KI</b><span>Anbieter und Modell selbst wählen, Kosten direkt beim Anbieter</span></div>
-          <div><b>Parallel im Hintergrund</b><span>Stand und Kosten sichtbar</span></div>
-          <div><b>Du entscheidest</b><span>Pause vor Folgen, Notaus und Übernahme jederzeit</span></div>
+          <h2 style={{ gridColumn: '1 / -1', lineHeight: 1.25, margin: 0 }}>
+            <span style={{ display: 'block' }}>Deine KI.</span>
+            <span style={{ display: 'block' }}>Deine Kosten.</span>
+            <span style={{ display: 'block' }}>Deine Kontrolle.</span>
+          </h2>
+          <div><b>Anbieter und Modell selbst</b><span>Du wählst KI-Anbieter und Modell, standardmäßig das kleinstmögliche</span></div>
+          <div><b>Kosten direkt beim Anbieter</b><span>Eigene API, Rechnung direkt dort, BtMM ohne Aufschlag</span></div>
+          <div><b>Lokale Modelle</b><span>whisper.cpp, Piper und lokale KI als Ziel – ehrlich als Teststand benannt</span></div>
+          <div><b>Parallel im Hintergrund</b><span>Stand und Kosten sichtbar, jederzeit stoppbar</span></div>
         </div>
       </section>
 
