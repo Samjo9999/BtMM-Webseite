@@ -85,6 +85,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               Sag, was du erledigen willst. Space Ride bedient dafür deinen Computer oder
               dein Handy, und du siehst jeden Schritt. Mit „Stopp“ hältst du alles sofort an.
             </p>
+            <p style={{ maxWidth: '42rem', lineHeight: 1.65 }}>
+              Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen – aus ethischen Gründen. Es gibt weitere Firmen, mit denen BtMM nicht zusammenarbeitet. Entscheidend sind nicht Namen, sondern prüfbare Kriterien aus unseren Werten und Leitplanken.
+            </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
                 Windows-Testversion herunterladen
@@ -234,18 +237,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <p className="ed-hint" style={{ marginTop: 16 }}>
             Ausführlich als PDF mit allen Kernfällen. Nur Umsetzbares wird versprochen.
           </p>
-        </div>
-      </section>
-
-      <section className="ed-band" id="android">
-        <div className="ed-wrap">
-          <span className="ed-label">Android</span>
-          <h2>Space Ride auch auf Android</h2>
-          <div className="ed-cols">
-            <div><h3>Handy per Sprache</h3><p>Ziel ist, auch das Android-Smartphone per Sprache zu bedienen: Apps öffnen, Informationen finden, Aufgaben vorbereiten und Schritte live verfolgen.</p></div>
-            <div><h3>Du bleibst im Sattel</h3><p>Senden, Käufe, Berechtigungen und sensible Freigaben bleiben bestätigungspflichtig. „Stopp“ und Übernahme auf dem Gerät haben immer Vorrang.</p></div>
-            <div><h3>Ehrlicher Teststand</h3><p>Eine Android-Testversion ist gebaut. Der Test auf einem echten Gerät steht noch aus; vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen.</p></div>
-          </div>
         </div>
       </section>
 
