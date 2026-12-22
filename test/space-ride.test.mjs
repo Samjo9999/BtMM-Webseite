@@ -42,7 +42,7 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'use-cases-pdf',
     'office@b-t-m-m.com',
     'Vertrauen wird verdient',
-    'Keine Werbung gilt für ganz BtMM',
+    'gibt es keine Werbung und keine bezahlte Platzierung',
     'Leitplanken – alle abgenommenen Runden',
     '§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis',
     'Wie bei Pocket bleibt das Gesamte nur Millisekunden',

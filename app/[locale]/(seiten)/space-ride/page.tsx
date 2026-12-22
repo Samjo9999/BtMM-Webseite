@@ -43,7 +43,7 @@ const produkthebel = [
   ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM sammelt keine Keys.'],
   ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
   ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
-  ['Keine Werbung', 'Keine Werbung für ganz BtMM, kein hoher Markenaufschlag, keine bezahlte Platzierung. Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
+  ['Werbung nur nach außen', 'Extern wirbt BtMM, damit BtMM überhaupt bekannt wird. Intern – im eigenen Katalog und bei der Platzierung – gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Markenaufschlag; Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
 ] as const
 
 const vergleich = [
@@ -52,7 +52,7 @@ const vergleich = [
   ['Daten', 'Konto und Verlauf in der Cloud des Anbieters', 'Gedächtnis lokal und verschlüsselt, sichtbar, korrigierbar, löschbar; Cloud nur Durchlauf (§17)'],
   ['Sprache', 'Cloud-Sprache nach Minuten abgerechnet', 'Lokale Sprache als Ziel: whisper.cpp und Piper ohne Minutenkosten, Teststand ehrlich benannt'],
   ['Weiterentwicklung', 'Anbieter entscheidet allein über Funktionen', 'Offenes Gremium: Rückmeldung, Wünsche und Abstimmungen über neue Funktionen'],
-  ['Aufmerksamkeit', 'Werbung und Markenaufschlag finanzieren das Produkt', 'Keine Werbung für ganz BtMM, geringer Aufschlag, ehrlich gerechnet'],
+  ['Aufmerksamkeit', 'Werbung und Markenaufschlag finanzieren das Produkt', 'Werbung nur extern, intern keine Werbung und keine bezahlte Platzierung; geringer Aufschlag, ehrlich gerechnet'],
 ] as const
 
 const faq = [
@@ -303,9 +303,51 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
+      <section className="ed-band" id="lizenz">
+        <div className="ed-wrap">
+          <span className="ed-label">Lizenz</span>
+          <h2>Was die Lizenz beinhaltet – und was nicht</h2>
+          <p className="ed-lead">
+            Space Ride selbst läuft auf deinem Gerät, mit deiner eigenen KI und deinen
+            eigenen Kosten. Die Lizenz schaltet die Dienste frei, die darüber
+            hinausgehen – ehrlich aufgelistet, ohne Kleingedrucktes.
+          </p>
+          <div className="ed-cols">
+            <div>
+              <h3>Das ist enthalten</h3>
+              <p>
+                Alle Updates, das eingebaute Support-Modul und die Cloud-Funktionen.
+                Bei der BtMM-Lizenz kommt der Zugang zu Gremium und Community dazu,
+                die über neue Funktionen mitentscheiden.
+              </p>
+            </div>
+            <div>
+              <h3>Nur monatlich</h3>
+              <p>
+                Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine
+                Verlängerungsfalle. Du entscheidest jeden Monat neu – läuft die Lizenz
+                aus, endet sie einfach.
+              </p>
+            </div>
+            <div>
+              <h3>Support ab 14 Tagen</h3>
+              <p>
+                Der Support ist nach 14 Tagen ununterbrochener Lizenz inklusive.
+                Ohne Lizenz gilt mindestens 14 Tage Wartezeit auf Support.
+              </p>
+            </div>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 24 }}>
+            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
+            Jobcenter-Klärung kann eine Lizenz angeboten werden. Der Preis steht
+            noch nicht fest.
+          </p>
+        </div>
+      </section>
+
       <section className="ed-band" id="werte-detail">
         <div className="ed-wrap"><div className="ed-prose">
-          <p>Keine Werbung gilt für ganz BtMM, kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p>
+          <p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p>
           <h3>Leitplanken – alle abgenommenen Runden</h3>
           <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
           <p>Wie bei Pocket bleibt das Gesamte nur Millisekunden auf Server oder Cloud. Cloud ist nur Durchlauf, kein Speicher. Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar und löschbar. Nichts versprechen, was nicht gehalten werden kann.</p>
