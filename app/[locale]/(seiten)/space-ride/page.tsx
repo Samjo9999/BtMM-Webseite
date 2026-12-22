@@ -82,9 +82,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <strong style={{ display: 'block', marginBottom: 12 }}>
                 Sprechen, zusehen, eingreifen.
               </strong>
-              Space Ride steuert deinen Computer oder dein Handy per Sprache und arbeitet
-              parallel im Hintergrund. Jederzeit stoppbar. Du gibst die Richtung vor.
-              Space Ride macht die Schritte sichtbar.
+              Sag, was du erledigen willst. Space Ride bedient dafür deinen Computer oder
+              dein Handy, und du siehst jeden Schritt. Mit „Stopp“ hältst du alles sofort an.
             </p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
@@ -101,16 +100,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               </a>
             </div>
             <p className="ed-hint">
-              Ehrlicher Teststand: Windows-Testversion, noch unsigniert. Lokale Sprache
-              und Android-Bedienung werden eingerichtet und auf Geräten getestet.
-              BtMM ist noch nicht gegründet; hier gibt es nichts zu kaufen.
-            </p>
-
-            <p className="ed-lead" style={{ marginTop: 24 }}>
-              Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen –
-              aus ethischen Gründen. Es gibt weitere Firmen, mit denen BtMM nicht
-              zusammenarbeitet. Entscheidend sind nicht Namen, sondern prüfbare Kriterien
-              aus unseren Werten und Leitplanken.
+              Testversion: Die Windows-Version ist noch unsigniert, Sprache ohne Cloud und die
+              Android-Bedienung sind noch im Aufbau. Zu kaufen gibt es nichts, BtMM ist noch
+              nicht gegründet.
             </p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
@@ -132,8 +124,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <div style={{ color: '#ffffff', opacity: 0.7, fontSize: 14 }}>Start in Freiburg, Ziel weltweit</div>
             </div>
             <p style={{ marginTop: 20 }}>
-              Der Ritt durch den offenen Raum: Internet, KI und Computer – schnell,
-              aber mit Leitplanken und beiden Füßen auf dem Boden.
+              Schnell unterwegs mit Internet, KI und Computer, mit Leitplanken und beiden
+              Füßen auf dem Boden.
             </p>
           </div>
         </div>
@@ -156,7 +148,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
       <section className="ed-band" id="produkthebel">
         <div className="ed-wrap">
-          <h2>Was Space Ride anders macht – ruhig gezeigt</h2>
+          <h2>Was Space Ride anders macht</h2>
           <div className="ed-cols">
             {produkthebel.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
@@ -190,8 +182,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </table>
           </div>
           <p className="ed-hint" style={{ marginTop: 20 }}>
-            Sachlicher Vergleich typischer Modelle, ohne einen Anbieter zu nennen und ohne
-            Abwertung. Space Ride ist eine Testversion; versprochen wird nur, was getestet ist.
+            Verglichen werden typische Modelle, keine einzelnen Anbieter. Space Ride ist eine
+            Testversion; versprochen wird nur, was getestet ist.
             Alle Leitplanken stehen unter <a href={l('/space-ride/leitplanken')}>Leitplanken</a>.
           </p>
           <div className="ed-ctas" style={{ marginTop: 24 }}>
@@ -204,7 +196,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band" id="nutzen">
         <div className="ed-wrap">
           <span className="ed-label">Nutzen</span>
-          <h2>Arbeiten im Tempo deiner Gedanken</h2>
+          <h2>Was du davon hast</h2>
           <div className="ed-cols">
             {nutzen.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
@@ -228,7 +220,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band" id="use-cases">
         <div className="ed-wrap">
           <span className="ed-label">Use Cases</span>
-          <h2>Konkrete Aufgaben, keine Show</h2>
+          <h2>Wofür du Space Ride nutzen kannst</h2>
           <div className="ed-cols">
             {useCases.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
@@ -252,7 +244,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div className="ed-cols">
             <div><h3>Handy per Sprache</h3><p>Ziel ist, auch das Android-Smartphone per Sprache zu bedienen: Apps öffnen, Informationen finden, Aufgaben vorbereiten und Schritte live verfolgen.</p></div>
             <div><h3>Du bleibst im Sattel</h3><p>Senden, Käufe, Berechtigungen und sensible Freigaben bleiben bestätigungspflichtig. „Stopp“ und Übernahme auf dem Gerät haben immer Vorrang.</p></div>
-            <div><h3>Ehrlicher Teststand</h3><p>Eine Android-Testversion ist gebaut. Der Gerätetest auf Samjos Fairphone steht noch aus; vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen.</p></div>
+            <div><h3>Ehrlicher Teststand</h3><p>Eine Android-Testversion ist gebaut. Der Test auf einem echten Gerät steht noch aus; vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen.</p></div>
           </div>
         </div>
       </section>
@@ -273,8 +265,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               überschneiden, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.
             </p>
             <p>
-              <strong>§17:</strong> Cloud ist nur Durchlauf für Millisekunden, kein Speicher.
-              Das Gedächtnis bleibt lokal und verschlüsselt. Bei fremden Anbietern wird
+              <strong>§17:</strong> Cloud ist nur Durchlauf, kein Speicher. Daten liegen dort nur Millisekunden.
+              Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar
+              und löschbar. Nichts versprechen, was nicht gehalten werden kann. Bei fremden Anbietern wird
               Löschung nur versprochen, wenn sie vertraglich zugesichert ist, etwa durch
               Zero Data Retention, oder wenn lokal verarbeitet wird.
             </p>
@@ -292,9 +285,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <div><h3>Limits selbst setzen</h3><p>Modell, Tages- und Monatslimit bestimmst du. Standard ist das kleinstmögliche Modell; stärkere Modelle nur bewusst für schwierige Aufgaben.</p></div>
           </div>
           <p className="ed-hint" style={{ marginTop: 24 }}>
-            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
-            Jobcenter-Klärung kann eine Lizenz angeboten werden.
-          </p>
+            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. </p>
           <div id="kostenrechner" style={{ marginTop: 36 }}>
             <h3>Kostenrechner mit deinen eigenen Zahlen</h3>
             <SpaceRideKostenrechner />
@@ -310,7 +301,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <p className="ed-lead">
             Space Ride selbst läuft auf deinem Gerät, mit deiner eigenen KI und deinen
             eigenen Kosten. Die Lizenz schaltet die Dienste frei, die darüber
-            hinausgehen – ehrlich aufgelistet, ohne Kleingedrucktes.
+            hinausgehen.
           </p>
           <div className="ed-cols">
             <div>
@@ -338,8 +329,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </div>
           </div>
           <p className="ed-hint" style={{ marginTop: 24 }}>
-            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Erst nach
-            Jobcenter-Klärung kann eine Lizenz angeboten werden. Der Preis steht
+            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Der Preis steht
             noch nicht fest.
           </p>
         </div>
@@ -348,9 +338,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band" id="werte-detail">
         <div className="ed-wrap"><div className="ed-prose">
           <p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p>
-          <h3>Leitplanken – alle abgenommenen Runden</h3>
-          <h3>§17. Nur Millisekunden in der Cloud – trotzdem Gedächtnis</h3>
-          <p>Wie bei Pocket bleibt das Gesamte nur Millisekunden auf Server oder Cloud. Cloud ist nur Durchlauf, kein Speicher. Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar und löschbar. Nichts versprechen, was nicht gehalten werden kann.</p>
         </div></div>
       </section>
 
@@ -360,10 +347,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <span className="ed-label">Werte und Partner</span>
           <h2>Warum wir mit manchen Firmen nicht zusammenarbeiten</h2>
           <p className="ed-lead">
-            Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen –
-            aus ethischen Gründen. Das ist keine Abwertung von Menschen, die diese Produkte nutzen. Es ist
-            eine Entscheidung darüber, wessen Regeln, Preise und Interessen in BtMM-Software
-            eingebaut werden.
+            Mit Apple und OpenAI arbeiten wir aus ethischen Gründen nicht zusammen. Es geht
+            darum, wessen Regeln, Preise und Interessen in BtMM-Software eingebaut werden.
           </p>
           <div className="ed-cols">
             <div>
@@ -398,9 +383,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </div>
           </div>
           <p className="ed-hint" style={{ marginTop: 24 }}>
-            Sachlich und ohne Abwertung: Andere Menschen dürfen andere Entscheidungen treffen.
-            Space Ride bleibt bei eigener KI-Wahl, eigenen Kosten, lokalen Daten und Leitplanken,
-            die jeder nachlesen kann.
+            Wer diese Produkte nutzt, wird dafür nicht abgewertet.
           </p>
         </div>
       </section>
@@ -449,8 +432,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             Ehrlicher Teststand: Die Windows-Testversion ist noch unsigniert, die
             Android-APK ist der Launcher in Version 0.1.3; der Gerätetest läuft noch.
             Lokale Sprache und Android-Bedienung werden eingerichtet und auf Geräten
-            getestet. Kein Verkauf, keine Beiträge und keine Abrechnung – erst nach
-            Jobcenter-Klärung kann eine Lizenz angeboten werden. Tester nutzen ihre
+            getestet. Kein Verkauf, keine Beiträge und keine Abrechnung. Tester nutzen ihre
             eigenen APIs und zahlen direkt beim Anbieter.
           </p>
         </div>
