@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
+import { MittelspurFilm } from '@/components/software/MittelspurFilm'
 import { MittelspurFoto, MittelspurKrise, MittelspurTabs } from '@/components/software/MittelspurKopf'
 import '../space-ride/space-ride.css'
 import './mittelspur.css'
@@ -24,8 +25,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
   return (
     <>
-      <section className="ms-hero">
+      <section className="ms-hero ms-hero-film">
         <div className="ms-hero-text">
+          <MittelspurFilm />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <div className="ms-logo"><img src="/images/mittelspur-pfeil.webp" width={253} height={598} alt="" /></div>
           <div>
