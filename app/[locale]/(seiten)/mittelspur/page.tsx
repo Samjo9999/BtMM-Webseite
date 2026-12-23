@@ -1,7 +1,9 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
+import { MittelspurFoto, MittelspurKrise, MittelspurTabs } from '@/components/software/MittelspurKopf'
 import '../space-ride/space-ride.css'
 import './mittelspur.css'
 
@@ -35,7 +37,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </div>
           </div>
         </div>
+        <MittelspurFoto />
       </section>
+
+      <MittelspurTabs aktiv="/mittelspur" locale={locale} />
 
       <section className="ed-band" id="so-funktioniert-es">
         <div className="ed-wrap">
@@ -54,16 +59,19 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band ed-tint" aria-label="Für wen Mittelspur gedacht ist">
         <div className="ed-wrap sr-drei">
           <div>
-            <h2>Für dich</h2>
+            <h2>Selbstentwicklung</h2>
             <p>Zur Selbstbeobachtung und Selbstentwicklung. Kleine Einträge, ehrlich geführt, machen Entwicklung sichtbar.</p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/selbstentwicklung`}>Mehr zur Selbstentwicklung</Link></p>
           </div>
           <div>
             <h2>In Behandlung</h2>
             <p>Du hältst deinen Verlauf in deinen Worten und Symbolen fest und zeigst ausgewählte Einträge, wenn du möchtest. Mittelspur ergänzt eine Behandlung, ersetzt sie aber nicht.</p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/patienten`}>Mehr für Patientinnen und Patienten</Link></p>
           </div>
           <div>
             <h2>In der Praxis</h2>
             <p>Therapeutinnen, Therapeuten, Ärztinnen und Ärzte sehen freigegebene Verläufe auch zwischen zwei Terminen. Das ist optional: Niemand muss laufend mitlesen, und es ist kein Notfalldienst.</p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/fachpersonal`}>Mehr für Fachpersonal</Link></p>
           </div>
         </div>
       </section>
@@ -82,19 +90,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <section className="ed-band ed-tint ms-krise" id="krise">
-        <div className="ed-wrap">
-          <div className="sr-kopf">
-            <h2>Hilfe in einer Krise</h2>
-            <p>Mittelspur hat keine Notfallfunktion. Wenn es dir schlecht geht, ruf bitte hier an.</p>
-          </div>
-          <dl>
-            <div><dt>Notruf</dt><dd><a href="tel:112">112</a></dd></div>
-            <div><dt>Ärztlicher Bereitschaftsdienst</dt><dd><a href="tel:116117">116 117</a></dd></div>
-            <div><dt>Telefonseelsorge, kostenlos und rund um die Uhr</dt><dd><a href="tel:08001110111">0800 111 0 111</a></dd></div>
-          </dl>
-        </div>
-      </section>
+      <MittelspurKrise />
 
       <section className="ed-band" id="stand">
         <div className="ed-wrap">

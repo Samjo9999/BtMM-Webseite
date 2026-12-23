@@ -134,7 +134,9 @@ Ein Samen vom 23. Dezember 2026, noch ungeprüft (E). **Das ist kein Angebot. Bt
 
 **Altes würdigen, mit Neuem verbinden.** Die Idee ist nicht neu, und das ist ihre Stärke. 1850 gründete Hermann Schulze-Delitzsch mit Bürgern seiner Heimatstadt einen Vorschussverein für Handwerker, 1864 Friedrich Wilhelm Raiffeisen den Heddesdorfer Darlehnskassen-Verein für die Landbevölkerung [I7]. Beide zeigten: Menschen, die einzeln keinen Kredit bekommen, können sich gemeinsam helfen. BtMM will dieses Erbe weiterführen. Alt sind die Selbsthilfe, die Nachbarschaft und die gemeinsame Verantwortung. Neu wären offene Bücher in der App, in denen jede Person sieht, was mit ihrem Geld geschieht, und ein Ertrag, der sich nach dem wirklichen Ergebnis richtet statt nach einem Versprechen.
 
-**Der Gedanke.** Menschen von außen geben Geld für ein bestimmtes Vorhaben, etwa eine Werkstatt, eine Solaranlage oder ein Haus. Weil die Gemeinschaft sparsam wirtschaftet, bleibt am Jahresende mehr übrig. Davon bekommen auch die Geldgebenden einen Teil. In einem guten Jahr ist es mehr, in einem schlechten weniger oder nichts.
+**Der Gedanke.** Menschen von außen, die nicht Mitglied sind, geben Geld. BtMM verwaltet es und setzt es für benannte Vorhaben ein, etwa eine Werkstatt, eine Solaranlage oder ein Haus. Dafür bekommen sie einen Teil des Gewinns, ähnlich wie Zinsen bei einer Bank, nur ohne festen Satz: in einem guten Jahr mehr, in einem schlechten weniger oder nichts.
+
+**Für Mitglieder ändert sich nichts.** Sie bekommen weiterhin keine Rendite. Ihr Vorteil bleibt der Nutzen: gemeinsame Dinge, Ersparnis und mehr freie Zeit.
 
 **Warum kein fester Zins.** Ein fester Zins ist auch dann fällig, wenn nichts verdient wurde. Dann ist die Versuchung groß, alte Zusagen mit neuem Geld zu bezahlen. Das Windkraftunternehmen Prokon warb mit mindestens 6 Prozent und meldete im Januar 2014 Insolvenz an; rund 75.000 Menschen hatten 1,4 Milliarden Euro in Genussrechte gegeben [I8]. Daraus folgt für BtMM: Es wird nur verteilt, was erwirtschaftet ist.
 
@@ -162,11 +164,11 @@ Für 10 Prozent müsste dasselbe Vorhaben jedes Jahr 20.000 Euro Überschuss bri
 
 **Was rechtlich zu klären ist (N):**
 
-- **Die Form.** Denkbar sind investierende Mitglieder, Genussrechte oder Nachrangdarlehen mit Gewinnbeteiligung. Genussrechte und Nachrangdarlehen fallen unter das Vermögensanlagengesetz; wer sie öffentlich anbietet, braucht in der Regel einen von der BaFin gebilligten Prospekt [I10].
+- **Die Form.** Denkbar sind Genussrechte oder Nachrangdarlehen mit Gewinnbeteiligung. Fremdes Geld zu verwalten kann eine eigene Erlaubnis brauchen; auch das ist vorher zu klären. Genussrechte und Nachrangdarlehen fallen unter das Vermögensanlagengesetz; wer sie öffentlich anbietet, braucht in der Regel einen von der BaFin gebilligten Prospekt [I10].
 - **Das Darlehen von Mitgliedern** hat eigene, enge Grenzen: höchstens 25.000 Euro je Mitglied, das kein Unternehmen ist, und 2,5 Millionen Euro insgesamt, dazu eine Obergrenze für den Zins [I11].
 - **Das Risiko.** Geldgebende können alles verlieren. Das muss vorn stehen, nicht im Kleingedruckten.
 
-**Wo es sich mit dem bisherigen Konzept reibt.** Die übrigen Dokumente sagen: keine Rendite, keine Investoren, Direktkredite nur von Mitgliedern und ohne öffentliche Werbung. Eine Gewinnbeteiligung für Menschen von außen wäre davon eine Abweichung. Ob BtMM sie will, entscheiden die Mitglieder nach der Gründung. Bis dahin gilt das Konzept.
+**Wo es sich mit dem bisherigen Konzept reibt.** „Keine Rendite“ gilt für Mitglieder und bleibt. Die übrigen Dokumente sagen aber auch: keine Investoren, Direktkredite nur von Mitgliedern und ohne öffentliche Werbung. Eine Gewinnbeteiligung für Menschen von außen wäre davon eine Abweichung. Ob BtMM sie will, entscheiden die Mitglieder nach der Gründung. Bis dahin gilt das Konzept.
 
 > **Ehrlich gesagt:** Ob ein Vorhaben überhaupt genug Überschuss bringt, zeigt erst eine echte Rechnung. Vor jedem Euro stehen die Prüfung durch Rechtsberatung und Prüfungsverband, ein Kostenplan und ein Beschluss der Mitglieder.
 

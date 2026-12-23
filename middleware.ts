@@ -24,15 +24,16 @@ function hreflangHeader(pathname: string) {
   return teile.join(', ')
 }
 
-/** Eigene Adresse einer Produktseite: "/" und "/<sprache>" zeigen die Seite, der Rest geht zur Hauptseite. */
+/** Eigene Adresse einer Produktseite: "/", "/<sprache>" und ihre Unterseiten bleiben hier, der Rest geht zur Hauptseite. */
 function produktAdresse(req: NextRequest, seite: string) {
   const { pathname, search } = req.nextUrl
   const treffer = pathname.match(LOCALE_RE)
   const sprache = treffer ? treffer[1] : defaultLocale
   const rest = pathname.replace(LOCALE_RE, '').replace(/\/$/, '')
-  if (rest !== '') return NextResponse.redirect(`${SITE_URL}${pathname}${search}`, 307)
+  const unterseite = rest === seite || rest.startsWith(`${seite}/`)
+  if (rest !== '' && !unterseite) return NextResponse.redirect(`${SITE_URL}${pathname}${search}`, 307)
   const ziel = req.nextUrl.clone()
-  ziel.pathname = `/${sprache}${seite}`
+  ziel.pathname = `/${sprache}${unterseite ? rest : seite}`
   const kopf = new Headers(req.headers)
   kopf.set('X-NEXT-INTL-LOCALE', sprache)
   return NextResponse.rewrite(ziel, { request: { headers: kopf } })
