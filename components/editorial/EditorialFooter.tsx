@@ -16,7 +16,7 @@ export function EditorialFooter() {
       <div className="ed-footer-wrap">
         <div>
           <Image
-            src="/images/editorial/btmm-logo.webp"
+            src="/images/editorial/btmm-logo-hell.webp"
             alt=""
             width={56}
             height={56}
