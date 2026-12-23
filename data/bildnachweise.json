@@ -951,6 +951,15 @@
       "hinweis": "Video und Musik mit KI erstellt."
     },
     {
+      "id": "mittelspur-vorstellung",
+      "dateien": [
+        "public/video/mittelspur-vorstellung.mp4",
+        "public/video/mittelspur-vorstellung.jpg"
+      ],
+      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelspur-Seite",
+      "hinweis": "Foto: Samjo, Hintergrund mit KI ersetzt. Video und Stimme mit KI erstellt. Waldfoto: Lukasz Szmigiel / Unsplash."
+    },
+    {
       "id": "hymne-audio",
       "dateien": [
         "public/audio/hymne.mp3",
