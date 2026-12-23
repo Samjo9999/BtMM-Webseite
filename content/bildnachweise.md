@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 05.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 23.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -173,3 +173,11 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/editorial/runde-am-tisch.jpg` | Stockfoto Besprechung am Tisch (freie Lizenz) |
 | `public/images/editorial/unterlagen.jpg` | Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv |
 | `public/images/editorial/werkstatt.jpg` | Stockfoto Werkstatt (freie Lizenz) |
+| `public/videos/space-ride-film.mp4` | Animationsfilm Space Ride, per Programmcode gezeichnet, ohne fremdes Material (23.12.2026) |
+| `public/videos/space-ride-film-720.mp4` | Animationsfilm Space Ride, kleinere Fassung für Handys (23.12.2026) |
+| `public/images/space-ride-film-poster.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
+| `public/images/space-ride-leitplanken.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
+| `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material |
+| `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026) |
+| `public/images/mittelspur-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |
+| `public/images/mittelspur-pfeil.webp` | Mittelspur-Logo, eigenes Zeichen von BtMM |

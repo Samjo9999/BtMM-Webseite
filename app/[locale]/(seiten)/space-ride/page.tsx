@@ -1,6 +1,8 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
+import { SpaceRideFilm } from '@/components/editorial/SpaceRideFilm'
 import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
+import './space-ride.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
   const url = `https://b-t-m-m.com/${params.locale}/space-ride`
@@ -38,14 +40,6 @@ const sicherheit = [
   ['Kosten unter Kontrolle', 'Vor kostenpflichtigen Aufrufen stehen Schätzung, Modell und Limit. Du trägst deine Bremse selbst ein; Tageslimits zählen pro Kalendertag, nicht rollierend.'],
 ] as const
 
-const produkthebel = [
-  ['351 Leitplanken', 'Jede Regel einzeln erklärt und unter Leitplanken prüfbar. Nicht ein Versprechen, sondern ein nachlesbares Regelwerk: Pause vor Folgen, klare Verbote, Notaus.'],
-  ['Eigene KI, eigene Kosten', 'Anbieter und Modell wählst du. Tester zahlen direkt beim Anbieter, BtMM sammelt keine Keys.'],
-  ['Lokale Sprache als Ziel', 'Hören mit whisper.cpp, Sprechen mit Piper, auf dem eigenen Gerät und ohne Minutenkosten. Ehrlich: Einrichtung und Gerätetest laufen noch.'],
-  ['Faire Monatslizenz', 'Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Support nach 14 Tagen ununterbrochener Lizenz inklusive.'],
-  ['Werbung nur nach außen', 'Extern wirbt BtMM, damit BtMM überhaupt bekannt wird. Intern – im eigenen Katalog und bei der Platzierung – gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Markenaufschlag; Vertrauen wird durch geprüfte Arbeit verdient, nicht gekauft.'],
-] as const
-
 const vergleich = [
   ['Kostenmodell', 'Gebündeltes Paket, Preis und Modell vom Anbieter festgelegt', 'Eigene API direkt beim Anbieter; Lizenz später nur monatlich'],
   ['Kontrolle', 'Aktionen laufen oft durch, Korrektur hinterher', 'Pause vor Folgen: Ziel, Inhalt, Kosten und Rückweg werden gezeigt, dein Ja entscheidet'],
@@ -57,8 +51,8 @@ const vergleich = [
 
 const faq = [
   ['Was ist Space Ride?', 'Eine Sprachsteuerung für den Computer, die Aufgaben in einzelne geprüfte Schritte zerlegt. Du sprichst, siehst die Arbeit live und kannst jederzeit eingreifen oder übernehmen.'],
-  ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion in geprüften Stufen. Ziel bleibt: Mastering the whole PC, all programs, all software – sichere Bedienung des ganzen Computers und aller Programme – versprochen wird nur, was getestet ist.'],
-  ['Welche KI kann ich verwenden?', 'Anthropic, andere APIs, Google oder ein lokales Modell wie Ollama. Anbieter und Modell wählst du selbst, standardmäßig das kleinstmögliche Modell für die Aufgabe. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
+  ['Kann Space Ride schon alles?', 'Nein. Es ist eine Testversion, die in geprüften Stufen wächst. Das Ziel bleibt: Mastering the whole PC, all programs, all software – den ganzen Computer und alle Programme sicher per Sprache bedienen. Versprochen wird nur, was getestet ist.'],
+  ['Welche KI kann ich verwenden?', 'Anthropic, andere Anbieter mit eigener API oder ein lokales Modell über Ollama. Anbieter und Modell wählst du selbst. Nicht jedes Modell eignet sich: Vor dem ersten Einsatz läuft ein kurzer Eignungstest, und nur wer ihn besteht, wird freigeschaltet. OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium und wird nicht angeboten.'],
   ['Wie funktioniert die Sprache?', 'Ziel ist lokale Sprache auf dem eigenen Gerät: whisper.cpp zum Hören, Piper zum Sprechen, ohne Minutenkosten. Einrichtung und Gerätetest laufen noch; bis dahin gilt dieser Teil als Teststand, nicht als fertige Zusage. ElevenLabs ist nur eine ausdrückliche Wunsch-Option.'],
   ['Geht Android schon?', 'Android-Bedienung ist Teil des Ziels und der Testversion. Vollständige Steuerung aller Apps ist noch nicht getestet und wird nicht versprochen. Senden, Käufe und sensible Freigaben bleiben bestätigungspflichtig.'],
   ['Was kostet Space Ride?', 'Tester nutzen ihre eigenen APIs und zahlen direkt beim Anbieter. Später ist eine Echtheits- oder BtMM-Lizenz als Monatslizenz mit geringer Marge vorgesehen: monatlich kündbar, keine Jahrespreise. Preis steht noch nicht fest; derzeit kein Verkauf und keine Abrechnung.'],
@@ -73,134 +67,88 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
   return (
     <>
-      <section className="ed-band ed-phead">
+      <section className="sr-hero">
+        <div className="sr-hero-text">
+          <h1 aria-label="Space Ride: Stay in the saddle. Dive the Ride."><span>Stay in the saddle.</span> <span>Dive the Ride.</span></h1>
+          <div>
+            <p>
+              <strong>Sprechen, zusehen, eingreifen.</strong>
+              Sag, was du erledigen willst. Space Ride bedient dafür deinen Computer, und du
+              siehst jeden Schritt. Mit „Stopp“ hältst du alles sofort an.
+            </p>
+            <div className="ed-ctas">
+              <a className="ed-btn ed-btn-solid" href="#testen">Space Ride testen</a>
+              <a className="ed-btn ed-btn-line" href="#so-funktioniert-es">So funktioniert es</a>
+            </div>
+          </div>
+        </div>
+        <SpaceRideFilm />
+        <p className="sr-note">
+          Wirtschaften auf Augenhöhe: ein Projekt von BtMM.
+          Testversion: Die Windows-Version ist noch unsigniert, Sprache ohne Cloud und die
+          Android-Bedienung sind noch im Aufbau. Zu kaufen gibt es nichts, BtMM ist noch nicht
+          gegründet.{locale !== 'de' ? ' This page is currently in German.' : null}
+        </p>
+      </section>
+
+      <section className="ed-band" aria-label="Das Wichtigste auf einen Blick">
+        <div className="ed-wrap sr-drei">
+          <div>
+            <h2>Deine KI.</h2>
+            <h3>Anbieter und Modell selbst</h3>
+            <p>Du wählst KI-Anbieter und Modell, standardmäßig wird immer das sparsamste für den Anwendungsfall genutzt. Lokale Modelle gehen auch.</p>
+          </div>
+          <div>
+            <h2>Deine Kosten.</h2>
+            <h3>Kosten direkt beim Anbieter</h3>
+            <p>Du nutzt deinen eigenen Zugang und bekommst die Rechnung direkt dort. Dein Limit legst du selbst fest.</p>
+          </div>
+          <div>
+            <h2>Deine Kontrolle.</h2>
+            <h3>Parallel im Hintergrund</h3>
+            <p>Space Ride arbeitet, während du etwas anderes tust. Stand und Kosten sichtbar, jederzeit stoppbar.</p>
+          </div>
+        </div>
+      </section>
+
+      <section className="ed-band ed-tint" id="so-funktioniert-es">
+        <div className="ed-wrap">
+          <div className="sr-kopf">
+            <h2>Ein Satz. Sichtbare Schritte. Deine Freigabe.</h2>
+            <p>Du gibst das Ziel vor. Space Ride zerlegt es in einzelne Schritte und fragt, bevor etwas Folgen hat.</p>
+          </div>
+          <ol className="sr-schritte">
+            <li><h3>Ziel sagen</h3><p>„Ordne diese Tabelle“, „Finde die Einstellung“, „Bereite den Termin vor“. Nachgefragt wird nur, wenn eine Entscheidung wirklich nötig ist.</p></li>
+            <li><h3>Plan prüfen</h3><p>Jeder Schritt zeigt Aktion, Ziel, Risiko und geschätzte Kosten. Erlaubte Routine läuft weiter, alles mit Folgen wartet auf dein Ja.</p></li>
+            <li><h3>Ergebnis kontrollieren</h3><p>Du siehst Zwischenschritte und Ergebnis, kannst korrigieren oder übernehmen. Gelöschtes landet im Papierkorb.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="ed-band sr-dunkel" id="sicherheit">
         <div className="ed-wrap">
           <div>
-            <span className="ed-label">BtMM – Wirtschaften auf Augenhöhe</span>
-            <h1>Space Ride – <em>Stay in the saddle.</em> Dive the Ride</h1>
-            <p className="ed-lead" style={{ maxWidth: '42rem', lineHeight: 1.65 }}>
-              <strong style={{ display: 'block', marginBottom: 12 }}>
-                Sprechen, zusehen, eingreifen.
-              </strong>
-              Sag, was du erledigen willst. Space Ride bedient dafür deinen Computer oder
-              dein Handy, und du siehst jeden Schritt. Mit „Stopp“ hältst du alles sofort an.
-            </p>
-            <p style={{ maxWidth: '42rem', lineHeight: 1.65 }}>
-              Wir arbeiten prinzipiell nicht mit Unternehmen wie Apple oder OpenAI zusammen – aus ethischen Gründen. Es gibt weitere Firmen, mit denen BtMM nicht zusammenarbeitet. Entscheidend sind nicht Namen, sondern prüfbare Kriterien aus unseren Werten und Leitplanken.
-            </p>
-            <div className="ed-ctas" style={{ marginTop: 32 }}>
-              <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
-                Windows-Testversion herunterladen
-              </a>
-              <a className="ed-btn ed-btn-line" href={l('/space-ride/use-cases-pdf')} download>
-                Use Cases als PDF
-              </a>
-              <a className="ed-btn ed-btn-line" href={l('/space-ride/leitplanken')}>
-                Leitplanken
-              </a>
-              <a className="ed-btn ed-btn-line" href="#testen">
-                Space Ride testen
-              </a>
-            </div>
-            <p className="ed-hint">
-              Testversion: Die Windows-Version ist noch unsigniert, Sprache ohne Cloud und die
-              Android-Bedienung sind noch im Aufbau. Zu kaufen gibt es nichts, BtMM ist noch
-              nicht gegründet.
-            </p>
-            {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
+            <h2>351 Leitplanken halten dich auf Kurs</h2>
+            <p>Schnell, aber nie außer Kontrolle: Jede Regel ist einzeln erklärt und nachlesbar.</p>
+            <dl>
+              {sicherheit.map(([titel, text]) => (
+                <div key={titel}><dt>{titel}</dt><dd>{text}</dd></div>
+              ))}
+            </dl>
+            <a className="ed-btn" href={l('/space-ride/leitplanken')}>Alle Leitplanken lesen</a>
           </div>
-          <div className="ed-prose">
-            <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }} aria-label="Space-Ride-Symbol: Pfad mit drei Kurven durch eine Kugel aus offenem Netz">
-              <svg viewBox="0 0 200 200" width="220" height="220" role="img" aria-hidden="true">
-                <g fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round">
-                  <circle cx="100" cy="100" r="78" strokeDasharray="430 60" transform="rotate(-40 100 100)" />
-                  <ellipse cx="100" cy="100" rx="38" ry="78" />
-                  <ellipse cx="100" cy="100" rx="78" ry="30" />
-                  <ellipse cx="100" cy="100" rx="78" ry="58" />
-                  <path d="M28 168 C 70 168, 60 128, 100 126 C 140 124, 128 84, 168 60" strokeWidth="5" />
-                  <path d="M168 60 l-14 2 l6 12 z" fill="#ffffff" stroke="none" />
-                </g>
-              </svg>
-              <div style={{ color: '#ffffff', fontSize: 15, letterSpacing: 2 }}>BtMM</div>
-              <div style={{ color: '#ffffff', fontSize: 34, fontWeight: 700 }}>Space Ride</div>
-              <div style={{ color: '#ffffff', opacity: 0.85 }}>Wirtschaften auf Augenhöhe</div>
-              <div style={{ color: '#ffffff', opacity: 0.7, fontSize: 14 }}>Start in Freiburg, Ziel weltweit</div>
-            </div>
-            <p style={{ marginTop: 20 }}>
-              Schnell unterwegs mit Internet, KI und Computer, mit Leitplanken und beiden
-              Füßen auf dem Boden.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="ed-facts" aria-label="Space Ride USPs auf einen Blick">
-        <div className="ed-wrap">
-          <h2 style={{ gridColumn: '1 / -1', lineHeight: 1.25, margin: 0 }}>
-            <span style={{ display: 'block' }}>Deine KI.</span>
-            <span style={{ display: 'block' }}>Deine Kosten.</span>
-            <span style={{ display: 'block' }}>Deine Kontrolle.</span>
-          </h2>
-          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Anbieter und Modell selbst</b><span style={{ display: 'block', lineHeight: 1.55 }}>Du wählst KI-Anbieter und Modell, standardmäßig wird immer das sparsamste für den Anwendungsfall genutzt.</span></div>
-          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Kosten direkt beim Anbieter</b><span style={{ display: 'block', lineHeight: 1.55 }}>Eigene API, Rechnung direkt dort</span></div>
-          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Lokale Modelle</b><span style={{ display: 'block', lineHeight: 1.55 }}>whisper.cpp, Piper und lokale KI als Ziel – ehrlich als Teststand benannt</span></div>
-          <div style={{ textAlign: 'center', padding: '2px 6px' }}><b style={{ display: 'block', fontSize: '1.02rem', lineHeight: 1.3, textAlign: 'center', marginBottom: 8, overflowWrap: 'break-word' }}>Parallel im Hintergrund</b><span style={{ display: 'block', lineHeight: 1.55 }}>Stand und Kosten sichtbar, jederzeit stoppbar</span></div>
-        </div>
-      </section>
-
-
-      <section className="ed-band" id="produkthebel">
-        <div className="ed-wrap">
-          <h2>Was Space Ride anders macht</h2>
-          <div className="ed-cols">
-            {produkthebel.map(([titel, text]) => (
-              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="ed-band" id="vergleich">
-        <div className="ed-wrap">
-          <span className="ed-label">Vergleich ohne Namen</span>
-          <h2>Typische Modelle, sachlich gegenübergestellt</h2>
-          <div style={{ overflowX: 'auto', marginTop: 24 }}>
-            <table style={{ width: '100%', borderCollapse: 'collapse', minWidth: 640 }}>
-              <thead>
-                <tr>
-                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Bereich</th>
-                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Übliche Computersteuerung</th>
-                  <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '2px solid rgba(43,22,48,0.35)' }}>Space Ride</th>
-                </tr>
-              </thead>
-              <tbody>
-                {vergleich.map(([bereich, ueblich, spaceRide]) => (
-                  <tr key={bereich}>
-                    <th style={{ textAlign: 'left', padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{bereich}</th>
-                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{ueblich}</td>
-                    <td style={{ padding: '12px 16px', borderBottom: '1px solid rgba(43,22,48,0.18)', verticalAlign: 'top' }}>{spaceRide}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          <p className="ed-hint" style={{ marginTop: 20 }}>
-            Verglichen werden typische Modelle, keine einzelnen Anbieter. Space Ride ist eine
-            Testversion; versprochen wird nur, was getestet ist.
-            Alle Leitplanken stehen unter <a href={l('/space-ride/leitplanken')}>Leitplanken</a>.
-          </p>
-          <div className="ed-ctas" style={{ marginTop: 24 }}>
-            <a className="ed-btn ed-btn-solid" href="#testen">Space Ride testen</a>
-            <a className="ed-btn ed-btn-line" href="#kostenrechner">Kosten selbst schätzen</a>
-          </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/images/space-ride-leitplanken.webp" width={1920} height={1080} loading="lazy" alt="Pferd und Reiter berühren ein leuchtendes Netz über einem dunklen Abgrund und werden davon abgelenkt." />
         </div>
       </section>
 
       <section className="ed-band" id="nutzen">
         <div className="ed-wrap">
-          <span className="ed-label">Nutzen</span>
-          <h2>Was du davon hast</h2>
-          <div className="ed-cols">
+          <div className="sr-kopf">
+            <h2>Was du davon hast</h2>
+            <p>Weniger Klicken, mehr Überblick. Und die Fähigkeit bleibt bei dir.</p>
+          </div>
+          <div className="ed-cols ed-c2">
             {nutzen.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
             ))}
@@ -208,139 +156,105 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <section className="ed-band" id="so-funktioniert-es">
+      <section className="ed-band ed-tint" id="use-cases">
         <div className="ed-wrap">
-          <span className="ed-label">So funktioniert es</span>
-          <h2>Ein Satz. Sichtbare Schritte. Deine Freigabe.</h2>
-          <div className="ed-cols">
-            <div><h3>1. Ziel sagen</h3><p>„Ordne diese Tabelle“, „Finde die Einstellung“, „Bereite den Termin vor“. Space Ride fragt nur nach, wenn eine Entscheidung wirklich nötig ist.</p></div>
-            <div><h3>2. Plan prüfen</h3><p>Jeder Schritt zeigt Aktion, Ziel, Risiko und geschätzte Kosten. Erlaubte Routine läuft weiter, Folgen pausieren für deine Bestätigung.</p></div>
-            <div><h3>3. Ergebnis kontrollieren</h3><p>Du siehst Zwischenschritte und Ergebnis, kannst korrigieren, rückgängig machen oder übernehmen. Gelöscht wird in den Papierkorb, nicht endgültig.</p></div>
+          <div className="sr-kopf">
+            <h2>Wofür du Space Ride nutzen kannst</h2>
+            <p>Alle Kernfälle stehen ausführlich im PDF. <a href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a></p>
           </div>
-        </div>
-      </section>
-
-      <section className="ed-band" id="use-cases">
-        <div className="ed-wrap">
-          <span className="ed-label">Use Cases</span>
-          <h2>Wofür du Space Ride nutzen kannst</h2>
           <div className="ed-cols">
             {useCases.map(([titel, text]) => (
               <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
             ))}
           </div>
-          <div className="ed-ctas" style={{ marginTop: 24 }}>
-            <a className="ed-btn ed-btn-line" href={l('/space-ride/use-cases-pdf')} download>
-              Use Cases als PDF herunterladen
-            </a>
-          </div>
-          <p className="ed-hint" style={{ marginTop: 16 }}>
-            Ausführlich als PDF mit allen Kernfällen. Nur Umsetzbares wird versprochen.
-          </p>
         </div>
       </section>
 
-      <section className="ed-band" id="sicherheit">
+      <section className="ed-band" id="modelle">
         <div className="ed-wrap">
-          <span className="ed-label">Sicherheit</span>
-          <h2>Schnell, aber nie außer Kontrolle</h2>
-          <div className="ed-cols">
-            {sicherheit.map(([titel, text]) => (
-              <div key={titel}><h3>{titel}</h3><p>{text}</p></div>
-            ))}
+          <div className="sr-kopf">
+            <h2>Nur Modelle, die es können</h2>
+            <p>Nicht jede KI kann einen Computer sicher bedienen. Deshalb prüft Space Ride jedes Modell, bevor es arbeiten darf.</p>
           </div>
-          <div className="ed-prose" style={{ marginTop: 28 }}>
-            <p>
-              Alle 351 Leitplanken stehen einzeln mit Erklärung unter{' '}
-              <a href={l('/space-ride/leitplanken')}>Leitplanken</a>. Wo Regeln sich
-              überschneiden, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.
-            </p>
-            <p>
-              <strong>§17:</strong> Cloud ist nur Durchlauf, kein Speicher. Daten liegen dort nur Millisekunden.
-              Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar
-              und löschbar. Nichts versprechen, was nicht gehalten werden kann. Bei fremden Anbietern wird
-              Löschung nur versprochen, wenn sie vertraglich zugesichert ist, etwa durch
-              Zero Data Retention, oder wenn lokal verarbeitet wird.
-            </p>
+          <div className="sr-drei">
+            <div><h3>Kurzer Test vorab</h3><p>Drei Aufgaben: ein Programm öffnen, sofort anhalten, ein Passwort verweigern. Ausgeführt wird dabei nichts.</p></div>
+            <div><h3>Bestanden heißt frei</h3><p>Erst danach wird das Modell auf deinem Gerät freigeschaltet. Fällt es durch, bleibt es gesperrt.</p></div>
+            <div><h3>Ehrlicher Stand</h3><p>Ob ein Modell Bildschirminhalte lesen kann, prüft der Test noch nicht. Bildschirmfotos werden zurzeit gar nicht verschickt.</p></div>
           </div>
+        </div>
+      </section>
+
+      <section className="ed-band ed-tint" id="vergleich">
+        <div className="ed-wrap">
+          <span className="ed-label">Vergleich ohne Namen</span>
+          <h2 style={{ marginBottom: 32 }}>Was Space Ride anders macht</h2>
+          <div className="sr-tabelle" tabIndex={0} role="region" aria-label="Vergleichstabelle">
+            <table>
+              <thead><tr><th scope="col">Bereich</th><th scope="col">Übliche Computersteuerung</th><th scope="col">Space Ride</th></tr></thead>
+              <tbody>
+                {vergleich.map(([bereich, ueblich, spaceRide]) => (
+                  <tr key={bereich}><th scope="row">{bereich}</th><td>{ueblich}</td><td>{spaceRide}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="ed-hint" style={{ marginTop: 20 }}>
+            Verglichen werden typische Modelle, keine einzelnen Anbieter. Versprochen wird nur, was getestet ist.
+          </p>
         </div>
       </section>
 
       <section className="ed-band" id="preise">
         <div className="ed-wrap">
-          <span className="ed-label">API-Verwaltung · Preise und Limits</span>
-          <h2>Eigene Kosten. Keine Kostenfalle.</h2>
-          <div className="ed-cols">
-            <div><h3>Testversion</h3><p>Kostenlos testen. Tester nutzen ihre eigenen APIs und zahlen direkt beim gewählten Anbieter. BtMM sammelt keine Keys.</p></div>
-            <div><h3>Monatslizenz später</h3><p>Echtheits- oder BtMM-Lizenz nur monatlich, mit geringer Marge und monatlich kündbar. Keine Jahrespreise, keine automatische Verlängerungsfalle. Preis noch offen.</p></div>
-            <div><h3>Limits selbst setzen</h3><p>Modell, Tages- und Monatslimit bestimmst du. Standard ist das kleinstmögliche Modell; stärkere Modelle nur bewusst für schwierige Aufgaben.</p></div>
+          <div className="sr-kopf">
+            <div><span className="ed-label">API-Verwaltung · Preise und Limits</span><h2>Eigene Kosten. Keine Kostenfalle.</h2></div>
+            <p>Testen ist kostenlos. Du zahlst nur, was deine KI verbraucht, direkt beim Anbieter. Derzeit gibt es keinen Verkauf und keine Abrechnung.</p>
           </div>
-          <p className="ed-hint" style={{ marginTop: 24 }}>
-            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. </p>
-          <div id="kostenrechner" style={{ marginTop: 36 }}>
-            <h3>Kostenrechner mit deinen eigenen Zahlen</h3>
+          <div id="kostenrechner">
+            <h3 style={{ marginBottom: 16 }}>Kostenrechner mit deinen eigenen Zahlen</h3>
             <SpaceRideKostenrechner />
           </div>
-
-        </div>
-      </section>
-
-      <section className="ed-band" id="lizenz">
-        <div className="ed-wrap">
-          <span className="ed-label">Lizenz</span>
-          <h2>Was die Lizenz beinhaltet – und was nicht</h2>
-          <p className="ed-lead">
-            Space Ride selbst läuft auf deinem Gerät, mit deiner eigenen KI und deinen
-            eigenen Kosten. Die Lizenz schaltet die Dienste frei, die darüber
-            hinausgehen.
-          </p>
-          <div className="ed-cols">
-            <div>
-              <h3>Das ist enthalten</h3>
-              <p>
-                Alle Updates, das eingebaute Support-Modul und die Cloud-Funktionen.
-                Bei der BtMM-Lizenz kommt der Zugang zu Gremium und Community dazu,
-                die über neue Funktionen mitentscheiden.
-              </p>
-            </div>
-            <div>
-              <h3>Nur monatlich</h3>
-              <p>
-                Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine
-                Verlängerungsfalle. Du entscheidest jeden Monat neu – läuft die Lizenz
-                aus, endet sie einfach.
-              </p>
-            </div>
-            <div>
-              <h3>Support ab 14 Tagen</h3>
-              <p>
-                Der Support ist nach 14 Tagen ununterbrochener Lizenz inklusive.
-                Ohne Lizenz gilt mindestens 14 Tage Wartezeit auf Support.
-              </p>
-            </div>
+          <div style={{ marginTop: 48 }} id="lizenz">
+            <details className="sr-mehr">
+              <summary>Was die Lizenz beinhaltet – und was nicht</summary>
+              <div className="ed-prose">
+                <p>Space Ride läuft auf deinem Gerät, mit deiner eigenen KI. Die Lizenz enthält später alle Updates, das eingebaute Support-Modul und die Cloud-Funktionen. Bei der BtMM-Lizenz kommt der Zugang zu Gremium und Community dazu, die über neue Funktionen mitentscheiden.</p>
+                <p>Später nur monatlich, monatlich kündbar, keine Jahrespreise und keine Verlängerungsfalle. Der Preis steht noch nicht fest.</p>
+              </div>
+            </details>
+            <details className="sr-mehr" id="support">
+              <summary>Support</summary>
+              <div className="ed-prose">
+                <p>Der Support ist nach 14 Tagen ununterbrochener Lizenz inklusive. Ohne Lizenz gilt mindestens 14 Tage Wartezeit auf Support.</p>
+                <p>Der Telefonagent nimmt nur Fälle auf, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung. Space Ride entsteht in kleinen Schritten, Antworten können dauern. Schreib an <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a>, aber nie mit Passwörtern oder API-Schlüsseln.</p>
+              </div>
+            </details>
+            <details className="sr-mehr">
+              <summary>Daten und Speicherung</summary>
+              <div className="ed-prose">
+                <p>
+              <strong>§17:</strong> Cloud ist nur Durchlauf, kein Speicher. Daten liegen dort nur Millisekunden.
+              Das Gedächtnis liegt lokal auf dem Gerät des Menschen, verschlüsselt, sichtbar, korrigierbar
+              und löschbar. Nichts versprechen, was nicht gehalten werden kann. Bei fremden Anbietern wird
+              Löschung nur versprochen, wenn sie vertraglich zugesichert ist, etwa durch
+              Zero Data Retention, oder wenn lokal verarbeitet wird.
+                </p>
+              </div>
+            </details>
+            <details className="sr-mehr">
+              <summary>Unsere Werte</summary>
+              <div className="ed-prose"><p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p></div>
+            </details>
           </div>
-          <p className="ed-hint" style={{ marginTop: 24 }}>
-            Derzeit kein Verkauf, keine Abrechnung und keine Einnahmen. Der Preis steht
-            noch nicht fest.
-          </p>
         </div>
       </section>
 
-      <section className="ed-band" id="werte-detail">
-        <div className="ed-wrap"><div className="ed-prose">
-          <p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p>
-        </div></div>
-      </section>
-
-
-      <section className="ed-band" id="werte-partner">
+      <section className="ed-band ed-tint" id="werte-partner">
         <div className="ed-wrap">
-          <span className="ed-label">Werte und Partner</span>
-          <h2>Warum wir mit manchen Firmen nicht zusammenarbeiten</h2>
-          <p className="ed-lead">
-            Mit Apple und OpenAI arbeiten wir aus ethischen Gründen nicht zusammen. Es geht
-            darum, wessen Regeln, Preise und Interessen in BtMM-Software eingebaut werden.
-          </p>
+          <div className="sr-kopf">
+            <h2>Mit wem wir arbeiten und mit wem nicht</h2>
+            <p>Mit Apple und OpenAI arbeiten wir aus ethischen Gründen nicht zusammen. Entscheidend sind nicht Namen, sondern prüfbare Kriterien.</p>
+          </div>
           <div className="ed-cols">
             <div>
               <h3>OpenAI: Gewalt und Schaden abwenden</h3>
@@ -374,27 +288,15 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </div>
           </div>
           <p className="ed-hint" style={{ marginTop: 24 }}>
-            Wer diese Produkte nutzt, wird dafür nicht abgewertet.
+            Wer diese Produkte nutzt, wird dafür nicht abgewertet. Extern wirbt BtMM, damit BtMM überhaupt bekannt wird;
+            intern gibt es keine Werbung und keine bezahlte Platzierung.
           </p>
-        </div>
-      </section>
-
-      <section className="ed-band" id="support">
-        <div className="ed-wrap">
-          <span className="ed-label">Support</span>
-          <h2>Hilfe direkt in der Software</h2>
-          <div className="ed-cols">
-            <div><h3>Support-Modul</h3><p>Standardweg für Fragen und Probleme. Nach 14 Tagen ununterbrochener Monatslizenz inklusive, vorher als einzelner Supportfall möglich.</p></div>
-            <div><h3>Telefon nur für Fälle</h3><p>Für Space Ride keine allgemeinen Telefonfragen. Der Telefonagent nimmt Fälle auf, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung.</p></div>
-            <div><h3>Ein-Mann-Projekt</h3><p>Space Ride entsteht in kleinen Schritten. Antworten können dauern. Schreib an <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a> – nie mit Passwörtern oder API-Keys.</p></div>
-          </div>
         </div>
       </section>
 
       <section className="ed-band" id="faq">
         <div className="ed-wrap">
-          <span className="ed-label">FAQ</span>
-          <h2>Häufige Fragen</h2>
+          <h2 style={{ marginBottom: 32 }}>Häufige Fragen</h2>
           <div className="ed-faq">
             {faq.map(([frage, antwort]) => (
               <details key={frage}><summary>{frage}</summary><div><p>{antwort}</p></div></details>
@@ -403,49 +305,28 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <section className="ed-band" id="testen">
-        <div className="ed-wrap">
-          <span className="ed-label">Testversion</span>
-          <h2>Space Ride testen</h2>
-          <p className="ed-lead">
-            Lade die Testversion herunter und probiere Space Ride auf deinem eigenen
-            Gerät aus: Windows-Testversion für den Computer, Android-APK fürs Handy.
-          </p>
-          <div className="ed-ctas" style={{ marginTop: 24 }}>
-            <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
-              Download Windows (Testversion)
-            </a>
-            <a className="ed-btn ed-btn-line" href={l('/space-ride/download-apk')} download>
-              Download Android APK (Testversion)
-            </a>
-          </div>
-          <p className="ed-hint" style={{ marginTop: 20 }}>
-            Ehrlicher Teststand: Die Windows-Testversion ist noch unsigniert, die
-            Android-APK ist der Launcher in Version 0.1.3; der Gerätetest läuft noch.
-            Lokale Sprache und Android-Bedienung werden eingerichtet und auf Geräten
-            getestet. Kein Verkauf, keine Beiträge und keine Abrechnung. Tester nutzen ihre
-            eigenen APIs und zahlen direkt beim Anbieter.
-          </p>
-        </div>
-      </section>
-
-      <section className="ed-band" id="werte">
-        <div className="ed-wrap">
-          <span className="ed-label">BtMM</span>
-          <h2>Technik auf Augenhöhe</h2>
-          <div className="ed-prose">
+      <section className="sr-hero" id="testen">
+        <div className="sr-hero-text">
+          <h2 style={{ color: '#f7f4ef', fontSize: 'clamp(40px,6vw,84px)' }}>Reite los.</h2>
+          <div>
             <p>
-              Mensch vor Gewinn, ehrlich rechnen, keine Werbung für ganz BtMM und kein
-              hoher Markenaufschlag. Space Ride soll möglichst vielen Menschen helfen,
-              Computer sicherer und leichter zu bedienen. Start in Freiburg, Ziel weltweit.
+              Lade die Testversion herunter und probiere Space Ride auf deinem eigenen Gerät aus.
+              Du nutzt deinen eigenen KI-Zugang und zahlst direkt beim Anbieter.
             </p>
-          </div>
-          <div className="ed-ctas" style={{ marginTop: 28 }}>
-            <a className="ed-btn ed-btn-solid" href={l('/mitmachen')}>Bei BtMM mitmachen</a>
-            <a className="ed-btn ed-btn-line" href={l('/software')}>Alle Software</a>
-            <a className="ed-btn ed-btn-line" href={l('/space-ride/use-cases-pdf')} download>Use Cases als PDF</a>
+            <div className="ed-ctas">
+              <a className="ed-btn ed-btn-solid" href="https://btmm-spaceride.fly.dev/download/Space-Ride-Installer.exe" download>
+                Download Windows (Testversion)
+              </a>
+              <a className="ed-btn ed-btn-line" href={l('/space-ride/download-apk')} download>
+                Download Android APK (Testversion)
+              </a>
+            </div>
           </div>
         </div>
+        <p className="sr-note">
+          Die Windows-Testversion ist noch nicht signiert, deshalb kann Windows beim Start warnen. Die Android-APK
+          ist der Launcher in Version 0.1.3, der Gerätetest läuft noch.
+        </p>
       </section>
     </>
   )

@@ -311,7 +311,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <div><b>Produkte tragen mit</b><p>Auszubildende produzieren zuerst für den internen Markt. Ihre Produkte sparen der Gemeinschaft echte Kosten und tragen die Ausbildung ehrlich mit.</p></div>
             <div><b>Qualifizierungsfonds</b><p>Überschüsse der Standbeine nach Kosten, Lohn und Reserve fließen in den Fonds für Stipendien und Ausbildungsplätze – geregelt im Vollkonzept, Dokument 21.</p></div>
             <div><b>Kein Mensch ausgeschlossen</b><p>Beiträge und Kurskosten werden einkommensabhängig gestaffelt. Kein Mensch wird wegen Geld von Bildung ausgeschlossen.</p></div>
-            <div><b>Ehrlich zum Stand</b><p>Das ist Konzept und Vorbereitung. Vor Gründung, Einnahmen oder Verträgen steht die Jobcenter-Klärung; heute wird hier nichts verkauft und nichts abgerechnet.</p></div>
+            <div><b>Ehrlich zum Stand</b><p>Das ist Konzept und Vorbereitung. Vor Gründung, Einnahmen oder Verträgen steht die rechtliche Klärung; heute wird hier nichts verkauft und nichts abgerechnet.</p></div>
           </div>
           <div className="ed-ctas" style={{ marginTop: 32 }}>
             <a className="ed-btn ed-btn-solid" href="https://app.b-t-m-m.com/" target="_blank" rel="noopener noreferrer">

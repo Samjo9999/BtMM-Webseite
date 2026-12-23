@@ -1,5 +1,5 @@
 {
-  "stand": "05.12.2026",
+  "stand": "23.12.2026",
   "lizenzUrl": "https://unsplash.com/license",
   "eigene": [
     {
@@ -165,6 +165,38 @@
     {
       "datei": "public/images/editorial/werkstatt.jpg",
       "hinweis": "Stockfoto Werkstatt (freie Lizenz)"
+    },
+    {
+      "datei": "public/videos/space-ride-film.mp4",
+      "hinweis": "Animationsfilm Space Ride, per Programmcode gezeichnet, ohne fremdes Material (23.12.2026)"
+    },
+    {
+      "datei": "public/videos/space-ride-film-720.mp4",
+      "hinweis": "Animationsfilm Space Ride, kleinere Fassung für Handys (23.12.2026)"
+    },
+    {
+      "datei": "public/images/space-ride-film-poster.webp",
+      "hinweis": "Standbild aus dem Animationsfilm Space Ride (23.12.2026)"
+    },
+    {
+      "datei": "public/images/space-ride-leitplanken.webp",
+      "hinweis": "Standbild aus dem Animationsfilm Space Ride (23.12.2026)"
+    },
+    {
+      "datei": "public/images/pergament-hintergrund.webp",
+      "hinweis": "Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material"
+    },
+    {
+      "datei": "public/images/pergament-hintergrund-breit.webp",
+      "hinweis": "Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026)"
+    },
+    {
+      "datei": "public/images/mittelspur-waldweg.webp",
+      "hinweis": "Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026"
+    },
+    {
+      "datei": "public/images/mittelspur-pfeil.webp",
+      "hinweis": "Mittelspur-Logo, eigenes Zeichen von BtMM"
     }
   ],
   "fotos": [

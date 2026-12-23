@@ -5,15 +5,19 @@ html{scroll-behavior:smooth;scroll-padding-top:88px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 body.ed-body{margin:0;background:var(--paper);color:var(--ink);font:19px/1.6 var(--serif);overflow-x:clip;-webkit-font-smoothing:antialiased}
 /* Pergament-Standardhintergrund (BtMM-Marke, 22.12.2026): Papierstruktur unter
-   einer festen hellen Schicht (Papier #f7f4ef, 80 %), damit dunkle Tintenschrift (#2b1630)
-   und Kartenflaechen ueberall klar lesbar bleiben. Im Dark Mode dunkelt
-   dieselbe Schicht (dunkles --paper) das helle Pergament ab, sodass die
-   helle Schrift lesbar bleibt; dunkle Flaechen (z. B. .ed-top, .ed-join)
-   bleiben unveraendert. */
+   einer festen hellen Schicht (Papier #f7f4ef, 45 %), damit dunkle Tintenschrift (#2b1630)
+   und Kartenflaechen ueberall klar lesbar bleiben. Das Bild liegt auf einer
+   festen Ebene in Fenstergroesse: So wird es auf Handys nicht ueber die ganze
+   Seitenlaenge gezogen. Dunkle Flaechen (z. B. .ed-top, .ed-join) bleiben
+   unveraendert. */
 body.ed-body{color-scheme:light;--paper:#f7f4ef;--paper2:#efe9e1;--ink:#2b1630;--soft:#5e4a62;--line:#e4d8e3;--rule:#2b1630;--plum:#780268}
-body.ed-body{background-image:linear-gradient(rgba(247,244,239,.8),rgba(247,244,239,.8)),url("/images/pergament-hintergrund.webp");background-size:cover;background-position:center top;background-attachment:fixed}
-@media(min-width:1100px){body.ed-body{background-image:linear-gradient(rgba(247,244,239,.8),rgba(247,244,239,.8)),url("/images/pergament-hintergrund-breit.webp")}}
-@media(max-width:760px){body.ed-body{background-attachment:scroll}}
+html:has(body.ed-body){background:#f7f4ef}
+body.ed-body{background:transparent}
+body.ed-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(rgba(247,244,239,.45),rgba(247,244,239,.45)),url("/images/pergament-hintergrund.webp") center/cover no-repeat}
+@media(min-width:1100px){body.ed-body::before{background:linear-gradient(rgba(247,244,239,.45),rgba(247,244,239,.45)),url("/images/pergament-hintergrund-breit.webp") center/cover no-repeat}}
+@media print{body.ed-body::before{display:none}}
+/* Aeltere Seiten (Dokumente, Rechtliches) setzen weisse Abschnitte; das Pergament scheint durch. */
+body.ed-body main section.section[style*="--btb-weiss"]{background:transparent!important}
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{font-weight:400;margin:0;line-height:1.05;letter-spacing:-.015em}

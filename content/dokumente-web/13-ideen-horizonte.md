@@ -1,6 +1,6 @@
 # Ideen & Horizonte
 
-**Dokument 13 · Version 3.9.0 · Stand 5. Dezember 2026**
+**Dokument 13 · Version 3.10.0 · Stand 23. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -14,7 +14,7 @@ Kontakt: office.btmm@gmail.com
 
 # Kurz gesagt
 
-Hier steht, was über das aktuelle Konzept hinaus gedacht wird: Einsamkeit, Lebensabschnitte, Kinder und junge Erwachsene, Schönheit, Scheitern, politische Resilienz, Buddhismus als Wissenschaft des Geistes, ein „Linux der Genossenschaftsökonomie“, geschlossene Kreisläufe, Verteidigung, der Horizont einer Wirtschaft, die Länder verbindet, eine Stadt ohne Autos, in der die Straßenbahn Menschen und Lasten trägt, und eine Politik aus Themenkreisen, die sich im Netz wie eine Zwiebel zeigt.
+Hier steht, was über das aktuelle Konzept hinaus gedacht wird: Einsamkeit, Lebensabschnitte, Kinder und junge Erwachsene, Schönheit, Scheitern, politische Resilienz, Buddhismus als Wissenschaft des Geistes, ein „Linux der Genossenschaftsökonomie“, geschlossene Kreisläufe, eine Gewinnbeteiligung in der Tradition der alten Genossenschaftskassen, Verteidigung, der Horizont einer Wirtschaft, die Länder verbindet, eine Stadt ohne Autos, in der die Straßenbahn Menschen und Lasten trägt, und eine Politik aus Themenkreisen, die sich im Netz wie eine Zwiebel zeigt.
 
 **Das ist kein Teil der Satzung und kein Versprechen.** Manche Gedanken sind reif, manche sind Samen. Alle sind eine Einladung zum Mitdenken. Wenn dir etwas fehlt, widerspricht oder weiterführt, sag es: office.btmm@gmail.com.
 
@@ -127,6 +127,50 @@ Der Kompetenzbaum ist die natürliche Erweiterung vom Konzept (noch nicht in der
 ## Waren als Sicherheit für Direktkredite
 
 Die italienische Bank Credito Emiliano nimmt Parmesan-Laibe, die jahrelang reifen, als Pfand: Nach dem Magazin atmo 10/2026 sind es rund 500.000 Laibe mit einem Wert von 300 Millionen Euro (Bs). Übertragen: Ein Direktkredit könnte durch ein reifendes Warenlager einer Zelle gesichert sein, etwa getrocknetes Holz (E). **Die Coin-Rücklage bleibt davon unberührt:** Sie ist Euro und bleibt Vollreserve (Konzept, noch nicht in der Satzung). Sicherungsübereignung, Bewertung und Verwahrung sind Fragen für Rechtsberatung und Prüfungsverband; hier steht nur die Idee.
+
+## Gewinnbeteiligung statt Zins — die alte Genossenschaftskasse, neu gedacht
+
+Ein Samen vom 23. Dezember 2026, noch ungeprüft (E). **Das ist kein Angebot. BtMM nimmt dafür kein Geld an und sammelt auch keine Zusagen.**
+
+**Altes würdigen, mit Neuem verbinden.** Die Idee ist nicht neu, und das ist ihre Stärke. 1850 gründete Hermann Schulze-Delitzsch mit Bürgern seiner Heimatstadt einen Vorschussverein für Handwerker, 1864 Friedrich Wilhelm Raiffeisen den Heddesdorfer Darlehnskassen-Verein für die Landbevölkerung [I7]. Beide zeigten: Menschen, die einzeln keinen Kredit bekommen, können sich gemeinsam helfen. BtMM will dieses Erbe weiterführen. Alt sind die Selbsthilfe, die Nachbarschaft und die gemeinsame Verantwortung. Neu wären offene Bücher in der App, in denen jede Person sieht, was mit ihrem Geld geschieht, und ein Ertrag, der sich nach dem wirklichen Ergebnis richtet statt nach einem Versprechen.
+
+**Der Gedanke.** Menschen von außen, die nicht Mitglied sind, geben Geld. BtMM verwaltet es und setzt es für benannte Vorhaben ein, etwa eine Werkstatt, eine Solaranlage oder ein Haus. Dafür bekommen sie einen Teil des Gewinns, ähnlich wie Zinsen bei einer Bank, nur ohne festen Satz: in einem guten Jahr mehr, in einem schlechten weniger oder nichts.
+
+**Für Mitglieder ändert sich nichts.** Sie bekommen weiterhin keine Rendite. Ihr Vorteil bleibt der Nutzen: gemeinsame Dinge, Ersparnis und mehr freie Zeit.
+
+**Warum kein fester Zins.** Ein fester Zins ist auch dann fällig, wenn nichts verdient wurde. Dann ist die Versuchung groß, alte Zusagen mit neuem Geld zu bezahlen. Das Windkraftunternehmen Prokon warb mit mindestens 6 Prozent und meldete im Januar 2014 Insolvenz an; rund 75.000 Menschen hatten 1,4 Milliarden Euro in Genussrechte gegeben [I8]. Daraus folgt für BtMM: Es wird nur verteilt, was erwirtschaftet ist.
+
+**So könnte es ablaufen (E):**
+
+1. **Ein Vorhaben, eine Rechnung.** Geld wird nur für ein benanntes Vorhaben gegeben, mit Kostenplan und einer Rechnung für den guten, den mittleren und den schlechten Fall.
+2. **Die Mitglieder beschließen.** Ohne ihren Beschluss beginnt nichts.
+3. **Getrennt geführt.** Das Geld liegt auf einem eigenen Konto und wird nur für dieses Vorhaben verwendet. Der Coin und die Coin-Rücklage bleiben unberührt.
+4. **Offene Bücher.** Einnahmen, Ausgaben und Ergebnis stehen laufend in der App.
+5. **Feste Reihenfolge am Jahresende.** Zuerst Löhne, Steuern und laufende Kosten, dann Tilgung und Instandhaltung. Erst der Rest ist Überschuss und wird geteilt.
+6. **Keine Macht durch Geld.** Eine Beteiligung bringt kein Stimmrecht. Es bleibt bei „ein Mitglied, eine Stimme“.
+7. **Ein klares Ende.** Laufzeit und Rückzahlung stehen vorher fest. Zurückgezahlt wird nur, wenn es die Genossenschaft nicht gefährdet.
+
+**Ein Rechenbeispiel (E, Annahmen, keine Prognose).** Ein Vorhaben braucht 100.000 Euro. Vom Überschuss gehen 20 Prozent in die Rücklage, 30 Prozent in neue Vorhaben und 50 Prozent an die Geldgebenden:
+
+| Jahr | Überschuss | Rücklage (20 %) | Neue Vorhaben (30 %) | Geldgebende (50 %) | Ertrag auf 100.000 € |
+|---|---|---|---|---|---|
+| schlecht | 0 € | 0 € | 0 € | 0 € | 0 % |
+| mittel | 4.000 € | 800 € | 1.200 € | 2.000 € | 2 % |
+| gut | 8.000 € | 1.600 € | 2.400 € | 4.000 € | 4 % |
+
+Für 10 Prozent müsste dasselbe Vorhaben jedes Jahr 20.000 Euro Überschuss bringen, nach Löhnen und allen Kosten. Sparsamkeit hilft dabei, aber sie ersetzt keinen Ertrag. Deshalb werden 10 Prozent hier nicht in Aussicht gestellt.
+
+**Warum keine eigene Bank.** Wer Geld annimmt und die Rückzahlung unbedingt verspricht, betreibt das Einlagengeschäft und braucht eine Erlaubnis; für eine Bank sind mindestens fünf Millionen Euro Anfangskapital nachzuweisen [I9]. Das ist für lange Zeit kein Weg. Näher liegen eine Partnerbank wie die GLS Bank, die schon im Konzept genannt ist, und Formen der Beteiligung ohne Bankerlaubnis.
+
+**Was rechtlich zu klären ist (N):**
+
+- **Die Form.** Denkbar sind Genussrechte oder Nachrangdarlehen mit Gewinnbeteiligung. Fremdes Geld zu verwalten kann eine eigene Erlaubnis brauchen; auch das ist vorher zu klären. Genussrechte und Nachrangdarlehen fallen unter das Vermögensanlagengesetz; wer sie öffentlich anbietet, braucht in der Regel einen von der BaFin gebilligten Prospekt [I10].
+- **Das Darlehen von Mitgliedern** hat eigene, enge Grenzen: höchstens 25.000 Euro je Mitglied, das kein Unternehmen ist, und 2,5 Millionen Euro insgesamt, dazu eine Obergrenze für den Zins [I11].
+- **Das Risiko.** Geldgebende können alles verlieren. Das muss vorn stehen, nicht im Kleingedruckten.
+
+**Wo es sich mit dem bisherigen Konzept reibt.** „Keine Rendite“ gilt für Mitglieder und bleibt. Die übrigen Dokumente sagen aber auch: keine Investoren, Direktkredite nur von Mitgliedern und ohne öffentliche Werbung. Eine Gewinnbeteiligung für Menschen von außen wäre davon eine Abweichung. Ob BtMM sie will, entscheiden die Mitglieder nach der Gründung. Bis dahin gilt das Konzept.
+
+> **Ehrlich gesagt:** Ob ein Vorhaben überhaupt genug Überschuss bringt, zeigt erst eine echte Rechnung. Vor jedem Euro stehen die Prüfung durch Rechtsberatung und Prüfungsverband, ein Kostenplan und ein Beschluss der Mitglieder.
 
 ## Dächer, Energie und Mahdregel
 
@@ -311,5 +355,10 @@ Auf jeder Schale gibt es zwei Wege: tiefer in dieselbe Tür oder seitwärts in d
 | I4 | Frankfurt University of Applied Sciences: Abschlussbericht LastMileTram (März 2020) | https://www.frankfurt-university.de/fileadmin/standard/Hochschule/Fachbereich_1/FFin/Neue_Mobilitaet/Veroeffentlichungen/2020/Abschlussbericht_LastMileTram.pdf | Technisch möglich; 1,93 € statt 1,65 € je Paket, CO₂ −57 %; 223 Boxen ersetzen 89 Fahrzeuge |
 | I5 | KIT, Pressemitteilung 053/2024: LogIKTram | https://kit.edu/kit/english/pi_2024_053_mobility-tram-takes-over-parcel-service.php | 2021–2024, rund 2,75 Mio. € Förderung, Demonstrator, automatisches Be- und Entladen untersucht |
 | I6 | § 3 Nr. 15 EStG | https://www.gesetze-im-internet.de/estg/__3.html | Arbeitgeberzuschüsse zum ÖPNV zusätzlich zum ohnehin geschuldeten Arbeitslohn steuerfrei (Wortlaut geprüft 13.11.2026) |
+| I7 | DZ Bank: Geschichte | https://dzbank.com/content/dzbank/en/home/we-are-dz-bank/history.html | Vorschussverein Delitzsch 1850; Heddesdorfer Darlehnskassen-Verein 1864 |
+| I8 | Stiftung Warentest zu Prokon | https://www.test.de/Prokon-Insolvenz-Hoffnung-fuer-Anleger-4701648-0/ · https://www.test.de/Prokon-Genussrechte-im-grossen-Stil-4589379-4589385/ | 75.000 Anlegende, 1,4 Milliarden Euro Genussrechte, mindestens 6 % zugesagt, Insolvenzantrag Januar 2014 |
+| I9 | Deutsche Bundesbank: Erlaubnisverfahren | https://www.bundesbank.de/de/aufgaben/bankenaufsicht/einzelaspekte/eignungspruefung-erlaubnisverfahren-inhaberkontrolle/erlaubnisverfahren-597854 | Erlaubnispflicht; Anfangskapital fünf Millionen Euro |
+| I10 | §§ 1 und 6 Vermögensanlagengesetz | https://www.gesetze-im-internet.de/vermanlg/ | Nachrangdarlehen und Genussrechte als Vermögensanlagen; Prospektpflicht beim öffentlichen Angebot |
+| I11 | § 21b Genossenschaftsgesetz | https://www.gesetze-im-internet.de/geng/__21b.html | Mitgliederdarlehen: Höchstbeträge und Zinsgrenze |
 
 Alle weiteren Zahlen stammen aus dem Konzept (jeweils aktuelle Fassung) und dem BtMM-Rechner v2.13.0.

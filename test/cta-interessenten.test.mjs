@@ -6,7 +6,7 @@ const lies = (p) => readFileSync(new URL(`../${p}`, import.meta.url), 'utf8')
 
 test('Interessentenliste: einfach, ohne Druck, ohne Verkauf', () => {
   const cta = lies('components/editorial/InteressentenCta.tsx')
-  for (const s of ['Ich bin interessiert', 'Wir kommen auf dich zu, wenn es so weit ist', 'Keine Verpflichtung', 'kein Verkauf und keine Beiträge vor Gründung und Jobcenter-Klärung', 'Tester werden', 'Mitglied werden', 'Allkreis-Einladung anfragen', 'Space Ride testen', 'Back to Balance kontaktieren']) {
+  for (const s of ['Ich bin interessiert', 'Wir kommen auf dich zu, wenn es so weit ist', 'Keine Verpflichtung', 'kein Verkauf und keine Beiträge vor Gründung und rechtlicher Klärung', 'Tester werden', 'Mitglied werden', 'Allkreis-Einladung anfragen', 'Space Ride testen', 'Back to Balance kontaktieren']) {
     assert.ok(cta.includes(s), s)
   }
 })

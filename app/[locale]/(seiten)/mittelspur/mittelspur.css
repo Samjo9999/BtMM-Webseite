@@ -1,0 +1,49 @@
+/* Mittelspur: gleicher Aufbau wie Space Ride, mit dem Waldweg als Bühne. */
+.ms-hero{position:relative;display:flex;align-items:flex-end;min-height:min(86vh,860px);background:#16210f url(/images/mittelspur-waldweg.webp) center 60%/cover;color:#f7f4ef}
+.ms-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,8,.1) 20%,rgba(10,12,8,.82))}
+.ms-hero-text{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:clamp(48px,8vw,120px) var(--gut) clamp(32px,4vw,56px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
+.ms-logo{background:#2b1630;border-radius:20px;width:clamp(96px,11vw,150px);aspect-ratio:37/60;display:flex;align-items:center;justify-content:center}
+.ms-logo img{height:78%;width:auto}
+.ms-hero h1{color:#f7f4ef!important;font-size:clamp(46px,7vw,104px);line-height:1;letter-spacing:-.02em}
+.ms-hero p{max-width:40em;margin-top:18px;font-size:clamp(19px,1.6vw,23px);line-height:1.5;color:#f7f4ef}
+.ms-hero .ed-ctas{margin-top:28px}
+.ms-hero .ed-btn.ed-btn-solid{background:#f7f4ef;color:#2b1630;border-color:#f7f4ef}
+.ms-hero .ed-btn.ed-btn-solid:hover{background:#ddcddf;border-color:#ddcddf}
+.ms-hero .ed-btn.ed-btn-line{color:#f7f4ef;border-color:#f7f4ef;background:rgba(43,22,48,.55)}
+.ms-hero .ed-btn.ed-btn-line:hover{background:#f7f4ef;color:#2b1630}
+.ms-krise dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,64px)}
+.ms-krise dt{font-size:18px;color:var(--soft)}
+.ms-krise dd{margin:4px 0 0;font:400 clamp(26px,2.6vw,38px)/1.15 var(--serif)}
+@media(max-width:880px){.ms-krise dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.ms-hero-text{grid-template-columns:minmax(0,1fr)}}
+.ms-hero-klein{min-height:min(58vh,560px)}
+.ms-hero-klein h1{font-size:clamp(38px,5vw,72px)}
+.ms-tabs{position:sticky;top:72px;z-index:5;background:#2b1630}
+.ms-tabs ul{list-style:none;display:flex;gap:4px;max-width:1240px;margin:0 auto;padding:0 var(--gut);overflow-x:auto;scrollbar-width:none}
+body.ed-body .ms-tabs a{display:block;white-space:nowrap;padding:18px 16px 15px;color:#dccfe0;text-decoration:none;font-size:18px;border-bottom:3px solid transparent}
+body.ed-body .ms-tabs li:first-child a{padding-left:0}
+body.ed-body .ms-tabs a:hover{color:#f7f4ef}
+body.ed-body .ms-tabs a[aria-current]{color:#f7f4ef;border-bottom-color:#f7f4ef}
+body.ed-body .ms-tabs a:focus-visible{outline:2px solid #f7f4ef;outline-offset:-4px}
+.ms-mehr{margin-top:14px}
+.ms-gedanke{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(28px,6vw,96px);align-items:center}
+.ms-gedanke .ms-logo{width:clamp(130px,18vw,230px)}
+.ms-schluss{max-width:820px;margin-left:auto;margin-right:auto;text-align:center}
+.ms-schluss .ed-ctas{justify-content:center;margin:28px 0 20px}
+.ms-schluss h2{margin-bottom:14px}
+.ms-foto{position:absolute;right:16px;bottom:10px;z-index:1;font-size:14px;color:#f7f4ef!important;text-decoration:none}
+.ms-foto:hover{text-decoration:underline}
+@media(max-width:600px){.ms-hero-text{padding-bottom:52px}.ms-tabs{position:static}.ms-tabs ul{flex-wrap:wrap;padding-top:8px;padding-bottom:8px}.ms-gedanke{grid-template-columns:minmax(0,1fr)}body.ed-body .ms-tabs a{padding:11px 14px 9px 0;font-size:17px}}
+.ms-rechner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center}
+.ms-rechner label{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;margin-bottom:26px;font-size:18px}
+.ms-rechner label strong{font-weight:400;font-size:21px}
+.ms-rechner input{grid-column:1/-1;width:100%;height:32px;accent-color:#2b1630}
+.ms-rechner table{width:100%;border-collapse:collapse;font-size:19px}
+.ms-rechner th,.ms-rechner td{text-align:left;font-weight:400;padding:14px 0;border-bottom:1px solid #cbb9c9}
+.ms-rechner td{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;padding-left:20px}
+.ms-rechner .ms-summe th,.ms-rechner .ms-summe td{border-bottom:0;border-top:2px solid var(--ink);font:400 clamp(24px,2.4vw,34px)/1.2 var(--serif)}
+@media(max-width:880px){.ms-rechner{grid-template-columns:minmax(0,1fr)}}
+body.ed-body .ms-rechner th{text-transform:none;letter-spacing:0;font-family:var(--serif);font-size:19px;color:var(--ink)}
+body.ed-body .ms-rechner .ms-summe th{font-size:clamp(24px,2.4vw,34px)}
+.ms-ziel p{font-size:19px;line-height:1.55;color:#dccfe0}
+.ms-ziel p+p{margin-top:14px}
