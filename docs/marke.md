@@ -1,0 +1,11 @@
+# Markenidentität BtMM
+
+Stand 23.12.2026, Festlegungen von Samjo. Gilt für Webseiten, Apps, Flyer und Dokumente.
+
+- **Hintergrund:** überall Pergament, eine durchgehende Fläche. Kein Wechsel zwischen Pergament und Beige. Bild: `public/images/pergament-hintergrund.webp` (Handy) und `pergament-hintergrund-breit.webp` (Bildschirm), selbst erzeugt, dazu eine helle Schicht `rgba(247,244,239,.45)`.
+- **Marken-Lila:** `#2b1630` für die obere Leiste, den Fußbereich, Knöpfe und dunkle Flächen, immer mit weißer Schrift.
+- **Akzente:** Pflaume `#780268`, Violett `#9e57a4`. Alle Werte stehen in `app/tokens.css`.
+- **Schrift und Raum:** EB Garamond für Überschriften und Text, Space Mono für kleine Beschriftungen, viel freier Raum.
+- **Logo:** ineinander verschlungene Ringe. Jede App hat ein eigenes Zeichen in denselben Farben.
+- **Sätze:** „Wirtschaften auf Augenhöhe“, darunter „Start in Freiburg, Ziel weltweit“. Shop: „We wear what we stand for“.
+- **Ausnahme:** Das Spiel Silberhorn behält seine Spielwelt als Hintergrund.
