@@ -31,7 +31,7 @@ export default function Loading() {
               animation: `btmm-lade-puls ${DURATION}s ease-out ${i * (DURATION / PULSES)}s infinite`,
             }}
           >
-            <Image src="/logo.png" alt="" width={LOGO} height={LOGO} priority={i === 0} style={{ objectFit: 'contain' }} />
+            <Image src="/images/editorial/btmm-logo.webp" alt="" width={LOGO} height={LOGO} priority={i === 0} style={{ objectFit: 'contain' }} />
           </div>
         ))}
       </div>
