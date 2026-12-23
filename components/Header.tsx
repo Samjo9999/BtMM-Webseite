@@ -60,7 +60,7 @@ export function Header({ locale }: { locale: Locale }) {
         {/* Logo */}
         <Link href={`/${locale}`} style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', textDecoration: 'none', flexShrink: 0 }}>
           <Image
-            src="/images/editorial/btmm-logo.webp"
+            src="/logo.png"
             alt={`${BRAND_FULL} Logo`}
             width={44}
             height={44}
