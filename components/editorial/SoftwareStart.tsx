@@ -25,7 +25,7 @@ const SOFTWARE = [
 const TEXTE: Record<string, Texte> = {
   de: {
     label: 'Softwarelösungen',
-    slogan: 'Wirtschaften auf Augenhöhe · Start in Freiburg, Ziel weltweit',
+    slogan: 'Wirtschaften auf Augenhöhe',
     titel: 'Unsere Software – klar, ehrlich, ohne Werbung',
     lead: 'Von hier geht es direkt zu Space Ride und allen anderen Softwarelösungen. Jede Lösung hat eine eigene Seite mit Stand, Zugang und nächsten Schritten.',
     alle: 'Alle Softwarelösungen',
@@ -44,7 +44,7 @@ const TEXTE: Record<string, Texte> = {
   },
   en: {
     label: 'Software solutions',
-    slogan: 'Doing business as equals · Starting in Freiburg, aiming worldwide',
+    slogan: 'Doing business as equals',
     titel: 'Our software – one website for every branch',
     lead: 'Go directly from here to Space Ride and every other software solution. Each solution has its own page with its status, access and next steps.',
     alle: 'All software solutions',
@@ -63,7 +63,7 @@ const TEXTE: Record<string, Texte> = {
   },
   es: {
     label: 'Soluciones de software',
-    slogan: 'Economía en pie de igualdad · Inicio en Friburgo, meta mundial',
+    slogan: 'Economía en pie de igualdad',
     titel: 'Nuestro software: una página para cada área',
     lead: 'Desde aquí puedes ir directamente a Space Ride y a todas las demás soluciones de software.',
     alle: 'Todas las soluciones de software',
@@ -72,7 +72,7 @@ const TEXTE: Record<string, Texte> = {
   },
   fr: {
     label: 'Solutions logicielles',
-    slogan: 'Économie à hauteur d’yeux · Départ à Fribourg, horizon mondial',
+    slogan: 'Économie à hauteur d’yeux',
     titel: 'Nos logiciels : une page pour chaque activité',
     lead: 'Accédez directement d’ici à Space Ride et à toutes les autres solutions logicielles.',
     alle: 'Toutes les solutions logicielles',
@@ -81,7 +81,7 @@ const TEXTE: Record<string, Texte> = {
   },
   pt: {
     label: 'Soluções de software',
-    slogan: 'Economia em pé de igualdade · Começo em Freiburg, meta mundial',
+    slogan: 'Economia em pé de igualdade',
     titel: 'O nosso software: uma página para cada área',
     lead: 'A partir daqui, vá diretamente para o Space Ride e todas as outras soluções de software.',
     alle: 'Todas as soluções de software',
@@ -90,7 +90,7 @@ const TEXTE: Record<string, Texte> = {
   },
   ru: {
     label: 'Программные решения',
-    slogan: 'Экономика на равных · Старт в Freiburg, цель — весь мир',
+    slogan: 'Экономика на равных',
     titel: 'Наше программное обеспечение — отдельная страница для каждого направления',
     lead: 'Отсюда можно сразу перейти к Space Ride и всем другим программным решениям.',
     alle: 'Все программные решения',
@@ -99,7 +99,7 @@ const TEXTE: Record<string, Texte> = {
   },
   zh: {
     label: '软件方案',
-    slogan: '平等经营 · 始于 Freiburg，面向全球',
+    slogan: '平等经营',
     titel: '我们的软件——每个业务都有自己的页面',
     lead: '从这里可以直接进入 Space Ride 和所有其他软件方案。',
     alle: '所有软件方案',
@@ -108,7 +108,7 @@ const TEXTE: Record<string, Texte> = {
   },
   ja: {
     label: 'ソフトウェアソリューション',
-    slogan: '対等な経済 · Freiburg から始め、世界を目指します',
+    slogan: '対等な経済',
     titel: '私たちのソフトウェア——各事業に専用ページ',
     lead: 'ここから Space Ride と他のすべてのソフトウェアソリューションへ直接進めます。',
     alle: 'すべてのソフトウェアソリューション',
@@ -117,7 +117,7 @@ const TEXTE: Record<string, Texte> = {
   },
   hi: {
     label: 'सॉफ़्टवेयर समाधान',
-    slogan: 'बराबरी पर अर्थव्यवस्था · Freiburg से शुरुआत, लक्ष्य विश्व',
+    slogan: 'बराबरी पर अर्थव्यवस्था',
     titel: 'हमारा सॉफ़्टवेयर — हर शाखा की अपनी वेबसाइट',
     lead: 'यहाँ से सीधे Space Ride और सभी अन्य सॉफ़्टवेयर समाधानों पर जाएँ।',
     alle: 'सभी सॉफ़्टवेयर समाधान',
@@ -126,7 +126,7 @@ const TEXTE: Record<string, Texte> = {
   },
   bn: {
     label: 'সফটওয়্যার সমাধান',
-    slogan: 'সমান মর্যাদায় অর্থনীতি · Freiburg-এ শুরু, লক্ষ্য বিশ্ব',
+    slogan: 'সমান মর্যাদায় অর্থনীতি',
     titel: 'আমাদের সফটওয়্যার — প্রতিটি শাখার নিজস্ব ওয়েবসাইট',
     lead: 'এখান থেকে সরাসরি Space Ride এবং অন্য সব সফটওয়্যার সমাধানে যান।',
     alle: 'সব সফটওয়্যার সমাধান',
@@ -135,7 +135,7 @@ const TEXTE: Record<string, Texte> = {
   },
   ar: {
     label: 'حلول البرمجيات',
-    slogan: 'اقتصاد على قدم المساواة · البداية في Freiburg والهدف العالم',
+    slogan: 'اقتصاد على قدم المساواة',
     titel: 'برمجياتنا — صفحة خاصة لكل فرع',
     lead: 'انتقل من هنا مباشرة إلى Space Ride وجميع حلول البرمجيات الأخرى.',
     alle: 'جميع حلول البرمجيات',
