@@ -75,7 +75,7 @@ const FESTE_ANGEBOTE: Angebot[] = [
 ]
 
 // Weitere Standbeine aus dem Kategorienbaum – ehrlich als In Vorbereitung,
-// kein Verkauf vor der Jobcenter-Klärung.
+// kein Verkauf vor der rechtlichen Klärung.
 function geplanteAngebote(locale: string): Angebot[] {
   const eintraege: Array<[string, string, string, string, string, string[], string, string]> = [
     // id, titel, art, lebensbereich, unterkategorie, ortPfad, beschreibung, link
@@ -93,7 +93,7 @@ function geplanteAngebote(locale: string): Angebot[] {
     id: `geplant-${id}`,
     titel,
     beschreibung,
-    details: ['In Vorbereitung', 'Kein Verkauf vor der Jobcenter-Klärung'],
+    details: ['In Vorbereitung', 'Kein Verkauf vor der rechtlichen Klärung'],
     ort: ortPfad[ortPfad.length - 1],
     kategorie: unterkategorie,
     preis: 'In Vorbereitung',

@@ -45,7 +45,7 @@ export function InteressentenCta({
         <p className="ed-lead">
           Einfach kurz schreiben: „Ich bin interessiert.“ Mehr braucht es nicht.
           Wir kommen auf dich zu, wenn es so weit ist. Keine Verpflichtung,
-          kein Verkauf und keine Beiträge vor Gründung und Jobcenter-Klärung.
+          kein Verkauf und keine Beiträge vor Gründung und rechtlicher Klärung.
         </p>
         <div className="ed-ctas" style={{ marginTop: 28 }}>
           {wege.map((weg, i) => (

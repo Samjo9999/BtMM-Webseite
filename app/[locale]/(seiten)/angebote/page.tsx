@@ -93,7 +93,7 @@ export default async function AngebotePage() {
               <p style={{ lineHeight: 1.7, marginBottom: '1rem', color: 'var(--ink)' }}>
                 Einfach kurz schreiben: „Ich bin interessiert.“ Wir kommen auf dich zu,
                 wenn es so weit ist. Keine Verpflichtung, kein Verkauf und keine
-                Beiträge vor Gründung und Jobcenter-Klärung.
+                Beiträge vor Gründung und rechtlicher Klärung.
               </p>
               <p style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
                 <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Back%20to%20Balance&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20an%20Back%20to%20Balance%20und%20h%C3%A4tte%20gern%20Kontakt.%0A%0AName%3A%0AAnliegen%3A%0A" style={{ display: 'inline-block', background: '#2b1630', color: '#ffffff', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>

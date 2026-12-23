@@ -36,7 +36,7 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'OpenAI',
     'Ollama',
     'lokal',
-    'FAQ',
+    'Häufige Fragen',
     'Support',
     'Telefonagent',
     'use-cases-pdf',
