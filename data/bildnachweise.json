@@ -189,6 +189,14 @@
     {
       "datei": "public/images/pergament-hintergrund-breit.webp",
       "hinweis": "Pergament-Hintergrund der Marke, breite Fassung; Herkunft wird noch bestätigt"
+    },
+    {
+      "datei": "public/images/mittelspur-waldweg.webp",
+      "hinweis": "Waldweg aus den Mittelspur-Flyern (23.12.2026); Herkunft wird noch bestätigt"
+    },
+    {
+      "datei": "public/images/mittelspur-pfeil.webp",
+      "hinweis": "Mittelspur-Logo, eigenes Zeichen von BtMM"
     }
   ],
   "fotos": [

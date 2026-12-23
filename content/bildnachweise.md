@@ -179,3 +179,5 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/space-ride-leitplanken.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
 | `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund der Marke, eingebaut am 22.12.2026; Herkunft wird noch bestätigt |
 | `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund der Marke, breite Fassung; Herkunft wird noch bestätigt |
+| `public/images/mittelspur-waldweg.webp` | Waldweg aus den Mittelspur-Flyern (23.12.2026); Herkunft wird noch bestätigt |
+| `public/images/mittelspur-pfeil.webp` | Mittelspur-Logo, eigenes Zeichen von BtMM |
