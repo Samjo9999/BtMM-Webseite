@@ -512,3 +512,10 @@ body.ed-body footer.ed-footer{background:var(--night);color:#fff;border-top:0}
 body.ed-body footer.ed-footer :is(p,a,nav,.ed-fine,span,strong,b){color:#fff}
 body.ed-body footer.ed-footer .ed-fine{border-top-color:rgba(255,255,255,.25)}
 body.ed-body footer.ed-footer a:focus-visible{outline-color:#fff}
+
+/* Bilder und Videos mit dezent runden Ecken (Samjo, 23.12.2026). Randlose Kopfbilder bleiben randlos. */
+body.ed-body{--bild-radius:16px}
+body.ed-body .ed-photo:not(.ed-bleed),body.ed-body .ed-video,body.ed-body .ed-video-platz{border-radius:var(--bild-radius);overflow:hidden}
+body.ed-body main figure:not(.ed-bg) img,body.ed-body main .ed-loop img,body.ed-body main .ed-photo img,
+body.ed-body main video:not(.ed-bg video),body.ed-body main .ed-wrap img:not([src*="logo"]):not([src*="icon"]){border-radius:var(--bild-radius)}
+body.ed-body main .ed-full .ed-bg :is(img,video),body.ed-body main .sr-film video,body.ed-body main .ed-bleed,body.ed-body main .ed-bleed img{border-radius:0}
