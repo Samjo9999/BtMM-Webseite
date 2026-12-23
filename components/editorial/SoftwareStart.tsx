@@ -166,19 +166,13 @@ export function SoftwareStartLeiste({ locale }: { locale: string }) {
           gap: '10px 22px',
         }}
       >
-        <strong style={{ fontSize: 18 }}>{t.label} – {t.slogan}:</strong>
+        <strong style={{ fontSize: 18 }}>{t.label} – {t.slogan}</strong>
         <Link href={l('/software')} style={{ color: '#ffffff', fontWeight: 700, textUnderlineOffset: 4 }}>
           {t.alle}
         </Link>
-        {SOFTWARE.map((item) => (
-          <Link
-            key={item.href}
-            href={l(item.href)}
-            style={{ color: '#ffffff', textUnderlineOffset: 4 }}
-          >
-            {item.name}
-          </Link>
-        ))}
+        <Link href={l('/space-ride')} style={{ color: '#ffffff', textUnderlineOffset: 4 }}>
+          Space Ride
+        </Link>
       </div>
     </section>
   )
