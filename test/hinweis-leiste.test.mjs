@@ -61,7 +61,7 @@ test('Deutsch nennt den festgelegten Slogan, alle Sprachen haben dieselben Schl√
   assert.equal(de.balanceOrt, 'Freiburg')
   assert.equal(de.shopName, 'BtMM Shop')
   assert.equal(de.shopProdukt, 'Bio-T-Shirts')
-  const claim = 'What we wear says what we stand for'
+  const claim = 'We wear what we stand for'
   assert.equal(de.shopSlogan, claim)
   const en = JSON.parse(lese('messages/en/hinweis.json'))
   assert.equal(en.shopName, 'BtMM Shop')
