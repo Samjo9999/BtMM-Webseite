@@ -28,7 +28,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-cols">
             <div><h3>Im Alltag festgehalten</h3><p>Ihre Patientinnen und Patienten tragen schnell ein, über Skalen und Symbole, die sie selbst wählen oder erstellen.</p></div>
-            <div><h3>Als Verlauf lesbar</h3><p>Eine einfache Übersicht zeigt die Entwicklung. Mit KI-Unterstützung werden mögliche Zusammenhänge sichtbar.</p></div>
+            <div><h3>Als Verlauf lesbar</h3><p>Eine einfache Übersicht zeigt die Entwicklung. Mittelspur zeigt die Einträge und deutet sie nicht.</p></div>
             <div><h3>Nur mit Freigabe</h3><p>Sie sehen ausschließlich, was die Person ausdrücklich freigibt.</p></div>
           </div>
         </div>

@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 const daten = [
   ['Teilen ist freiwillig', 'Ohne deine Freigabe sieht niemand deine Einträge. Du wählst aus, was du zeigst.'],
   ['Keine Weitergabe innerhalb von BtMM', 'Deine Gesundheitsdaten gehen nicht an Back to Balance oder andere Bereiche.'],
-  ['Hinweise statt Urteile', 'Die KI zeigt mögliche Zusammenhänge. Sie stellt keine Diagnose und sagt nichts voraus.'],
+  ['Anzeigen statt deuten', 'Mittelspur zeigt, was du einträgst. Es bewertet nichts, stellt keine Diagnose und sagt nichts voraus.'],
 ] as const
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
@@ -51,7 +51,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <ol className="sr-schritte">
             <li><h3>Selbst einrichten</h3><p>Du wählst oder erstellst Aktivitäten und Skalen, passend zu deinem Leben. 285 Symbole in 21 Kategorien stehen bereit.</p></li>
             <li><h3>Kurz eintragen</h3><p>Skala antippen, Symbol wählen, fertig. Ein Satz dazu geht auch, muss aber nicht sein.</p></li>
-            <li><h3>Verlauf ansehen</h3><p>Eine einfache Übersicht zeigt deine Verläufe. Mit KI-Unterstützung werden Zusammenhänge sichtbar, zum Beispiel zwischen Schlaf und Stimmung.</p></li>
+            <li><h3>Verlauf ansehen</h3><p>Eine einfache Übersicht zeigt deine Verläufe. Was sie bedeuten, entscheidest du.</p></li>
           </ol>
         </div>
       </section>
