@@ -102,7 +102,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </p>
           </div>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-line" href="/downloads/BtMM-Mittelspur-71.apk" download>Mittelspur für Android herunterladen</a>
+            <a className="ed-btn ed-btn-line" href="/downloads/BtMM-Mittelspur-73.apk" download>Mittelspur für Android herunterladen</a>
             <a className="ed-btn ed-btn-line" href={`${haupt}/software`}>Alle Programme von BtMM</a>
           </div>
         </div>

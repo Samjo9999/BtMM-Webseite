@@ -50,7 +50,7 @@ test('POS intern und Space-Ride-APK ehrlich noch nicht verfügbar', () => {
 
 test('Mittelspur-APK liegt auf der Webseite, Prüfsumme und Links stimmen', async () => {
   const { createHash } = await import('node:crypto')
-  const datei = 'downloads/BtMM-Mittelspur-71.apk'
+  const datei = 'downloads/BtMM-Mittelspur-73.apk'
   const summe = createHash('sha256').update(readFileSync(join(root, 'public', datei))).digest('hex')
   for (const html of [deApp, enApp]) {
     assert.ok(html.includes(`href="/${datei}"`))
