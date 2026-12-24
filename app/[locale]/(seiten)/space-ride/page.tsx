@@ -243,7 +243,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </details>
             <details className="sr-mehr">
               <summary>Unsere Werte</summary>
-              <div className="ed-prose"><p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p></div>
+              <div className="ed-prose"><p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelpfad, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p></div>
             </details>
           </div>
         </div>

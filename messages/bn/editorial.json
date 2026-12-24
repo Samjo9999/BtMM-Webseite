@@ -1,7 +1,7 @@
 {
   "skip": "মূল বিষয়ে যান",
   "topBar": {
-    "status": "সমবায় গঠনাধীন · এখনও প্রতিষ্ঠিত নয় · Freiburg-এ শুরু, লক্ষ্য বিশ্ব",
+    "status": "সমবায় গঠনাধীন · এখনও প্রতিষ্ঠিত নয়",
     "ariaWeitere": "More pages",
     "software": "নতুন অফার: সফটওয়্যার সমাধান — সমান মর্যাদায় অর্থনীতি"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride সুরক্ষা-সীমা",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

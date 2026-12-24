@@ -1,7 +1,7 @@
 {
   "skip": "Skip to content",
   "topBar": {
-    "status": "Cooperative in formation · not yet founded · Starting in Freiburg, aiming worldwide",
+    "status": "Cooperative in formation · not yet founded",
     "ariaWeitere": "More pages",
     "software": "New offerings: software solutions — Doing business as equals"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride Guardrails",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

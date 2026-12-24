@@ -48,7 +48,7 @@ test('Gemüse-Änderung bis 2 Tage vor Abholung', () => {
 test('Teststand-Seite nennt Slogans und die Unverbindlichkeit', () => {
   const seite = readFileSync(join(root, 'app/[locale]/(seiten)/teststand/page.tsx'), 'utf8')
   assert.match(seite, /Wirtschaften auf Augenhöhe/)
-  assert.match(seite, /Start in Freiburg, Ziel weltweit/)
+  assert.doesNotMatch(seite, /Start in Freiburg, Ziel weltweit/)
   assert.match(seite, /Ganzkörper-Muskelentspannung durch sanfte Schwingungen/)
   assert.match(seite, /keine Bestellung/)
   assert.doesNotMatch(seite, /jetzt kaufen|in den Warenkorb|zur Kasse/i)

@@ -23,7 +23,7 @@ test('Angebote haben Software-Button und alle Softwarelösungen', () => {
   assert.match(angebote, /angebote#software/)
   assert.match(angebote, /\/software/)
   assert.match(angebote, /Softwarelösungen ansehen/)
-  for (const name of ['Space Ride','Allkreis','Mittelspur','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
+  for (const name of ['Space Ride','Allkreis','Mittelpfad','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
     assert.ok(accordion.includes(name), name)
   }
   assert.match(angebote, /Wirtschaften auf Augenhöhe/)

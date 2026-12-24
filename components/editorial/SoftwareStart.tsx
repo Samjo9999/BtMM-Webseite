@@ -13,7 +13,7 @@ type Texte = {
 const SOFTWARE = [
   { name: 'Space Ride', href: '/space-ride' },
   { name: 'Allkreis', href: '/allkreis' },
-  { name: 'Mittelspur', href: '/mittelspur' },
+  { name: 'Mittelpfad', href: '/mittelpfad' },
   { name: 'Taktwelle', href: '/taktwelle' },
   { name: 'Wahrer Preis', href: '/wahrer-preis' },
   { name: 'Energiemanager', href: '/energiemanager' },

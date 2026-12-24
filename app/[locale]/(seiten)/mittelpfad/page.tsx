@@ -3,44 +3,44 @@ import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
-import { MittelspurFoto, MittelspurKrise, MittelspurTabs } from '@/components/software/MittelspurKopf'
+import { MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
 import '../space-ride/space-ride.css'
-import './mittelspur.css'
+import './mittelpfad.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return softwareMetadata('mittelspur', params.locale)
+  return softwareMetadata('mittelpfad', params.locale)
 }
 
 const daten = [
   ['Teilen ist freiwillig', 'Ohne deine Freigabe sieht niemand deine Einträge. Du wählst aus, was du zeigst.'],
   ['Keine Weitergabe innerhalb von BtMM', 'Deine Gesundheitsdaten gehen nicht an Back to Balance oder andere Bereiche.'],
-  ['Anzeigen statt deuten', 'Mittelspur zeigt, was du einträgst. Es bewertet nichts, stellt keine Diagnose und sagt nichts voraus.'],
+  ['Anzeigen statt deuten', 'Mittelpfad zeigt, was du einträgst. Es bewertet nichts, stellt keine Diagnose und sagt nichts voraus.'],
 ] as const
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   const haupt = `https://b-t-m-m.com/${locale}`
-  const app = SOFTWARE.mittelspur.links[0].href
+  const app = SOFTWARE.mittelpfad.links[0].href
 
   return (
     <>
       <section className="ms-hero">
         <div className="ms-hero-text">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <div className="ms-logo"><img src="/images/mittelspur-pfeil.webp" width={253} height={598} alt="" /></div>
+          <div className="ms-logo"><img src="/images/mittelpfad-pfeil.webp" width={253} height={598} alt="" /></div>
           <div>
-            <h1>Mittelspur</h1>
+            <h1>Mittelpfad</h1>
             <p>Dein Tagebuch für Stimmung, Schlaf, Ziele, Körper und soziale Aktivitäten. Schnell eingetragen über Skalen und Symbole statt mit langem Schreiben.</p>
             <div className="ed-ctas">
-              <a className="ed-btn ed-btn-solid" href={app}>Mittelspur öffnen</a>
+              <a className="ed-btn ed-btn-solid" href={app}>Mittelpfad öffnen</a>
               <a className="ed-btn ed-btn-line" href="#so-funktioniert-es">So funktioniert es</a>
             </div>
           </div>
         </div>
-        <MittelspurFoto />
+        <MittelpfadFoto />
       </section>
 
-      <MittelspurTabs aktiv="/mittelspur" locale={locale} />
+      <MittelpfadTabs aktiv="/mittelpfad" locale={locale} />
 
       <section className="ed-band" id="so-funktioniert-es">
         <div className="ed-wrap">
@@ -56,22 +56,22 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <section className="ed-band ed-tint" aria-label="Für wen Mittelspur gedacht ist">
+      <section className="ed-band ed-tint" aria-label="Für wen Mittelpfad gedacht ist">
         <div className="ed-wrap sr-drei">
           <div>
             <h2>Selbstentwicklung</h2>
             <p>Zur Selbstbeobachtung und Selbstentwicklung. Kleine Einträge, ehrlich geführt, machen Entwicklung sichtbar.</p>
-            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/selbstentwicklung`}>Mehr zur Selbstentwicklung</Link></p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelpfad/selbstentwicklung`}>Mehr zur Selbstentwicklung</Link></p>
           </div>
           <div>
             <h2>In Behandlung</h2>
-            <p>Du hältst deinen Verlauf in deinen Worten und Symbolen fest und zeigst ausgewählte Einträge, wenn du möchtest. Mittelspur ergänzt eine Behandlung, ersetzt sie aber nicht.</p>
-            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/patienten`}>Mehr für Patientinnen und Patienten</Link></p>
+            <p>Du hältst deinen Verlauf in deinen Worten und Symbolen fest und zeigst ausgewählte Einträge, wenn du möchtest. Mittelpfad ergänzt eine Behandlung, ersetzt sie aber nicht.</p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelpfad/patienten`}>Mehr für Patientinnen und Patienten</Link></p>
           </div>
           <div>
             <h2>In der Praxis</h2>
             <p>Therapeutinnen, Therapeuten, Ärztinnen und Ärzte sehen freigegebene Verläufe auch zwischen zwei Terminen. Das ist optional: Niemand muss laufend mitlesen, und es ist kein Notfalldienst.</p>
-            <p className="ms-mehr"><Link href={`/${locale}/mittelspur/fachpersonal`}>Mehr für Fachpersonal</Link></p>
+            <p className="ms-mehr"><Link href={`/${locale}/mittelpfad/fachpersonal`}>Mehr für Fachpersonal</Link></p>
           </div>
         </div>
       </section>
@@ -90,19 +90,19 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
       </section>
 
-      <MittelspurKrise />
+      <MittelpfadKrise />
 
       <section className="ed-band" id="stand">
         <div className="ed-wrap">
           <div className="sr-kopf">
             <h2>Ehrlicher Stand</h2>
             <p>
-              Mittelspur ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.
+              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.
               BtMM ist noch nicht gegründet, zu kaufen gibt es nichts.{locale !== 'de' ? ' This page is currently in German.' : null}
             </p>
           </div>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-line" href="/downloads/BtMM-Mittelspur-73.apk" download>Mittelspur für Android herunterladen</a>
+            <a className="ed-btn ed-btn-line" href="/downloads/BtMM-Mittelpfad-75.apk" download>Mittelpfad für Android herunterladen</a>
             <a className="ed-btn ed-btn-line" href={`${haupt}/software`}>Alle Programme von BtMM</a>
           </div>
         </div>

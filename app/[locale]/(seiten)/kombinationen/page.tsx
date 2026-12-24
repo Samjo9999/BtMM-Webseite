@@ -10,7 +10,7 @@ export async function generateMetadata({
   return {
     title: 'Kombinationen – Teststand',
     description:
-      'BtMM-Kombinationen als Teststand: Shop und Kapitelvideos mit Messung, Silberhorn, True Cost Scanner und Unverpackt, POS und Buchungsassistent, Guardian-Siegel, SoulTrack-Light, Motivtest, Raumnetz Freiburg und Sauna-Test. Wirtschaften auf Augenhöhe, Start in Freiburg, Ziel weltweit. Kein Verkauf, keine Buchung.',
+      'BtMM-Kombinationen als Teststand: Shop und Kapitelvideos mit Messung, Silberhorn, True Cost Scanner und Unverpackt, POS und Buchungsassistent, Guardian-Siegel, Mittelpfad-Light, Motivtest, Raumnetz Freiburg und Sauna-Test. Wirtschaften auf Augenhöhe, Kein Verkauf, keine Buchung.',
     alternates: { canonical: `https://b-t-m-m.com/${params.locale}/kombinationen` },
   }
 }

@@ -83,7 +83,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <span className="ed-label">BtMM · Bildung</span>
             <h1>Bildung als <em>Lernplattform</em></h1>
             <p className="ed-lead">
-              <strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit.
+              <strong>Wirtschaften auf Augenhöhe.</strong>
               Bildung bei BtMM ist ein Lebensweg ohne Sackgassen: alle Themen, komplettes Schulwissen, jedes Studium, jede Ausbildung und jeder Beruf im Katalog, Lernen mit KI – abgerechnet intern zu Selbstkosten über deinen Account
               in der BtMM-App.
             </p>
@@ -217,7 +217,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <p>
               Ausbildung findet nicht in einer Übungsfirma statt, sondern mit echten Kunden:
               Unverpackt und Bocadillos, Werkstatt und Bauplatz, Garten und Höfe, Back to Balance,
-              SoulTrack, PulseWave, POS und Silberhorn, Energiemanager, Shop und
+              Mittelpfad, PulseWave, POS und Silberhorn, Energiemanager, Shop und
               Genossenschaftsverwaltung. Das erste Jahr rotiert durch alle Kreise, danach wird
               spezialisiert.
             </p>
@@ -258,7 +258,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-values">
             <div><b>Erklären und üben</b><p>Von Lesen und Rechnen bis Fachtheorie: KI bereitet Aufgaben vor, gibt Rückmeldung und bereitet im Prüfungs-Atelier auf echte Prüfungen vor.</p></div>
-            <div><b>An echten Projekten</b><p>Software- und Medienberufe lernen an SoulTrack, PulseWave, POS und Silberhorn – mit KI als Werkzeug und Datenschutz als Regel.</p></div>
+            <div><b>An echten Projekten</b><p>Software- und Medienberufe lernen an Mittelpfad, PulseWave, POS und Silberhorn – mit KI als Werkzeug und Datenschutz als Regel.</p></div>
             <div><b>Material für alle</b><p>Selbst erstellte Lernmaterialien gehören allen und zirkulieren intern zum Einkaufspreis oder als Leihgabe. Keine Lizenzkosten-Falle.</p></div>
             <div><b>Mensch entscheidet</b><p>Kompetenznachweis durch Praxis, Mentoring und Zeugen. KI darf vorschlagen, Menschen beurteilen und verantworten.</p></div>
           </div>

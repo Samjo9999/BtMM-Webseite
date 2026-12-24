@@ -12,6 +12,12 @@ const TUER_KI_UI = an(process.env.TUER_KI_ENABLED) && an(process.env.WISSEN_LLM_
 const nextConfig = {
   poweredByHeader: false,
   async redirects() {
+    // Mittelspur heißt seit 24.12.2026 Mittelpfad. Alte Links aus Flyern, Videos und Beiträgen bleiben gültig.
+    const mittelpfad = [
+      { source: '/downloads/BtMM-Mittelspur-:version.apk', destination: '/downloads/BtMM-Mittelpfad-75.apk', permanent: false },
+      { source: '/mittelspur/:pfad*', destination: '/de/mittelpfad/:pfad*', permanent: true },
+      { source: '/:locale/mittelspur/:pfad*', destination: '/:locale/mittelpfad/:pfad*', permanent: true },
+    ]
     const datenschutz = [
       { source: '/de/datenschutz', destination: '/de/impressum#datenschutz', permanent: true },
       { source: '/datenschutz', destination: '/de/impressum#datenschutz', permanent: true },
@@ -66,7 +72,7 @@ const nextConfig = {
       { source: '/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
       { source: '/:locale/dokumente/:slug.pdf', destination: '/pdf/:slug.pdf', permanent: true },
     ]
-    return [...datenschutz, ...businessplan, ...alt, ...pdfAlt, ...lernpfad, ...editorial]
+    return [...mittelpfad, ...datenschutz, ...businessplan, ...alt, ...pdfAlt, ...lernpfad, ...editorial]
   },
   async rewrites() {
     return [

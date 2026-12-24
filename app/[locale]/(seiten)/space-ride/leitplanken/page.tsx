@@ -107,7 +107,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <p className="ed-lead">
 
-              <strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit.
+              <strong>Wirtschaften auf Augenhöhe.</strong>
 
               Dieser eigene Tab sammelt alle abgenommenen Leitplanken für Space Ride,
 

@@ -1,10 +1,10 @@
 {
   "meta": {
-    "titel": "Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro.",
-    "beschreibung": "BtMM – Back to Meaning Maximization. Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro. Começar a partir de 3 pessoas, sem investimento."
+    "titel": "Uma economia em que o sentido conta mais do que o lucro.",
+    "beschreibung": "BtMM – Back to Meaning Maximization. Uma economia em que o sentido conta mais do que o lucro. Começar a partir de 3 pessoas, sem investimento."
   },
   "hero": {
-    "slogan": "Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro.",
+    "slogan": "Uma economia em que o sentido conta mais do que o lucro.",
     "tagline": "Economia que sustenta.",
     "untertitel": "Back to Meaning Maximization une força económica com dignidade humana – para um mundo em que trabalho e vida estejam em equilíbrio.",
     "cta_konzept": "Conhecer o conceito",
@@ -43,7 +43,7 @@
     "text": "Em todo o mundo surgem células BtMM – comunidades locais que gerem a sua economia em conjunto."
   },
   "hero_poetisch": "Como uma floresta, onde cada árvore é sustentada pela rede de raízes – assim surge um sistema econômico que fortalece cada um de seus membros.",
-  "hero_subtitel2": "Um universo em formação · Freiburg · Mundial",
+  "hero_subtitel2": "Um universo em formação",
   "was_ist_btb_sub": "Três pilares – um todo",
   "infinity": {
     "text": "O sistema existente gira em círculos – cada vez mais rápido, cada vez mais apertado. Back to Meaning Maximization é o momento em que o ciclo se rompe e algo novo emerge.",
@@ -74,7 +74,7 @@
     "satz": "Partilhamos renda e espaço, compras, carro e ferramentas; com a cooperativa, também seguros. E gerimos juntos, com atenção em vez de às cegas.",
     "lernpfad_starten": "Explicado com clareza",
     "mitmachen": "Participar",
-    "fuerwen": "Para todos que querem viver melhor com menos dinheiro e voltar a dar sentido ao seu trabalho: a partir de três pessoas, começo em Freiburg, destino o mundo inteiro.",
+    "fuerwen": "Para todos que querem viver melhor com menos dinheiro e voltar a dar sentido ao seu trabalho: a partir de três pessoas.",
     "ki": "Prefere perguntar primeiro? Nossa IA explica o BtMM para você.",
     "neu_denken_titel": "Repensar a economia",
     "neu_denken_text": "A economia de hoje está presa num círculo: crescer por crescer, o lucro como medida de todas as coisas. Back to Meaning Maximization pergunta: o que mudaria se colocássemos o sentido, a comunidade e a sustentabilidade no centro?",

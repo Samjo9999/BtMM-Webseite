@@ -39,7 +39,7 @@ window.BTMM_TUER_TEXTE = {
       online: "Gut, dass du uns gefunden hast.",
       vorort: "Schön, dass wir uns schon begegnet sind.",
       skeptisch: "Gut, dass du genau hinschaust.",
-      sparen: "Da setzt BtMM an: Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.",
+      sparen: "Da setzt BtMM an: Eine Wirtschaft, in der Sinn mehr zählt als Gewinn.",
       arbeiten: "Arbeit hat bei BtMM einen festen Platz.",
       wohnen: "Wohnen ist eine der großen Fragen bei BtMM.",
       sinn: "Darum geht es im Kern: wirtschaften auf Augenhöhe.",

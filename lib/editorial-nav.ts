@@ -27,7 +27,7 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/einfach-erklaert', key: 'lernpfad' },
   { href: '/bildung', key: 'bildung' },
   { href: '/allkreis', key: 'allkreis' },
-  { href: '/mittelspur', key: 'mittelspur' },
+  { href: '/mittelpfad', key: 'mittelpfad' },
   { href: '/taktwelle', key: 'taktwelle' },
   { href: '/wahrer-preis', key: 'wahrerPreis' },
   { href: '/energiemanager', key: 'energiemanager' },
