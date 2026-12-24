@@ -1,7 +1,7 @@
 {
   "skip": "إلى المحتوى",
   "topBar": {
-    "status": "تعاونية قيد التأسيس · لم تُؤسَّس بعد · البداية في Freiburg والهدف العالم",
+    "status": "تعاونية قيد التأسيس · لم تُؤسَّس بعد",
     "ariaWeitere": "More pages",
     "software": "عروض جديدة: حلول البرمجيات — اقتصاد على قدم المساواة"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride حواجز الحماية",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

@@ -1,20 +1,20 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { MittelspurKopf, MittelspurKrise, mittelspurMetadata } from '@/components/software/MittelspurKopf'
+import { MittelpfadKopf, MittelpfadKrise, mittelpfadMetadata } from '@/components/software/MittelpfadKopf'
 import { SOFTWARE } from '@/components/software/SoftwareSeite'
 import '../../space-ride/space-ride.css'
-import '../mittelspur.css'
+import '../mittelpfad.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return mittelspurMetadata('/mittelspur/selbstentwicklung', params.locale, 'Dich selbst besser verstehen', 'Mittelspur für Selbstbeobachtung und Selbstentwicklung: Stimmung, Schlaf, Ziele und Aktivitäten in kurzen Einträgen festhalten.')
+  return mittelpfadMetadata('/mittelpfad/selbstentwicklung', params.locale, 'Dich selbst besser verstehen', 'Mittelpfad für Selbstbeobachtung und Selbstentwicklung: Stimmung, Schlaf, Ziele und Aktivitäten in kurzen Einträgen festhalten.')
 }
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   return (
     <>
-      <MittelspurKopf
-        aktiv="/mittelspur/selbstentwicklung"
+      <MittelpfadKopf
+        aktiv="/mittelpfad/selbstentwicklung"
         locale={locale}
         titel="Dich selbst besser verstehen"
         text="Für Menschen, die sich beobachten und weiterentwickeln wollen. Tag für Tag, in kleinen Einträgen."
@@ -51,16 +51,16 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band">
         <div className="ed-wrap ms-schluss">
           <h2>Leg los</h2>
-          <p>Probier Mittelspur im Alltag aus und sag uns ehrlich, was dir hilft und was fehlt.</p>
+          <p>Probier Mittelpfad im Alltag aus und sag uns ehrlich, was dir hilft und was fehlt.</p>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelspur.links[0].href}>Mittelspur öffnen</a>
-            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelspur">Rückmeldung geben</a>
+            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
+            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
           </div>
-          <p className="ed-hint">Mittelspur ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
+          <p className="ed-hint">Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
         </div>
       </section>
 
-      <MittelspurKrise />
+      <MittelpfadKrise />
     </>
   )
 }

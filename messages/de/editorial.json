@@ -1,7 +1,7 @@
 {
   "skip": "Zum Inhalt springen",
   "topBar": {
-    "status": "Genossenschaft im Aufbau · noch nicht gegründet · Start in Freiburg, Ziel weltweit",
+    "status": "Genossenschaft im Aufbau · noch nicht gegründet",
     "ariaWeitere": "Weitere Seiten",
     "software": "Neue Angebote: Softwarelösungen — Wirtschaften auf Augenhöhe"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride Leitplanken",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

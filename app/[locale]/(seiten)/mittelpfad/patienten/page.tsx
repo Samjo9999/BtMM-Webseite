@@ -1,20 +1,20 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { MittelspurKopf, MittelspurKrise, mittelspurMetadata } from '@/components/software/MittelspurKopf'
+import { MittelpfadKopf, MittelpfadKrise, mittelpfadMetadata } from '@/components/software/MittelpfadKopf'
 import { SOFTWARE } from '@/components/software/SoftwareSeite'
 import '../../space-ride/space-ride.css'
-import '../mittelspur.css'
+import '../mittelpfad.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return mittelspurMetadata('/mittelspur/patienten', params.locale, 'Ihren Verlauf festhalten', 'Mittelspur für Patientinnen und Patienten: den eigenen Verlauf in Worten und Symbolen festhalten und freiwillig teilen.')
+  return mittelpfadMetadata('/mittelpfad/patienten', params.locale, 'Ihren Verlauf festhalten', 'Mittelpfad für Patientinnen und Patienten: den eigenen Verlauf in Worten und Symbolen festhalten und freiwillig teilen.')
 }
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   return (
     <>
-      <MittelspurKopf
-        aktiv="/mittelspur/patienten"
+      <MittelpfadKopf
+        aktiv="/mittelpfad/patienten"
         locale={locale}
         titel="Ihren Verlauf festhalten"
         text="Für Patientinnen und Patienten. In Ihren Worten und Symbolen, in Ihrem Tempo."
@@ -24,7 +24,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         <div className="ed-wrap">
           <div className="sr-kopf">
             <h2>Wie ging es Ihnen wirklich?</h2>
-            <p>Gestern, letzte Woche, im letzten Monat: Beim nächsten Termin ist vieles davon vergessen. Mittelspur hält es fest.</p>
+            <p>Gestern, letzte Woche, im letzten Monat: Beim nächsten Termin ist vieles davon vergessen. Mittelpfad hält es fest.</p>
           </div>
           <div className="ed-cols">
             <div><h3>Schnell eintragen</h3><p>Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten, über Skalen und Symbole.</p></div>
@@ -52,7 +52,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         <div className="ed-wrap">
           <div className="sr-kopf">
             <h2>Wichtig zu wissen</h2>
-            <p>Mittelspur ergänzt eine Behandlung. Es ersetzt keine ärztliche oder therapeutische Betreuung.</p>
+            <p>Mittelpfad ergänzt eine Behandlung. Es ersetzt keine ärztliche oder therapeutische Betreuung.</p>
           </div>
           <div className="ed-cols">
             <div><h3>Medikamente</h3><p>Ändern Sie nichts aufgrund der App. Sprechen Sie immer zuerst mit Ihrer Ärztin oder Ihrem Arzt.</p></div>
@@ -67,14 +67,14 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <h2>Probieren Sie es aus</h2>
           <p>Ihre ehrliche Rückmeldung hilft, die App besser zu machen.</p>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelspur.links[0].href}>Mittelspur öffnen</a>
-            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelspur">Rückmeldung geben</a>
+            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
+            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
           </div>
-          <p className="ed-hint">Mittelspur ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
+          <p className="ed-hint">Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
         </div>
       </section>
 
-      <MittelspurKrise />
+      <MittelpfadKrise />
     </>
   )
 }

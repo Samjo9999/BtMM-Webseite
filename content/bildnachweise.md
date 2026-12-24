@@ -179,5 +179,5 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/space-ride-leitplanken.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
 | `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material |
 | `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026) |
-| `public/images/mittelspur-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |
-| `public/images/mittelspur-pfeil.webp` | Mittelspur-Logo, eigenes Zeichen von BtMM |
+| `public/images/mittelpfad-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |
+| `public/images/mittelpfad-pfeil.webp` | Mittelpfad-Logo, eigenes Zeichen von BtMM |

@@ -1,7 +1,7 @@
 {
   "skip": "跳到正文",
   "topBar": {
-    "status": "合作社筹建中 · 尚未成立 · 始于 Freiburg，面向全球",
+    "status": "合作社筹建中 · 尚未成立",
     "ariaWeitere": "Weitere Seiten",
     "software": "新优惠：软件方案 — 平等经营"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride 护栏",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

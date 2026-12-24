@@ -1,7 +1,7 @@
 {
   "skip": "本文へ",
   "topBar": {
-    "status": "協同組合の準備中 · まだ設立されていません · Freiburg から始め、世界を目指します",
+    "status": "協同組合の準備中 · まだ設立されていません",
     "ariaWeitere": "Weitere Seiten",
     "software": "新しいオファー：ソフトウェアソリューション — 対等な経済"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride ガードレール",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

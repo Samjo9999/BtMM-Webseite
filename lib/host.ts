@@ -1,7 +1,9 @@
 // Produktseiten mit eigener Adresse. Die Startseite dieser Adresse zeigt die Produktseite,
 // alle anderen Pfade gehen zur Hauptseite.
 export const PRODUKT_HOSTS: Record<string, string> = {
-  'mittelspur.b-t-m-m.com': '/mittelspur',
+  'mittelpfad.b-t-m-m.com': '/mittelpfad',
+  // Alte Adresse, steht auf gedruckten Flyern und in Videos: nie entfernen.
+  'mittelspur.b-t-m-m.com': '/mittelpfad',
   'spaceride.b-t-m-m.com': '/space-ride',
 }
 
@@ -16,7 +18,7 @@ export function istProdHost(host: string | null | undefined): boolean {
   return PROD_HOSTS.includes(hostname(host))
 }
 
-/** Pfad der Produktseite ohne Sprache, z. B. "/mittelspur", sonst null. */
+/** Pfad der Produktseite ohne Sprache, z. B. "/mittelpfad", sonst null. */
 export function produktPfad(host: string | null | undefined): string | null {
   return PRODUKT_HOSTS[hostname(host)] ?? null
 }

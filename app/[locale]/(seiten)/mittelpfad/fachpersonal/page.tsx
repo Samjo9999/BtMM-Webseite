@@ -1,20 +1,20 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { MittelspurKopf, MittelspurKrise, mittelspurMetadata } from '@/components/software/MittelspurKopf'
+import { MittelpfadKopf, MittelpfadKrise, mittelpfadMetadata } from '@/components/software/MittelpfadKopf'
 import { SOFTWARE } from '@/components/software/SoftwareSeite'
 import '../../space-ride/space-ride.css'
-import '../mittelspur.css'
+import '../mittelpfad.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return mittelspurMetadata('/mittelspur/fachpersonal', params.locale, 'Verläufe sichtbar machen', 'Mittelspur für Therapeutinnen, Therapeuten, Ärztinnen und Ärzte: freigegebene Verläufe auch zwischen den Terminen sehen.')
+  return mittelpfadMetadata('/mittelpfad/fachpersonal', params.locale, 'Verläufe sichtbar machen', 'Mittelpfad für Therapeutinnen, Therapeuten, Ärztinnen und Ärzte: freigegebene Verläufe auch zwischen den Terminen sehen.')
 }
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
   setRequestLocale(locale)
   return (
     <>
-      <MittelspurKopf
-        aktiv="/mittelspur/fachpersonal"
+      <MittelpfadKopf
+        aktiv="/mittelpfad/fachpersonal"
         locale={locale}
         titel="Verläufe sichtbar machen"
         text="Für Therapeutinnen und Therapeuten, Ärztinnen und Ärzte. Auch zwischen Sitzung und Arzttermin."
@@ -28,7 +28,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-cols">
             <div><h3>Im Alltag festgehalten</h3><p>Ihre Patientinnen und Patienten tragen schnell ein, über Skalen und Symbole, die sie selbst wählen oder erstellen.</p></div>
-            <div><h3>Als Verlauf lesbar</h3><p>Eine einfache Übersicht zeigt die Entwicklung. Mittelspur zeigt die Einträge und deutet sie nicht.</p></div>
+            <div><h3>Als Verlauf lesbar</h3><p>Eine einfache Übersicht zeigt die Entwicklung. Mittelpfad zeigt die Einträge und deutet sie nicht.</p></div>
             <div><h3>Nur mit Freigabe</h3><p>Sie sehen ausschließlich, was die Person ausdrücklich freigibt.</p></div>
           </div>
         </div>
@@ -51,12 +51,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band">
         <div className="ed-wrap">
           <div className="sr-kopf">
-            <h2>Was Mittelspur nicht ist</h2>
+            <h2>Was Mittelpfad nicht ist</h2>
             <p>Klare Grenzen gehören zu einem ehrlichen Werkzeug.</p>
           </div>
           <div className="ed-cols">
             <div><h3>Keine Diagnose</h3><p>Hinweise der App dienen Ihrer Prüfung. Die fachliche Beurteilung liegt bei Ihnen.</p></div>
-            <div><h3>Noch kein Medizinprodukt</h3><p>Mittelspur ist ein Testprodukt. Eine Zulassung ist angestrebt, aber noch nicht vorhanden.</p></div>
+            <div><h3>Noch kein Medizinprodukt</h3><p>Mittelpfad ist ein Testprodukt. Eine Zulassung ist angestrebt, aber noch nicht vorhanden.</p></div>
             <div><h3>Datenschutz vor Einsatz</h3><p>Bitte klären Sie vor der Nutzung in Ihrer Praxis Einwilligung, Schweigepflicht und Datenschutz.</p></div>
           </div>
         </div>
@@ -64,17 +64,17 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
       <section className="ed-band">
         <div className="ed-wrap ms-schluss">
-          <h2>Arbeiten Sie mit Mittelspur</h2>
+          <h2>Arbeiten Sie mit Mittelpfad</h2>
           <p>Testen Sie es mit Ihren Patientinnen und Patienten und sagen Sie uns ehrlich, was in der Praxis hilft und was fehlt.</p>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelspur.links[0].href}>Mittelspur öffnen</a>
-            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelspur">Rückmeldung geben</a>
+            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
+            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
           </div>
-          <p className="ed-hint">Mittelspur ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
+          <p className="ed-hint">Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
         </div>
       </section>
 
-      <MittelspurKrise />
+      <MittelpfadKrise />
     </>
   )
 }
