@@ -47,3 +47,16 @@ test('POS intern und Space-Ride-APK ehrlich noch nicht verfügbar', () => {
   assert.ok(!deApp.includes('btmm-pos/releases/download'), 'kein öffentlicher POS-Link')
   assert.ok(deApp.includes('Android-APK ist noch nicht verfügbar'))
 })
+
+test('Mittelspur-APK liegt auf der Webseite, Prüfsumme und Links stimmen', async () => {
+  const { createHash } = await import('node:crypto')
+  const datei = 'downloads/BtMM-Mittelspur-71.apk'
+  const summe = createHash('sha256').update(readFileSync(join(root, 'public', datei))).digest('hex')
+  for (const html of [deApp, enApp]) {
+    assert.ok(html.includes(`href="/${datei}"`))
+    assert.ok(html.includes(summe))
+    assert.ok(!html.includes('soultrack-launcher/releases'))
+  }
+  const seite = readFileSync(join(root, 'app/[locale]/(seiten)/mittelspur/page.tsx'), 'utf8')
+  assert.ok(seite.includes(`href="/${datei}"`))
+})
