@@ -28,7 +28,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-cols">
             <div><h3>Schnell eintragen</h3><p>Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten, über Skalen und Symbole.</p></div>
-            <div><h3>Zusammenhänge erkennen</h3><p>Eine einfache Übersicht zeigt Ihre Verläufe, zum Beispiel wie Schlaf und Stimmung zusammenhängen.</p></div>
+            <div><h3>Verläufe ansehen</h3><p>Eine einfache Übersicht zeigt Ihre Einträge zu Schlaf, Stimmung und Energie über die Zeit.</p></div>
             <div><h3>Passend zu Ihrem Alltag</h3><p>Aktivitäten und Skalen wählen oder erstellen Sie selbst.</p></div>
           </div>
         </div>
