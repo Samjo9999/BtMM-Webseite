@@ -244,7 +244,8 @@ export default async function KonzeptPage() {
                 { label: 'Gewaltfreiheit', text: 'Gegen kein Lebewesen.' },
                 { label: 'Heilung', text: 'Des Menschen, der Gemeinschaft, der Erde.' },
                 { label: 'Nicht-Besitz', text: 'Anteile sind Bekenntnis, kein Investment.' },
-              ].map((v, i) => (
+                { label: 'Partner mit Haltung', text: 'Die Zusammenarbeit mit Firmen wie Apple und OpenAI lehnen wir ab.', mehr: '/space-ride#werte-partner' },
+              ].map((v: { label: string; text: string; mehr?: string }, i) => (
                 <div key={i} style={{
                   padding: '1rem',
                   background: 'var(--btb-creme)',
@@ -252,6 +253,7 @@ export default async function KonzeptPage() {
                 }}>
                   <p style={{ fontWeight: 700, fontSize: '0.9rem', marginBottom: '0.25rem' }}>{v.label}</p>
                   <p style={{ fontSize: '0.85rem', opacity: 0.7, lineHeight: 1.5 }}>{v.text}</p>
+                  {v.mehr && <Link href={v.mehr} style={{ fontSize: '0.85rem', textDecoration: 'underline' }}>Unsere Kriterien</Link>}
                 </div>
               ))}
             </div>
