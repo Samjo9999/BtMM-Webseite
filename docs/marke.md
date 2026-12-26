@@ -10,3 +10,14 @@ Stand 23.12.2026, Festlegungen von Samjo. Gilt für Webseiten, Apps, Flyer und D
 - **Bilder:** dezent runde Ecken (16 px). Randlose Kopfbilder bleiben randlos.
 - **Sätze:** „Wirtschaften auf Augenhöhe“, darunter „Start in Freiburg, Ziel weltweit“. Shop: „We wear what we stand for“.
 - **Ausnahme:** Das Spiel Silberhorn behält seine Spielwelt als Hintergrund.
+
+## BtMM Logo Stil
+
+Festgelegt von Samjo am 26.12.2026. Gilt für die App-Logos in allen Projekten.
+
+- Grund Lila `#2b1630`, runde Ecken
+- nur weiße Linien, mit Struktur, wie mit dem Pinsel gemalt
+- kein Rahmen, keine weiteren Farben, keine Schrift
+- Quelle aller Dateien: Repo `BtMM-Logo`. Dort neu bauen, nicht von Hand ändern.
+
+Das runde BtMM-Dachlogo auf der Webseite ist davon nicht betroffen.
