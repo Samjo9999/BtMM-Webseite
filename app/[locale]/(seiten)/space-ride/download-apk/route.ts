@@ -8,7 +8,7 @@ export function GET() {
   return new Response(apk, {
     headers: {
       'Content-Type': 'application/vnd.android.package-archive',
-      'Content-Disposition': 'attachment; filename="SpaceRide.apk"',
+      'Content-Disposition': 'attachment; filename="Space-Ride-0.1.3.apk"',
       'Content-Length': String(apk.length),
     },
   })
