@@ -10,7 +10,7 @@ const index = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf
 
 const apkFiles = [
   'BtMM-Allkreis.apk',
-  'BtMM-Mittelpfad.apk',
+  'BtMM-Mittelpfad-75.apk',
   'BtMM-Taktwelle.apk',
   'BtMM-Wahrer-Preis.apk',
   'BtMM-Energiemanager.apk',
