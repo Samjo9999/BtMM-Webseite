@@ -1,6 +1,8 @@
 /* Space Ride: ruhige Produktseite. Dunkle Bühne für das Logo, danach viel
    Weißraum, große Schrift, ein Gedanke je Abschnitt. */
-.sr-hero{background:#2b1630;color:#f7f4ef}
+.sr-sterne{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sr-hero>:not(.sr-sterne){position:relative}
+.sr-hero{position:relative;overflow:hidden;background:#000;color:#f7f4ef}
 .sr-hero h1{color:#f7f4ef!important;font-size:clamp(44px,5.6vw,88px);line-height:1;letter-spacing:-.025em}
 .sr-hero h1 span{display:block}
 .sr-hero h2{color:#f7f4ef!important}
