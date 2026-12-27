@@ -1,6 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
-import { readFileSync } from 'node:fs'
+import { createHash } from 'node:crypto'
+import { readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 
 const root = join(import.meta.dirname, '..')
@@ -8,26 +9,35 @@ const deApp = readFileSync(join(root, 'content/editorial-html/app.html'), 'utf8'
 const enApp = readFileSync(join(root, 'content/editorial-html/en/app.html'), 'utf8')
 const index = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf8')
 
+// Neueste Version jeder App. Die Versionsnummer steht immer im Dateinamen.
 const apkFiles = [
-  'BtMM-Allkreis.apk',
-  'BtMM-Mittelpfad-75.apk',
-  'BtMM-Taktwelle.apk',
-  'BtMM-Wahrer-Preis.apk',
-  'BtMM-Energiemanager.apk',
-  'BtMM-Zehnfinger-Trainer.apk',
-  'BtMM-Kronenhorn.apk',
-  'BtMM-POS.apk',
-  'BtMM-Space-Ride.apk',
+  'Allkreis-1.0.111.apk',
+  'Mittelpfad-1.0.103.apk',
+  'Taktwelle-1.0.112.apk',
+  'Wahrer-Preis-1.0.113.apk',
+  'Energiemanager-0.2.12.apk',
+  'Zehnfinger-Trainer-1.0.114.apk',
+  'Kronenhorn-1.2.70.apk',
 ]
+const sha256 = (daten) => createHash('sha256').update(daten).digest('hex')
+const sprachen = ['ar', 'bn', 'en', 'es', 'fr', 'hi', 'ja', 'pt', 'ru', 'zh']
+const alleSeiten = [deApp, ...sprachen.map((s) => readFileSync(join(root, `content/editorial-html/${s}/app.html`), 'utf8'))]
 
-test('APKs heißen nach App-Namen, nicht app-debug.apk als Download', () => {
+test('APKs liegen mit Version im Dateinamen auf der Webseite, Links und Prüfsummen stimmen in allen Sprachen', () => {
   for (const file of apkFiles) {
-    assert.ok(deApp.includes(file), file)
-    assert.ok(enApp.includes(file), file)
+    const summe = sha256(readFileSync(join(root, 'public/downloads', file)))
+    for (const html of alleSeiten) {
+      assert.ok(html.includes(`href="/downloads/${file}" download="${file}"`), file)
+      assert.ok(html.includes(summe), `Prüfsumme ${file}`)
+    }
   }
-  assert.ok(!deApp.includes('/app-debug.apk'), 'kein app-debug.apk-Downloadlink')
-  assert.ok(deApp.includes('id="apk-downloads"'))
-  assert.ok(deApp.includes('SHA-256:'))
+  for (const html of alleSeiten) {
+    assert.ok(html.includes('id="apk-downloads"'))
+    assert.ok(!html.includes('github.com/Samjo9999'), 'kein Download aus privatem Repo')
+    assert.ok(!html.includes('/app-debug.apk'), 'kein app-debug.apk-Downloadlink')
+  }
+  const liegen = readdirSync(join(root, 'public/downloads')).filter((f) => f.endsWith('.apk')).sort()
+  assert.deepEqual(liegen, [...apkFiles].sort(), 'nur die neueste Version je App')
 })
 
 test('Allkreis ist die Universe App, Einladungscode bleibt', () => {
@@ -42,21 +52,26 @@ test('Login-Button auf der Startseite führt in Allkreis', () => {
   assert.ok(index.includes('href="https://app.b-t-m-m.com/">Login in Allkreis</a>'))
 })
 
-test('POS intern und Space-Ride-APK ehrlich noch nicht verfügbar', () => {
-  assert.ok(deApp.includes('nur intern, kein öffentlicher Download'))
-  assert.ok(!deApp.includes('btmm-pos/releases/download'), 'kein öffentlicher POS-Link')
-  assert.ok(deApp.includes('Android-APK ist noch nicht verfügbar'))
+test('POS bleibt intern', () => {
+  assert.ok(deApp.includes('Nur intern, kein öffentlicher Download'))
+  for (const html of alleSeiten) assert.ok(!/href="[^"]*POS[^"]*\.apk"/i.test(html), 'kein öffentlicher POS-Link')
 })
 
-test('Mittelpfad-APK liegt auf der Webseite, Prüfsumme und Links stimmen', async () => {
-  const { createHash } = await import('node:crypto')
-  const datei = 'downloads/BtMM-Mittelpfad-75.apk'
-  const summe = createHash('sha256').update(readFileSync(join(root, 'public', datei))).digest('hex')
-  for (const html of [deApp, enApp]) {
-    assert.ok(html.includes(`href="/${datei}"`))
+test('Space-Ride-APK ist verlinkt, Prüfsumme stimmt', () => {
+  const quelle = readFileSync(join(root, 'app/[locale]/(seiten)/space-ride/download-apk/apk-data.ts'), 'utf8')
+  const base64 = [...quelle.slice(quelle.indexOf('=')).matchAll(/'([A-Za-z0-9+/=]+)'/g)].map((m) => m[1]).join('')
+  const summe = sha256(Buffer.from(base64, 'base64'))
+  for (const html of alleSeiten) {
+    assert.match(html, /href="\/(de|en)\/space-ride\/download-apk" download="Space-Ride-0\.1\.4\.apk"/)
     assert.ok(html.includes(summe))
-    assert.ok(!html.includes('soultrack-launcher/releases'))
   }
+})
+
+test('Mittelpfad-Seite und alte Links führen zur neuesten APK', () => {
   const seite = readFileSync(join(root, 'app/[locale]/(seiten)/mittelpfad/page.tsx'), 'utf8')
-  assert.ok(seite.includes(`href="/${datei}"`))
+  const next = readFileSync(join(root, 'next.config.mjs'), 'utf8')
+  assert.ok(seite.includes('href="/downloads/Mittelpfad-1.0.103.apk"'))
+  for (const alt of ['Mittelspur', 'Mittelpfad']) {
+    assert.ok(next.includes(`source: '/downloads/BtMM-${alt}-:version.apk', destination: '/downloads/Mittelpfad-1.0.103.apk'`), alt)
+  }
 })

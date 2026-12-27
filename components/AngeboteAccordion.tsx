@@ -114,7 +114,7 @@ function geplanteAngebote(locale: string): Angebot[] {
 function softwareAngebote(locale: string): Angebot[] {
   const eintraege: Array<[string, string, string, string, string[], string, string, string]> = [
     // id, titel, href, beschreibung, details, lebensbereich, unterkategorie, status
-    ['space-ride', 'Space Ride', '/space-ride', 'Computer und Android per Sprache steuern – mit Leitplanken, Stimmenkatalog und Testhören.', ['Eigene Webseite mit Leitplanken-Tab', 'Windows-Testversion, Android-APK folgt', 'Support-Modul in jedem Softwareprodukt'], 'Arbeit & Wirtschaft', 'Computer & Steuerung', 'Testversion'],
+    ['space-ride', 'Space Ride', '/space-ride', 'Computer und Android per Sprache steuern – mit Leitplanken, Stimmenkatalog und Testhören.', ['Eigene Webseite mit Leitplanken-Tab', 'Testversionen für Windows und Android', 'Support-Modul in jedem Softwareprodukt'], 'Arbeit & Wirtschaft', 'Computer & Steuerung', 'Testversion'],
     ['allkreis', 'Allkreis', '/allkreis', 'Gemeinschaft, Bildung, Zeit und Entscheidungen in einer App.', ['Einladungscode bleibt', 'Login über den Button auf der Startseite', 'Nur von Mitgliedern getestet'], 'Gemeinschaft & Alltag', 'Mitgliedschaft', 'Für Mitglieder'],
     ['mittelpfad', 'Mittelpfad', '/mittelpfad', 'Tagebuch für Stimmung, Körper, Schlaf, Ziele und Phasen mit eigener Symbolbibliothek.', ['Testprodukt, keine Heilversprechen', 'Eigene Webseite und Test-APK', 'Support-Modul'], 'Körper & Gesundheit', 'Begleitung & Beratung', 'Testversion'],
     ['taktwelle', 'Taktwelle', '/taktwelle', 'Rhythmus, Takt und Bewegung als Web- und Android-Lösung.', ['Eigene Webseite', 'Test-APK nach App-Namen', 'Support-Modul'], 'Körper & Gesundheit', 'Bewegung & Rhythmus', 'Testversion'],
@@ -122,7 +122,7 @@ function softwareAngebote(locale: string): Angebot[] {
     ['energiemanager', 'Energiemanager', '/energiemanager', 'Strom verstehen, Zeitfenster sehen und Kosten senken.', ['Wetter, Preise, Verbraucher, Speicher und Shelly-Anbindung', 'Empfehlungen mit Bestätigung und Notaus', 'Support-Modul'], 'Wohnen & Energie', 'Energie', 'Testversion'],
     ['zehnfinger-trainer', 'Zehnfinger-Trainer', '/zehnfinger-trainer', 'Zehnfinger-Schreiben lernen am PC.', ['PC-Programm, keine App', 'Download über die Webseite', 'Support-Modul'], 'Lernen & Kultur', 'Schreiben & Sprachen', 'Testversion'],
     ['pos', 'POS', '/pos', 'Kasse für die Standbeine.', ['Bis Rollen und Zugriffsrechte geschlossen sind nur intern', 'Kein öffentlicher Download', 'Support-Modul'], 'Arbeit & Wirtschaft', 'Kasse & Verkauf', 'Intern'],
-    ['kronenhorn', 'Kronenhorn', '/kronenhorn', 'Das Spiel mit Karte, Burg, Türmen und Reitern.', ['Eigene Webseite mit Ingame-Bildern', 'Launcher-Test-APK, native Spiel-APK folgt', 'Support-Modul'], 'Lernen & Kultur', 'Spiel', 'Testversion'],
+    ['kronenhorn', 'Kronenhorn', '/kronenhorn', 'Das Spiel mit Karte, Burg, Türmen und Reitern.', ['Eigene Webseite mit Ingame-Bildern', 'Android-Testversion', 'Support-Modul'], 'Lernen & Kultur', 'Spiel', 'Testversion'],
   ]
   return eintraege.map(([id, titel, href, beschreibung, details, lebensbereich, unterkategorie, status]) => ({
     id: `software-${id}`,
