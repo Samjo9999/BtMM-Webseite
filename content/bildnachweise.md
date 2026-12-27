@@ -173,10 +173,7 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/editorial/runde-am-tisch.jpg` | Stockfoto Besprechung am Tisch (freie Lizenz) |
 | `public/images/editorial/unterlagen.jpg` | Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv |
 | `public/images/editorial/werkstatt.jpg` | Stockfoto Werkstatt (freie Lizenz) |
-| `public/videos/space-ride-film.mp4` | Animationsfilm Space Ride, per Programmcode gezeichnet, ohne fremdes Material (23.12.2026) |
-| `public/videos/space-ride-film-720.mp4` | Animationsfilm Space Ride, kleinere Fassung für Handys (23.12.2026) |
-| `public/images/space-ride-film-poster.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
-| `public/images/space-ride-leitplanken.webp` | Standbild aus dem Animationsfilm Space Ride (23.12.2026) |
+| `public/images/space-ride-logo.svg` | Logo Space Ride im BtMM Logo Stil, aus dem Repo BtMM-Logo (27.12.2026) |
 | `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material |
 | `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026) |
 | `public/images/mittelpfad-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |

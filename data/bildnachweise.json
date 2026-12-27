@@ -167,20 +167,8 @@
       "hinweis": "Stockfoto Werkstatt (freie Lizenz)"
     },
     {
-      "datei": "public/videos/space-ride-film.mp4",
-      "hinweis": "Animationsfilm Space Ride, per Programmcode gezeichnet, ohne fremdes Material (23.12.2026)"
-    },
-    {
-      "datei": "public/videos/space-ride-film-720.mp4",
-      "hinweis": "Animationsfilm Space Ride, kleinere Fassung für Handys (23.12.2026)"
-    },
-    {
-      "datei": "public/images/space-ride-film-poster.webp",
-      "hinweis": "Standbild aus dem Animationsfilm Space Ride (23.12.2026)"
-    },
-    {
-      "datei": "public/images/space-ride-leitplanken.webp",
-      "hinweis": "Standbild aus dem Animationsfilm Space Ride (23.12.2026)"
+      "datei": "public/images/space-ride-logo.svg",
+      "hinweis": "Logo Space Ride im BtMM Logo Stil, aus dem Repo BtMM-Logo (27.12.2026)"
     },
     {
       "datei": "public/images/pergament-hintergrund.webp",
