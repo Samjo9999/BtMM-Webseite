@@ -323,7 +323,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
         <p className="sr-note">
           Die Windows-Testversion ist noch nicht signiert, deshalb kann Windows beim Start warnen. Die Android-APK
-          ist der Launcher in Version 0.1.3, der Gerätetest läuft noch.
+          ist der Launcher in Version 0.1.4, der Gerätetest läuft noch.
         </p>
       </section>
     </>
