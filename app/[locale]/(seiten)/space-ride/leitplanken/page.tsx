@@ -153,25 +153,8 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
             <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }} aria-label="Space-Ride-Symbol: geschlängelter Pfad mit drei Kurven durch eine Kugel aus offenem Netz">
 
-              <svg viewBox="0 0 200 200" width="220" height="220" role="img" aria-hidden="true">
-
-                <g fill="none" stroke="#ffffff" strokeWidth="3" strokeLinecap="round">
-
-                  <circle cx="100" cy="100" r="78" strokeDasharray="430 60" transform="rotate(-40 100 100)" />
-
-                  <ellipse cx="100" cy="100" rx="38" ry="78" />
-
-                  <ellipse cx="100" cy="100" rx="78" ry="30" />
-
-                  <ellipse cx="100" cy="100" rx="78" ry="58" />
-
-                  <path d="M28 168 C 70 168, 60 128, 100 126 C 140 124, 128 84, 168 60" strokeWidth="5" />
-
-                  <path d="M168 60 l-14 2 l6 12 z" fill="#ffffff" stroke="none" />
-
-                </g>
-
-              </svg>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/space-ride-logo.svg" width={220} height={220} alt="" style={{ margin: '0 auto' }} />
 
               <div style={{ color: '#ffffff', fontSize: 15, letterSpacing: 2 }}>BtMM</div>
 
