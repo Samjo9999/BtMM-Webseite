@@ -11,11 +11,11 @@ const index = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf
 
 // Neueste Version jeder App. Die Versionsnummer steht immer im Dateinamen.
 const apkFiles = [
-  'Allkreis-1.0.111.apk',
+  'Allkreis-1.0.117.apk',
   'Mittelpfad-1.0.103.apk',
   'Taktwelle-1.0.112.apk',
   'Wahrer-Preis-1.0.113.apk',
-  'Energiemanager-0.2.12.apk',
+  'Energiemanager-0.2.13.apk',
   'Zehnfinger-Trainer-1.0.114.apk',
   'Kronenhorn-1.2.70.apk',
 ]
