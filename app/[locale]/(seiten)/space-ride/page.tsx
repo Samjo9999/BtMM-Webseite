@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
+import { SternenRaum } from '@/components/editorial/SternenRaum'
 import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
 import './space-ride.css'
 
@@ -67,6 +68,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
   return (
     <>
       <section className="sr-hero">
+        <SternenRaum />
         <div className="sr-hero-text">
           <div>
             <h1 aria-label="Space Ride: Stay in the saddle. Dive the Ride."><span>Stay in the saddle.</span> <span>Dive the Ride.</span></h1>
