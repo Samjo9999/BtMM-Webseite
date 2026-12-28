@@ -56,7 +56,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
             <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
           </div>
-          <p className="ed-hint">Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
         </div>
       </section>
 

@@ -10,6 +10,9 @@ export const MITTELPFAD_TABS = [
   { pfad: '/mittelpfad/philosophie', name: 'Philosophie' },
 ] as const
 
+/** Steht auf jeder Mittelpfad-Seite oben im Kopf. */
+export const MITTELPFAD_HINWEIS = 'Keine Diagnose, keine Therapie, kein Heilversprechen.'
+
 export type MittelpfadPfad = (typeof MITTELPFAD_TABS)[number]['pfad']
 
 export function mittelpfadMetadata(pfad: MittelpfadPfad, locale: string, titel: string, beschreibung: string): Metadata {
@@ -56,6 +59,7 @@ export function MittelpfadKopf({ aktiv, locale, titel, text }: { aktiv: Mittelpf
           <div>
             <h1>{titel}</h1>
             <p>{text}</p>
+            <p className="ms-hinweis">{MITTELPFAD_HINWEIS}</p>
           </div>
         </div>
         <MittelpfadFoto />

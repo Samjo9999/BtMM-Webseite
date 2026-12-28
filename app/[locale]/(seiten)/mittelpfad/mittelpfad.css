@@ -56,5 +56,9 @@ body.ed-body .ms-rechner .ms-summe th{font-size:clamp(24px,2.4vw,34px)}
 .ms-film button:hover{background:#ddcddf}
 .ms-film button:focus-visible{outline:3px solid #f7f4ef;outline-offset:4px}
 .ms-film figcaption{margin-top:8px;font-size:15px;color:#f7f4ef}
-@media(max-width:960px){.ms-hero-film .ms-hero-text{grid-template-columns:auto minmax(0,1fr)}.ms-film{order:-1;grid-column:1/-1;width:min(100%,340px)}}
+@media(max-width:960px){.ms-hero-film .ms-hero-text{grid-template-columns:auto minmax(0,1fr)}.ms-film{grid-column:1/-1;width:min(100%,340px)}}
 @media(max-width:600px){.ms-hero-film .ms-hero-text{grid-template-columns:minmax(0,1fr);padding-top:24px}.ms-film{width:min(100%,calc(54vh * 9 / 16));margin:0 auto}}
+.ms-hero .ms-hinweis{font-weight:600}
+.ms-hero .ms-klein{margin-top:12px;font-size:16px}
+/* Auf dem Handy zuerst Titel, Hinweis und Knöpfe, danach das Video. */
+@media(max-width:600px){.ms-hero-film .ms-logo{width:52px;border-radius:10px}.ms-hero-film .ms-hero-text{gap:16px}.ms-hero-film .ed-ctas{margin-top:20px}}

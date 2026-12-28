@@ -109,7 +109,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad kostenlos testen</a>
             <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad%20Preise">Frage stellen</a>
           </div>
-          <p className="ed-hint">Geplanter Stand vom 23. Dezember 2026, kein Angebot. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
+          <p className="ed-hint">Geplanter Stand vom 23. Dezember 2026, kein Angebot.</p>
         </div>
       </section>
 
