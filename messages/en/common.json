@@ -90,6 +90,10 @@
     "menue_oeffnen": "Open menu",
     "bild_ansehen": "View image",
     "bild_vergroessern": "Enlarge image: {alt}",
+    "bild_foto": "Photo",
+    "bild_schliessen": "Close image",
+    "bild_groesser": "Zoom in",
+    "bild_kleiner": "Zoom out",
     "weiterlesen": "Read on",
     "nur_deutsch": "This page is in German.",
     "nur_deutsch_videos": "This page is in German. The videos have English subtitles."

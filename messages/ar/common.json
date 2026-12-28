@@ -90,6 +90,10 @@
     "menue_oeffnen": "فتح القائمة",
     "bild_ansehen": "عرض الصورة",
     "bild_vergroessern": "تكبير الصورة: {alt}",
+    "bild_foto": "الصورة",
+    "bild_schliessen": "إغلاق الصورة",
+    "bild_groesser": "تكبير",
+    "bild_kleiner": "تصغير",
     "weiterlesen": "تابع القراءة",
     "nur_deutsch": "هذه الصفحة باللغة الألمانية.",
     "nur_deutsch_videos": "هذه الصفحة باللغة الألمانية. مقاطع الفيديو مترجمة إلى الإنجليزية."

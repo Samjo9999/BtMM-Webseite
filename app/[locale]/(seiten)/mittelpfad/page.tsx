@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
 import { MittelpfadFilm } from '@/components/software/MittelpfadFilm'
-import { MITTELPFAD_HINWEIS, MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
+import { MITTELPFAD_BILD, MITTELPFAD_HINWEIS, MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
 import '../space-ride/space-ride.css'
 import './mittelpfad.css'
 
@@ -24,7 +24,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
   return (
     <>
-      <section className="ms-hero ms-hero-film">
+      <section className="ms-hero ms-hero-film" data-bild={MITTELPFAD_BILD}>
         <div className="ms-hero-text">
           <MittelpfadFilm />
           {/* eslint-disable-next-line @next/next/no-img-element */}

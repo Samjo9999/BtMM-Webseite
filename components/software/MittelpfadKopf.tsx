@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import type { Metadata } from 'next'
+import { BildKnopf } from '@/components/BildKnopf'
 
 export const MITTELPFAD_TABS = [
   { pfad: '/mittelpfad', name: 'Überblick' },
@@ -40,11 +41,19 @@ export function MittelpfadTabs({ aktiv, locale }: { aktiv: MittelpfadPfad; local
   )
 }
 
+/** Ein Klick auf eine freie Stelle im Kopf öffnet dieses Bild groß (BildAnsicht). */
+export const MITTELPFAD_BILD = '/images/mittelpfad-waldweg.webp'
+const WALDWEG = { src: MITTELPFAD_BILD, alt: 'Ein Waldweg biegt zwischen hohen Bäumen ab' }
+
+/** Hintergrundfoto des Kopfs: Knopf zur Großansicht und Name des Fotografen. */
 export function MittelpfadFoto() {
   return (
+    <>
+    <BildKnopf {...WALDWEG} />
     <a className="ms-foto" href="https://unsplash.com/de/fotos/waldbaume-jFCViYFYcus" target="_blank" rel="noopener noreferrer">
       Foto: Lukasz Szmigiel / Unsplash
     </a>
+    </>
   )
 }
 
@@ -52,7 +61,7 @@ export function MittelpfadFoto() {
 export function MittelpfadKopf({ aktiv, locale, titel, text }: { aktiv: MittelpfadPfad; locale: string; titel: string; text: string }) {
   return (
     <>
-      <section className="ms-hero ms-hero-klein">
+      <section className="ms-hero ms-hero-klein" data-bild={MITTELPFAD_BILD}>
         <div className="ms-hero-text">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <div className="ms-logo"><img src="/images/mittelpfad-logo.svg" width={188} height={416} alt="" /></div>
