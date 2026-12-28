@@ -183,8 +183,8 @@
       "hinweis": "Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026"
     },
     {
-      "datei": "public/images/mittelpfad-pfeil.webp",
-      "hinweis": "Mittelpfad-Logo, eigenes Zeichen von BtMM"
+      "datei": "public/images/mittelpfad-logo.svg",
+      "hinweis": "Logo Mittelpfad im BtMM Logo Stil, aus dem Repo BtMM-Logo (28.12.2026)"
     },
     {
       "datei": "public/images/arbeitskreis-neu.jpg",
@@ -945,6 +945,15 @@
       ],
       "verwendung": "Social-Video Hymne 4, nicht auf der Website eingebunden",
       "hinweis": "Video und Musik mit KI erstellt."
+    },
+    {
+      "id": "mittelspur-vorstellung",
+      "dateien": [
+        "public/video/mittelspur-vorstellung.mp4",
+        "public/video/mittelspur-vorstellung.jpg"
+      ],
+      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelspur-Seite",
+      "hinweis": "Foto: Samjo, Hintergrund mit KI ersetzt. Video und Stimme mit KI erstellt. Waldfoto: Lukasz Szmigiel / Unsplash."
     },
     {
       "id": "hymne-audio",

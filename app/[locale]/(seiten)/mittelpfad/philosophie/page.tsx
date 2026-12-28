@@ -23,7 +23,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band">
         <div className="ed-wrap ms-gedanke">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <div className="ms-logo"><img src="/images/mittelpfad-pfeil.webp" width={253} height={598} alt="Logo von Mittelpfad: eine geschwungene Linie mit Pfeil nach oben" /></div>
+          <div className="ms-logo"><img src="/images/mittelpfad-logo.svg" width={188} height={416} alt="Logo von Mittelpfad: eine geschwungene Linie mit Pfeil nach oben" /></div>
           <div className="ed-prose">
             <h2>Das Logo</h2>
             <p>Das Leben ist ein Zickzack. Es geht hoch und runter, nach rechts und nach links. Unsere Linie macht das mit, und im Ganzen geht sie nach oben.</p>

@@ -17,7 +17,7 @@ const apkFiles = [
   'Wahrer-Preis-1.0.113.apk',
   'Energiemanager-0.2.13.apk',
   'Zehnfinger-Trainer-1.0.114.apk',
-  'Kronenhorn-1.2.70.apk',
+  'Kronenhorn-1.2.76.apk',
 ]
 const sha256 = (daten) => createHash('sha256').update(daten).digest('hex')
 const sprachen = ['ar', 'bn', 'en', 'es', 'fr', 'hi', 'ja', 'pt', 'ru', 'zh']
