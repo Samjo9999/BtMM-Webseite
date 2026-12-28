@@ -1,0 +1,163 @@
+{
+  "meta": {
+    "titel": "Die Idee – BtMM",
+    "beschreibung": "Lebensstandard-Wachstum statt Wirtschaftswachstum: die drei Säulen Teilen, Arbeiten und Besitzen, elf unverhandelbare Werte und woher die Idee von BtMM kommt."
+  },
+  "hero": {
+    "label": "Die Idee",
+    "h1": "Ein besseres Leben, nicht",
+    "h1Em": "mehr Umsatz",
+    "lead": "BtMM will ein neuer Maßstab dafür sein, was ein gutes Leben ist: mehr freie Zeit, gutes Essen aus der Region, Gesundheit, Lernen ohne Auslese und Wohnen ohne Rendite. Der Weg dorthin heißt: nutzen, was es Gutes schon gibt, und bauen, wo etwas fehlt.",
+    "image": "/images/editorial/schwarzwald.jpg",
+    "imageAlt": "Grünes Tal im Schwarzwald mit bewaldeten Hügeln",
+    "toc": [
+      {
+        "href": "#wachstum",
+        "label": "Lebensstandard-Wachstum"
+      },
+      {
+        "href": "#saeulen",
+        "label": "Drei Säulen"
+      },
+      {
+        "href": "#genug",
+        "label": "Genug"
+      },
+      {
+        "href": "#werte",
+        "label": "Werte"
+      },
+      {
+        "href": "#herkunft",
+        "label": "Herkunft"
+      }
+    ]
+  },
+  "wachstum": {
+    "label": "Der Kern",
+    "titel": "Lebensstandard-Wachstum statt Wirtschaftswachstum",
+    "p1": "Die übliche Wirtschaft will mehr Umsatz. Der Gewinn sammelt sich bei denen, die Kapital haben. Wer allein wohnt, fährt und einkauft, zahlt überall den vollen Preis. Wer allein selbstständig ist, trägt Fixkosten, Versicherungen und schlechte Monate allein.",
+    "p2": "BtMM dreht das um. Wächst die Gemeinschaft, soll nicht ein Eigentümer reicher werden, sondern alle sollen besser leben. Das kann sogar wachsen, wenn weniger gekauft wird: Wer Auto, Werkzeug und Wohnraum teilt, kauft weniger und lebt trotzdem besser.",
+    "p2Strong": "Das ist der Kern von Sinnmaximierung.",
+    "p3": "Gemessen wird nicht in Euro allein, sondern auch in Zeit: Bei 20 Mitgliedern braucht ein Monat Leben nach der Modellrechnung rund 29 Arbeitsstunden weniger.",
+    "tableEmpty": "",
+    "tableMarkt": "Im Markt",
+    "tableBtmm": "In BtMM",
+    "rows": [
+      {
+        "frage": "Wohin fließt der Umsatz?",
+        "markt": "Löhne, dann Gewinn an Eigentümer und Zinsen an Geldgeber",
+        "btmm": "Gleicher Grundlohn für alle, dann ein Überschuss in drei Schalen"
+      },
+      {
+        "frage": "Wer teilt am Gewinn?",
+        "markt": "Wer Kapital hat, je mehr, desto mehr",
+        "btmm": "Wer gearbeitet hat, pro Stunde für alle gleich"
+      },
+      {
+        "frage": "Was ist Wachstum?",
+        "markt": "Mehr Umsatz und mehr Gewinn",
+        "btmm": "Mehr Zeit, besseres Essen, Gesundheit, bezahlbares Wohnen"
+      }
+    ]
+  },
+  "saeulen": {
+    "label": "Das Haus",
+    "titel": "Drei Säulen tragen alles",
+    "lead": "Jede Säule funktioniert für sich. Zusammen machen sie aus einer Einkaufsgemeinschaft eine eigene kleine Wirtschaft.",
+    "items": [
+      {
+        "label": "Säule 1",
+        "titel": "Teilen",
+        "text": "Alle Mitglieder teilen Einkauf, Carsharing, Räume, Werkzeug und Buchhaltung, zum Selbstkostenpreis. Jede und jeder behält das eigene Einkommen. Diese Säule heißt im Konzept Nutzengemeinschaft."
+      },
+      {
+        "label": "Säule 2",
+        "titel": "Arbeiten",
+        "text": "Wer in einem Betrieb der Gemeinschaft arbeitet, ist angestellt und bekommt für jede Stunde denselben Lohn, die Köchin wie der Schreiner. Gearbeitet wird in Teams von höchstens zwölf Menschen, ohne Chefs."
+      },
+      {
+        "label": "Säule 3",
+        "titel": "Besitzen",
+        "text": "Häuser, Land und Werkstätten gehören allen und werden nie verkauft. Die Miete deckt nur die Kosten. Anteile sind ein Bekenntnis, kein Investment."
+      }
+    ],
+    "note": "Faire Löhne und günstige Preise zugleich sind im üblichen Markt ein Widerspruch. In BtMM folgen sie daraus, dass Mitglieder zum Selbstkostenpreis nutzen und nach außen zum fairen Marktpreis verkauft wird."
+  },
+  "genug": {
+    "label": "Genug",
+    "titel": "Was Geld nicht kaufen kann",
+    "p1": "Viele kennen das Gefühl, dass etwas fehlt und das nächste Ding es füllen wird. Was es leiser macht, ist oft etwas anderes: Menschen, mit denen man isst, Arbeit, die Sinn hat, Zeit, die einem gehört, ein Ort, an dem man gebraucht wird.",
+    "p2": "Das ist der Lebensstandard, den BtMM misst: Zeit, Gemeinsames, Sicherheit und Eigentum. Auch ein Betrieb muss nicht immer mehr verkaufen, wenn er genug erwirtschaftet, damit alle gut leben.",
+    "p2Strong": "Genug statt mehr.",
+    "image": "/images/editorial/gemeinsam-essen.jpg",
+    "imageAlt": "Freunde essen gemeinsam an einem einfachen Tisch draußen im Grünen"
+  },
+  "werte": {
+    "label": "Was unverhandelbar ist",
+    "titel": "Elf Werte",
+    "lead": "Sie stehen im Konzept und können genauer gefasst, aber nie gestrichen oder abgeschwächt werden. Neue Werte kann die Gemeinschaft aufnehmen, wenn sie gewachsen ist.",
+    "items": [
+      {
+        "titel": "Gleichwürdigkeit",
+        "text": "Unabhängig von Geschlecht, Herkunft, Vermögen, Überzeugung und Verfassung."
+      },
+      {
+        "titel": "Gleiche Stunde",
+        "text": "Eine Stunde ist eine Stunde, gleich welcher Beruf."
+      },
+      {
+        "titel": "Nachhaltigkeit",
+        "text": "Im Konsum, im Bauen, im Wirtschaften und im Miteinander."
+      },
+      {
+        "titel": "Dezentralität",
+        "text": "Keine Zentrale, die über andere bestimmt. Die Verwaltung bleibt in den Zellen."
+      },
+      {
+        "titel": "Subsidiarität",
+        "text": "Was eine Zelle selbst regeln kann, regelt sie selbst."
+      },
+      {
+        "titel": "Kooperation",
+        "text": "Mit allen, die ähnliche Werte leben: nutzen, was gut ist, bauen, wo etwas fehlt."
+      },
+      {
+        "titel": "Gewaltfreiheit",
+        "text": "Gegen kein Lebewesen: nicht den Menschen, nicht das Tier, nicht den Boden."
+      },
+      {
+        "titel": "Heilung",
+        "text": "Des Menschen, der Gemeinschaft und der Erde."
+      },
+      {
+        "titel": "Geist",
+        "text": "Achtsamkeit und die Bereitschaft zu wachsen, innen wie außen."
+      },
+      {
+        "titel": "Nicht-Besitz",
+        "text": "Anteile werden nicht gehandelt. Gemeinschaftseigentum wird nie verkauft."
+      },
+      {
+        "titel": "Nutzen vor Beitrag",
+        "text": "Niemand zahlt für die Gemeinschaft mehr, als sie ihm bringt. Die Bilanz ist für alle sichtbar."
+      }
+    ]
+  },
+  "bleedImage": {
+    "src": "/images/editorial/schwarzwald.jpg",
+    "alt": "Grünes Tal im Schwarzwald mit bewaldeten Hügeln"
+  },
+  "herkunft": {
+    "label": "Woher die Idee kommt",
+    "titel": "Gewachsen auf einem Hof im Schwarzwald",
+    "p1": "BtMM kommt aus gelebter Erfahrung mit Selbstversorgung, Handwerk, Körperarbeit und Gemeinschaft, auf einem Hof in Oberkirch im Schwarzwald. Kein Lebewesen soll bewusst geschädigt werden, kein Gewinn auf Kosten anderer entstehen.",
+    "p2": "Den Gedanken der Sinnmaximierung verdanken wir Samuel Waldeck, einem der Gründer von Shiftphone. Daraus ist ein ausgearbeitetes Konzept geworden, mit Satzungsentwurf, Rechenmodell und einer eigenen App.",
+    "p3Strong": "Was es dafür braucht, ist kein Kapital und keine perfekten Bedingungen, sondern Menschen, die es wirklich wollen."
+  },
+  "next": {
+    "label": "Weiter",
+    "href": "/so-funktioniert-es",
+    "text": "So funktioniert es →"
+  }
+}

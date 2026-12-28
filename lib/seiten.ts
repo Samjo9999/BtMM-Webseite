@@ -43,9 +43,9 @@ export type Seite = {
 export const SEITEN = {
   start: {
     pfad: '/',
-    titel: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.',
+    titel: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn.',
     beschreibung:
-      'BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment.',
+      'BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Klein anfangen ab 3 Leuten, kein Investment.',
     kurz: 'Start',
     bereich: 'kern',
   },
@@ -85,7 +85,7 @@ export const SEITEN = {
     pfad: '/faq',
     titel: 'FAQ – Häufige Fragen zu BtMM',
     beschreibung:
-      'Kurze Antworten zu BtMM: Haftung, Anteil und Kündigung, BtMM-Coin, Mitmachen ab 18 und was noch offen ist.',
+      'Kurze Antworten zu BtMM: Haftung, Anteil und Kündigung, BtMM-Coin, Mitmachen ab 16 und was noch offen ist.',
     kurz: 'FAQ',
     bereich: 'kern',
   },
@@ -130,11 +130,19 @@ export const SEITEN = {
     bereich: 'kern',
   },
   lernpfad: {
-    pfad: '/lernpfad',
-    titel: 'Lernpfad – BtMM in neun Schritten verstehen',
+    pfad: '/einfach-erklaert',
+    titel: 'Einfach erklärt – Das Konzept in kurzen Videos',
     beschreibung:
-      'Neun kurze Videos mit Beispielen: Teilen, Gründung, gleicher Stundenlohn, Überschuss, Coins, Mitentscheiden, Konsequenzen und Ausfall. BtMM ist noch nicht gegründet.',
-    kurz: 'Lernpfad',
+      'Das BtMM-Konzept in kurzen Videos: einundzwanzig Kapitel in der Reihenfolge des Vollkonzepts, jeweils mit Kernaussage. Die Kapitel-Videos sind in Produktion. BtMM ist noch nicht gegründet.',
+    kurz: 'Einfach erklärt',
+    bereich: 'wissen',
+  },
+  bildung: {
+    pfad: '/bildung',
+    titel: 'Bildung – Lernplattform für alle Themen, Ausbildung und Studium',
+    beschreibung:
+      'Bildung bei BtMM als Lernplattform: komplettes Schulwissen, jedes Studium, jede Ausbildung und jeder Beruf im Katalog, Ausbildung in echten Standbeinen, Studium als Kompetenz statt Zertifikat, Lernen mit KI und Selbstkosten-Abrechnung über den Account in der BtMM-App. Bildungskonzept als PDF. BtMM ist noch nicht gegründet.',
+    kurz: 'Bildung',
     bereich: 'wissen',
   },
   rechner: {
@@ -209,6 +217,6 @@ export const ORGANISATION_LD = {
   logo: `${SITE_URL}/logo.png`,
   email: KONTAKT_MAIL,
   address: { '@type': 'PostalAddress', addressLocality: 'Freiburg im Breisgau', addressCountry: 'DE' },
-  description: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
+  description: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
   // foundingDate erst nach Eintragung setzen — öffentlich kein Gründungsdatum.
 }

@@ -26,7 +26,8 @@
   --btb-dunkel: #2b1630;
   --btb-weiss:  #ffffff;
 
-  --font-garamond: var(--font-garamond), 'EB Garamond', Garamond, Georgia, serif;
+  /* next/font setzt --font-eb-garamond auf <html>; kein Selbstbezug, sonst ist die Variable ungültig. */
+  --font-garamond: var(--font-eb-garamond), 'EB Garamond', Garamond, Georgia, serif;
 }
 
 * {
@@ -585,3 +586,38 @@ main#inhalt:focus { outline: none; }
 .btmm-lernpfad .lp-station h3 { font-family: var(--font-garamond); font-size: 1.3rem; color: #642d69; margin: 1.75rem 0 .5rem; }
 .btmm-lernpfad .lp-pferd p { margin: 0; }
 .btmm-inhalt .btmm-lernblock { padding: 2rem 0; }
+
+
+/* Editorial shell overrides conflicting legacy globals */
+body.ed-body {
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-garamond);
+  padding-bottom: 0;
+}
+body.ed-body h1,
+body.ed-body h2 {
+  color: inherit;
+}
+body.ed-body a {
+  color: inherit;
+}
+body.ed-body a:hover {
+  opacity: 1;
+}
+
+/* Angebote-Hero: kleinerer, dunkler und transparenterer Kasten, nur auf der Angebote-Seite.
+   Das Hero-Bild scheint durch, die Schrift bleibt hell und lesbar. */
+.hero-text.angebote-hero {
+  background: color-mix(in srgb, var(--night) 62%, transparent);
+  padding: 1.75rem 1.5rem;
+}
+.hero-text.angebote-hero h1 {
+  color: var(--btmm-weiss) !important;
+  text-shadow: 0 2px 16px rgba(0,0,0,0.7), 0 1px 4px rgba(0,0,0,0.5) !important;
+}
+.hero-text.angebote-hero p,
+.hero-text.angebote-hero span {
+  color: var(--btmm-weiss) !important;
+  text-shadow: 0 1px 4px rgba(0,0,0,0.55) !important;
+}

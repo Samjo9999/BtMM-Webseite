@@ -1,5 +1,5 @@
 {
-  "labelNote": "Strikte Allowlist. Mitmacher = ausdrücklich public + Gremien-Mitmacher (07 v22.70.0, Satzung außen v9.1.4, 08a v2.0.3, Normen-Kurz). Satzung/08a: Entwurf, noch nicht beschlossen. Satzung schlank v9.0.5 und 11_BWGV sind intern (nicht auf dieser Liste).",
+  "labelNote": "Strikte Allowlist. Mitmacher = ausdrücklich public + Gremien-Mitmacher (07 v22.72.0, Satzung außen v9.1.4, 08a v2.0.3, Normen-Kurz). Satzung/08a: Entwurf, noch nicht beschlossen. Satzung schlank v9.0.5 und 11_BWGV sind intern (nicht auf dieser Liste).",
   "btmmRootHint": "/workspace/projekte/btmm",
   "blacklistPathPatterns": [
     "06-intern",

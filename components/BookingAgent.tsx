@@ -308,7 +308,7 @@ export function BookingAgent() {
                   </div>
                 ) : dates.length === 0 ? (
                   <p style={{ fontSize: '0.85rem', color: '#888', padding: '1rem 0' }}>
-                    Leider keine freien Termine in den naechsten 14 Tagen.
+                    Leider keine freien Termine in den nächsten 14 Tagen.
                   </p>
                 ) : (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>

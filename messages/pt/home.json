@@ -1,10 +1,10 @@
 {
   "meta": {
-    "titel": "Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro.",
-    "beschreibung": "BtMM – Back to Meaning Maximization. Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro. Começar a partir de 3 pessoas, sem investimento."
+    "titel": "Uma economia em que o sentido conta mais do que o lucro.",
+    "beschreibung": "BtMM – Back to Meaning Maximization. Uma economia em que o sentido conta mais do que o lucro. Começar a partir de 3 pessoas, sem investimento."
   },
   "hero": {
-    "slogan": "Uma economia em que o sentido conta mais do que o lucro. Começo em Freiburg, destino o mundo inteiro.",
+    "slogan": "Uma economia em que o sentido conta mais do que o lucro.",
     "tagline": "Economia que sustenta.",
     "untertitel": "Back to Meaning Maximization une força económica com dignidade humana – para um mundo em que trabalho e vida estejam em equilíbrio.",
     "cta_konzept": "Conhecer o conceito",
@@ -43,7 +43,7 @@
     "text": "Em todo o mundo surgem células BtMM – comunidades locais que gerem a sua economia em conjunto."
   },
   "hero_poetisch": "Como uma floresta, onde cada árvore é sustentada pela rede de raízes – assim surge um sistema econômico que fortalece cada um de seus membros.",
-  "hero_subtitel2": "Um universo em formação · Freiburg · Mundial",
+  "hero_subtitel2": "Um universo em formação",
   "was_ist_btb_sub": "Três pilares – um todo",
   "infinity": {
     "text": "O sistema existente gira em círculos – cada vez mais rápido, cada vez mais apertado. Back to Meaning Maximization é o momento em que o ciclo se rompe e algo novo emerge.",
@@ -71,10 +71,10 @@
   "start": {
     "dach": "Cooperativa em construção",
     "h1": "Uma economia entre iguais",
-    "satz": "Partilhamos renda e espaços, compras, carro e ferramentas – e, com a cooperativa, também seguros. E gerimos em conjunto – com clareza, justiça e números abertos.",
-    "lernpfad_starten": "Começar a trilha",
+    "satz": "Partilhamos renda e espaço, compras, carro e ferramentas; com a cooperativa, também seguros. E gerimos juntos, com atenção em vez de às cegas.",
+    "lernpfad_starten": "Explicado com clareza",
     "mitmachen": "Participar",
-    "fuerwen": "Para todos que querem viver melhor com menos dinheiro e voltar a dar sentido ao seu trabalho: a partir de três pessoas, começo em Freiburg, destino o mundo inteiro.",
+    "fuerwen": "Para todos que querem viver melhor com menos dinheiro e voltar a dar sentido ao seu trabalho: a partir de três pessoas.",
     "ki": "Prefere perguntar primeiro? Nossa IA explica o BtMM para você.",
     "neu_denken_titel": "Repensar a economia",
     "neu_denken_text": "A economia de hoje está presa num círculo: crescer por crescer, o lucro como medida de todas as coisas. Back to Meaning Maximization pergunta: o que mudaria se colocássemos o sentido, a comunidade e a sustentabilidade no centro?",
@@ -83,27 +83,13 @@
     "traegt_titel": "Uma economia que sustenta",
     "traegt_text": "Back to Meaning Maximization é uma visão de economia que coloca as pessoas e a comunidade no centro.",
     "saeule_wirtschaft_titel": "Uma economia com sentido",
-    "saeule_wirtschaft_text": "Uma economia que fecha as contas e serve o bem comum — não um fim em si, mas um meio para uma boa vida.",
+    "saeule_wirtschaft_text": "Lucratividade a serviço de um propósito maior — não um fim em si, mas um meio.",
     "saeule_gemeinschaft_titel": "Comunidade",
     "saeule_gemeinschaft_text": "Uma rede de pessoas e empresas que gerem juntas e aprendem umas com as outras.",
     "saeule_nachhaltigkeit_titel": "Sustentabilidade",
     "saeule_nachhaltigkeit_text": "Uma economia que respeita os recursos e os preserva para as gerações futuras.",
     "netzwerk_titel": "Fazer parte da nossa rede",
-    "netzwerk_text": "Back to Meaning Maximization cresce com pessoas como você. Como profissional, empreendedor ou interessado, você pode fazer parte de um sistema que une força econômica e dignidade humana. Juntos criamos uma alternativa — local e global.",
-    "fakten_label": "Factos-chave",
-    "fakt1": "≈ 240 € a mais por pessoa/mês (cálculo)",
-    "fakt2": "Quota de 100 €, sem pagamento adiantado",
-    "fakt3": "Cooperativa em formação, ainda não fundada",
-    "haltung": "Um cálculo, não uma promessa. A BtMM ainda não está fundada.",
-    "haltung_link": "O que ainda está em aberto →",
-    "status_titel": "Onde estamos hoje?",
-    "status_1": "A cooperativa BtMM planeada ainda não está fundada – a adesão não é possível de momento.",
-    "status_2": "O conceito e a calculadora estão prontos e são públicos.",
-    "status_3": "Procuramos as primeiras pessoas interessadas para o grupo inicial em Freiburg.",
-    "status_4": "Sem investimento nem pagamento adiantado – a quota de 100 € só vem após a fundação.",
-    "status_link_mitmachen": "Participar →",
-    "status_link_offen": "Perguntas em aberto →",
-    "unterzeile": "Poupem juntos e trabalhem com justiça – como cooperativa a partir de 3 pessoas em Freiburg"
+    "netzwerk_text": "Back to Meaning Maximization cresce com pessoas como você. Como profissional, empreendedor ou interessado, você pode fazer parte de um sistema que une força econômica e dignidade humana. Juntos criamos uma alternativa — local e global."
   },
   "dokumentenstand": {
     "titel": "Complemento dos documentos atuais",

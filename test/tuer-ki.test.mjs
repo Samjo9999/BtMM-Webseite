@@ -911,20 +911,14 @@ test('Gesprächsverlauf geht vollständig (user und assistant) an das Modell, De
   assert.equal(roles.length > 0, true)
 })
 
-test('DSE-Absatz Tür-KI: nur bei Schalter an, lit. f, Art. 21, gehashte IP, TDDDG, Art.-50-Satz in Sie-Form', () => {
+test('DSE-Absatz Tür-KI: gestrichen, solange /tuer auf /btmm-ki umleitet (Datenschutz-Bot 14.12.2026)', () => {
   const src = lese('app/[locale]/(seiten)/impressum/page.tsx')
-  const a = src.indexOf('{tuerKiLive() && (')
-  const h = src.indexOf('<h4>Gesprächs-KI auf der Eingangsseite (Tür)</h4>')
-  assert.ok(a > 0 && h > a && h < src.indexOf('<h4>Brevo (E-Mail-Versand)</h4>'))
-  assert.ok(src.indexOf('<h4>Wissens-Assistent (KI) für Mitmachende</h4>') < a)
-  const absatz = src.slice(h, src.indexOf('<h4>Brevo'))
-  for (const r of [/Sie sprechen mit einer KI\. Die Antworten werden automatisch erzeugt und können Fehler enthalten\./, /Art\. 6 Abs\. 1 lit\. f DSGVO/, /berechtigtes Interesse/, /Art\. 21 DSGVO/, /§ 25 Abs\. 2 Nr\. 2 TDDDG/, /Scaleway SAS/, /keinen Menschen/, /Hosting-Anbieter Vercel \(siehe Abschnitt Hosting\)/, /Wir versuchen, Nachrichten mit Gesundheitsangaben, Kontakt- oder Kontodaten automatisch zu erkennen/, /diese Erkennung ist nicht vollständig/]) assert.match(absatz, r)
-  assert.doesNotMatch(absatz, /gekürzt/)
-  assert.doesNotMatch(absatz, /Arbeitsspeicher gehalten/)
-  assert.match(src, /dseIpSatz\(locale\)/)
+  assert.doesNotMatch(src, /Gesprächs-KI auf der Eingangsseite/)
+  assert.doesNotMatch(src, /tuerKiLive/)
+  assert.match(lese('next.config.mjs'), /source: '\/tuer', destination: '\/de\/btmm-ki'/)
+  // Der IP-Satz selbst bleibt im Modul erhalten, falls die Tür-KI wieder erreichbar wird.
   assert.equal(DSE_IP_SATZ.de, DSE_IP_SATZ_DE)
   assert.match(DSE_IP_SATZ_DE, /Zur Missbrauchsvermeidung verarbeiten wir Ihre IP-Adresse kurzzeitig in gehashter Form; Hash, Zeitfenster und Zähler werden höchstens 24 Stunden in unserer Datenbank in der EU \(Supabase, Region Frankfurt\) gespeichert und danach gelöscht\. Das täglich wechselnde Salz liegt nur in der Server-Umgebung, nicht in der Datenbank\./)
-  assert.match(src, /an\(process\.env\.TUER_KI_ENABLED\) && an\(process\.env\.WISSEN_LLM_ENABLED\)/)
 })
 
 test('DSE-IP-Satz: andere Sprachen sinngemäß in Sie-Form, alle Schlüssel vorhanden', () => {

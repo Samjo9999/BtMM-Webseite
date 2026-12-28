@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "titel": "Gemeinschaft – BtMM",
+    "beschreibung": "Zusammenleben in BtMM: Zellen und Konsent, eine Person eine Stimme, Gremien die mitwachsen, Konsequenz statt Strafe in sieben Stufen, Heilen Schützen Vorbeugen, Hilfe bei Ausfall und die gelebte Kultur."
+  },
+  "hero": {
+    "label": "Gemeinschaft",
+    "h1": "Gemeinsam entscheiden,",
+    "h1Em": "füreinander da sein",
+    "lead": "BtMM besteht aus kleinen Zellen von Menschen, die sich kennen. Hier steht, wie sie entscheiden, wie sie mit Konflikten umgehen und wie niemand allein bleibt, wenn es schwer wird.",
+    "image": "/images/editorial/runde-am-tisch.jpg",
+    "imageAlt": "Eine Runde bespricht an einem Holztisch Skizzen auf Papier",
+    "toc": [
+      {
+        "href": "#entscheiden",
+        "label": "Entscheiden"
+      },
+      {
+        "href": "#konsequenz",
+        "label": "Konsequenz statt Strafe"
+      },
+      {
+        "href": "#schuetzen",
+        "label": "Heilen und Schützen"
+      },
+      {
+        "href": "#ausfall",
+        "label": "Wenn jemand ausfällt"
+      },
+      {
+        "href": "#kultur",
+        "label": "Kultur"
+      }
+    ]
+  },
+  "entscheiden": {
+    "label": "Entscheiden",
+    "titel": "Eine Person, eine Stimme",
+    "p1": "Jede Zelle hat drei bis etwa zwanzig Mitglieder und regelt selbst, was nur sie betrifft. Dort gilt der Konsent: Ein Vorschlag ist angenommen, wenn niemand einen schwerwiegenden, begründeten Einwand hat. „Ich hätte es anders gemacht“ ist kein Einwand. Gelingt nach zwei Runden keine Einigung, wird mit 70 % abgestimmt.",
+    "p2": "Was mehrere Zellen betrifft, entscheidet die Generalversammlung, ebenfalls mit einer Stimme je Person. Damit große Zellen kleine nicht einfach überstimmen, schlägt das Konzept zusätzlich die Mehrheit der Zellen vor. Minderheiten haben eigene Rechte, etwa eine zweite Lesung nach vier Wochen.",
+    "gremienLabel": "Gremien wachsen mit",
+    "tableHeads": [
+      "Mitglieder",
+      "So ist es organisiert"
+    ],
+    "rows": [
+      {
+        "mitglieder": "3 bis 20",
+        "org": "Die Zelle ist die Generalversammlung. Vorstand mit ein bis zwei Personen, kein Aufsichtsrat."
+      },
+      {
+        "mitglieder": "21 bis 59",
+        "org": "Aufsichtsrat mit drei Mitgliedern, Generalversammlung mit allen."
+      },
+      {
+        "mitglieder": "60 bis 199",
+        "org": "Ein Regionalrat mit zwei Delegierten je Zelle, Aufsichtsrat mit fünf."
+      },
+      {
+        "mitglieder": "200 bis 1.500",
+        "org": "Mehrere Regionalräte, Generalversammlung auch digital."
+      },
+      {
+        "mitglieder": "über 1.500",
+        "org": "Vertreterversammlung, gewählt aus den Regionen."
+      }
+    ],
+    "note": "Ab 60 Mitgliedern höchstens drei Amtszeiten in Folge und höchstens zwei Ämter zugleich. Wer koordiniert, hat keine zusätzliche Stimme."
+  },
+  "konsequenz": {
+    "label": "Konflikte",
+    "titel": "Konsequenz statt Strafe",
+    "p1": "Konflikte sind keine Fehlfunktion, sie zeigen, dass echte Menschen zusammenleben. Meist reicht ein offenes Gespräch. Wenn jemand die Werte der Gemeinschaft immer wieder verletzt, gibt es sieben Stufen, inspiriert von buddhistischer Ethik: Schritte zurück ins Gleichgewicht.",
+    "p2Lead": "Unsere ausdrückliche Zusage:",
+    "p2": "Keine Stufe berührt den Lohn aus einem Arbeitsverhältnis, die Wohnung, den Zugang zu Lebensmitteln oder zu medizinischer Versorgung. Jede Stufe außer dem Ausschluss ist befristet und umkehrbar. Bei Gewalt oder Grenzverletzung geht der Schutz der betroffenen Person allen Stufen vor; der Weg zur Polizei und zu Beratungsstellen bleibt immer offen.",
+    "stufen": [
+      {
+        "label": "Stufe 1",
+        "titel": "Klärungsgespräch"
+      },
+      {
+        "label": "Stufe 2",
+        "titel": "Begleitetes Innehalten"
+      },
+      {
+        "label": "Stufe 3",
+        "titel": "Ämter und Stimmrecht in der Zelle ruhen"
+      },
+      {
+        "label": "Stufe 4",
+        "titel": "Schadensausgleich nach Gesetz"
+      },
+      {
+        "label": "Stufe 5",
+        "titel": "Nutzungspause für missbrauchte Einrichtungen"
+      },
+      {
+        "label": "Stufe 6",
+        "titel": "Freiwillige Wiedergutmachung"
+      },
+      {
+        "label": "Stufe 7",
+        "titel": "Ausschluss",
+        "text": "Auch er muss nicht für immer sein: Frühestens nach zwei Jahren kann die Wiederaufnahme beantragt werden."
+      }
+    ]
+  },
+  "schuetzen": {
+    "label": "Heilen, Schützen, Vorbeugen",
+    "titel": "Die Gemeinschaft als lebender Organismus",
+    "lead": "Wie ein Körper soll die Gemeinschaft sich schützen, ohne sich selbst anzugreifen. Darum gibt es keinen Generalverdacht, keine Überwachung und keine Gesinnungsprüfung.",
+    "items": [
+      {
+        "titel": "Vorbeugen",
+        "text": "Vitalzeichen wie eine Ampel: Nutzen-Bilanz, Überlastung, doppelt gehaltenes Wissen. Vor großen oder unumkehrbaren Entscheidungen gibt es zwei Prüfschritte."
+      },
+      {
+        "titel": "Schützen",
+        "text": "Macht bleibt verteilt: Vier-Augen-Prinzip, offene Kontobewegungen, Vertrauenspersonen und eine Stopp-Regel, mit der jede und jeder etwas für sieben Tage anhalten kann."
+      },
+      {
+        "titel": "Heilen",
+        "text": "Nach einem Schaden folgen vier Schritte wie bei einer Wunde: schützen, klären, wiedergutmachen, lernen. Lernen ohne Schuld, damit niemand beschämt wird."
+      },
+      {
+        "titel": "Maß halten",
+        "text": "Niemand soll lange über 48 Stunden in der Woche aus Arbeit, Diensten und Ämtern kommen. Wer erschöpft ist, wird entlastet, nicht ermahnt."
+      },
+      {
+        "titel": "Ohne Sonderrechte",
+        "text": "Die Gemeinschaft muss ohne ihren Gründer leben können. Er hat keine Sonderrechte, sein Wissen steht in den Dokumenten."
+      },
+      {
+        "titel": "Klare Grenze",
+        "text": "Wer Menschen die gleiche Würde abspricht, hat keinen Platz. Boden und Häuser sind durch einen doppelten Schlüssel auch künftigen Mehrheiten nicht feil."
+      }
+    ]
+  },
+  "ausfall": {
+    "label": "Wenn jemand ausfällt",
+    "titel": "Verantwortung wird vorher verteilt",
+    "p1": "Gemeinschaften zerbrechen selten am Streit, öfter an dem Tag, an dem jemand krank wird und niemand weiß, wer die Tiere füttert. Darum gibt es einen Ausfall-Plan, benannte Vertretungen und eine Notfallkarte, die jede und jeder findet.",
+    "p2": "In den ersten drei Tagen hilft ein Hilfekreis, danach bis zu sechs Wochen ein Ausfall-Dienst. Wer angestellt ist, bekommt Entgeltfortzahlung und Krankengeld nach Gesetz.",
+    "p3Lead": "Ehrlich gesagt:",
+    "p3": "Eine Zelle mit drei Menschen kann sechs Wochen Ausfall kaum allein tragen. Bis es eine zweite Zelle gibt, hilft ein Tandem mit einem Partner, und wenn es nötig ist, holt die Zelle Fachleute.",
+    "image": "/images/editorial/huehner-versorgen.jpg",
+    "imageAlt": "Eine Frau und ein Kleinkind versorgen gemeinsam Hühner an einem Stall im Garten"
+  },
+  "kultur": {
+    "label": "Leben im System",
+    "titel": "Eine Haltung, kein Regelwerk",
+    "lead": "Bindend ist allein die Satzung. Was hier steht, beschreibt, wohin die Gemeinschaft wachsen will. Niemand muss dort schon angekommen sein.",
+    "items": [
+      {
+        "titel": "Bewusstsein",
+        "text": "Hinschauen statt wegschauen, auch auf die eigenen Muster."
+      },
+      {
+        "titel": "Gewaltfreie Sprache",
+        "text": "„Wenn X passiert, erlebe ich Y“ statt „Du machst immer …“."
+      },
+      {
+        "titel": "Gemeinsam essen",
+        "text": "Die Gemeinschaftsküche kocht pflanzlich oder vegetarisch. Der Tisch ist einer der wichtigsten Orte."
+      },
+      {
+        "titel": "Stille und Rückzug",
+        "text": "Das Recht auf Rückzug ist ein Grundbedürfnis, kein Zeichen von Desinteresse."
+      },
+      {
+        "titel": "Digitale Gesundheit",
+        "text": "Ein bewusster Umgang mit Bildschirmen ist Respekt vor der Aufmerksamkeit anderer."
+      },
+      {
+        "titel": "Körperarbeit",
+        "text": "Als Wellness-Sitzung zum Selbstkostenpreis, ohne Heilversprechen."
+      },
+      {
+        "titel": "Anerkennung statt Neid",
+        "text": "Wer früher da war, hat Zeit und Nerven gegeben. Das wird gesehen, nicht beneidet."
+      },
+      {
+        "titel": "Genug",
+        "text": "Weniger kaufen, um etwas anderes zu ersetzen, und mehr von dem, was trägt."
+      }
+    ]
+  },
+  "next": {
+    "label": "Weiter",
+    "href": "/der-weg",
+    "text": "Der Weg →"
+  }
+}

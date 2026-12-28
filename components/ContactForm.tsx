@@ -1,35 +1,51 @@
 'use client'
 
-import { useRef, useState } from 'react'
+import { useEffect, useId, useMemo, useState } from 'react'
 import Link from 'next/link'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { z } from 'zod'
-import { useTranslations } from 'next-intl'
+import { useLocale, useTranslations } from 'next-intl'
 import { Send, CheckCircle, AlertCircle } from 'lucide-react'
 
-const schema = z.object({
-  name: z.string().trim().min(2, 'Name muss mindestens 2 Zeichen haben').max(120, 'Name ist zu lang'),
-  email: z.string().trim().email('Bitte gültige E-Mail-Adresse eingeben').max(200, 'E-Mail-Adresse ist zu lang'),
-  nachricht: z.string().trim().min(10, 'Nachricht muss mindestens 10 Zeichen haben').max(5000, 'Nachricht ist zu lang (höchstens 5000 Zeichen)'),
-  telefon: z.string().max(40, 'Telefonnummer ist zu lang').optional(),
-  betreff: z.string().max(200, 'Betreff ist zu lang').optional(),
-  website: z.string().optional(),
-})
+type FormData = {
+  name: string
+  email: string
+  nachricht: string
+  telefon?: string
+  betreff?: string
+  website?: string
+}
 
-type FormData = z.infer<typeof schema>
+const formOpenedAt = new Map<string, number>()
 
 type Props = {
   typ?: 'kontakt' | 'mitmachen' | 'gruendung' | 'koerperarbeit'
   betreff?: string
   placeholder?: string
+  variant?: 'editorial'
 }
 
-export function ContactForm({ typ = 'kontakt', betreff, placeholder }: Props) {
+export function ContactForm({ typ = 'kontakt', betreff, placeholder, variant }: Props) {
   const t = useTranslations('common')
-  const startedAt = useRef(Date.now())
+  const locale = useLocale()
+  const editorial = variant === 'editorial'
+  const formId = useId()
+  useEffect(() => {
+    formOpenedAt.set(formId, Date.now())
+    return () => { formOpenedAt.delete(formId) }
+  }, [formId])
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [serverFehler, setServerFehler] = useState<string | null>(null)
+
+  const schema = useMemo(() => z.object({
+    name: z.string().trim().min(2, t('form.fehlerName')).max(120, t('form.fehlerNameLang')),
+    email: z.string().trim().email(t('form.fehlerEmail')).max(200, t('form.fehlerEmailLang')),
+    nachricht: z.string().trim().min(10, t('form.fehlerNachricht')).max(5000, t('form.fehlerNachrichtLang')),
+    telefon: z.string().max(40, t('form.fehlerTelefon')).optional(),
+    betreff: z.string().max(200, t('form.fehlerBetreff')).optional(),
+    website: z.string().optional(),
+  }), [t])
 
   const { register, handleSubmit, reset, formState: { errors } } = useForm<FormData>({
     resolver: zodResolver(schema),
@@ -43,7 +59,7 @@ export function ContactForm({ typ = 'kontakt', betreff, placeholder }: Props) {
       const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ ...data, typ, startedAt: startedAt.current }),
+        body: JSON.stringify({ ...data, typ, startedAt: formOpenedAt.get(formId) }),
       })
       const antwort = await res.json().catch(() => null)
       // Nur bei 2xx und success:true als gesendet anzeigen, sonst immer Fehlermeldung
@@ -59,48 +75,73 @@ export function ContactForm({ typ = 'kontakt', betreff, placeholder }: Props) {
     }
   }
 
-  const inputStyle: React.CSSProperties = {
-    width: '100%',
-    padding: '0.75rem 1rem',
-    // sichtbarer Rahmen (Kontrast ≥ 3:1 auf Weiß); Fokusring kommt aus globals.css (:focus-visible)
-    border: '1.5px solid rgba(43, 22, 48, 0.5)',
-    borderRadius: 8,
-    fontFamily: 'var(--font-garamond)',
-    fontSize: '1rem',
-    color: 'var(--btb-dunkel)',
-    background: 'var(--btb-weiss)',
-    transition: 'border-color 0.2s ease',
-  }
+  const inputStyle: React.CSSProperties = editorial
+    ? {
+        width: '100%',
+        padding: '0.85rem 1rem',
+        border: '1px solid var(--ink)',
+        borderRadius: 0,
+        fontFamily: 'var(--serif)',
+        fontSize: '1.15rem',
+        lineHeight: 1.4,
+        color: 'var(--ink)',
+        background: 'transparent',
+      }
+    : {
+        width: '100%',
+        padding: '0.75rem 1rem',
+        // sichtbarer Rahmen (Kontrast ≥ 3:1 auf Weiß); Fokusring kommt aus globals.css (:focus-visible)
+        border: '1.5px solid rgba(43, 22, 48, 0.5)',
+        borderRadius: 8,
+        fontFamily: 'var(--font-garamond)',
+        fontSize: '1rem',
+        color: 'var(--btb-dunkel)',
+        background: 'var(--btb-weiss)',
+        transition: 'border-color 0.2s ease',
+      }
 
-  const labelStyle: React.CSSProperties = {
-    display: 'block',
-    fontWeight: 500,
-    marginBottom: '0.4rem',
-    fontSize: '0.9rem',
-    color: 'var(--btb-dunkel)',
-  }
+  const labelStyle: React.CSSProperties = editorial
+    ? {
+        display: 'block',
+        fontWeight: 400,
+        marginBottom: '0.45rem',
+        fontFamily: 'var(--mono)',
+        fontSize: '0.72rem',
+        letterSpacing: '0.08em',
+        textTransform: 'uppercase',
+        color: 'var(--soft)',
+      }
+    : {
+        display: 'block',
+        fontWeight: 500,
+        marginBottom: '0.4rem',
+        fontSize: '0.9rem',
+        color: 'var(--btb-dunkel)',
+      }
 
   const errorStyle: React.CSSProperties = {
-    color: 'var(--btb-rot)',
+    color: editorial ? 'var(--ink)' : 'var(--btb-rot)',
     fontSize: '0.8rem',
     marginTop: '0.25rem',
   }
 
   if (status === 'success') {
     return (
-      <div role="status" style={{
+      <div role="status" style={editorial ? {
+        padding: '1.5rem 0',
+        borderTop: '1px solid var(--rule)',
+        display: 'flex', alignItems: 'flex-start', gap: '1rem',
+        color: 'var(--ink)',
+      } : {
         padding: '2rem',
         background: 'rgba(143, 169, 66, 0.1)',
         borderRadius: 12,
         border: '1.5px solid var(--btb-oliv)',
         display: 'flex', alignItems: 'flex-start', gap: '1rem',
       }}>
-        <CheckCircle style={{ color: 'var(--btb-oliv)', flexShrink: 0 }} size={24} />
+        <CheckCircle style={{ color: editorial ? 'var(--ink)' : 'var(--btb-oliv)', flexShrink: 0 }} size={24} />
         <div>
-          <p style={{ fontWeight: 600, color: 'var(--btb-dunkel)', marginBottom: '0.25rem' }}>
-            Nachricht gesendet!
-          </p>
-          <p style={{ color: 'var(--btb-dunkel)', opacity: 0.75, fontSize: '0.9rem' }}>
+          <p style={{ fontWeight: 600, color: editorial ? 'var(--ink)' : 'var(--btb-dunkel)', marginBottom: 0 }}>
             {t('form.erfolg')}
           </p>
         </div>
@@ -192,9 +233,14 @@ export function ContactForm({ typ = 'kontakt', betreff, placeholder }: Props) {
         <input id="website" type="text" tabIndex={-1} autoComplete="off" {...register('website')} />
       </div>
 
-      <p style={{ fontSize: '0.8rem', color: 'var(--btb-dunkel)', opacity: 0.7, margin: 0 }}>
-        Mit dem Absenden werden deine Angaben zur Bearbeitung deiner Anfrage per E-Mail an uns übermittelt.
-        Mehr dazu in der <Link href="/impressum#datenschutz" style={{ color: 'var(--btb-blau)' }}>Datenschutzerklärung</Link>.
+      <p style={{ fontSize: editorial ? '0.95rem' : '0.8rem', color: editorial ? 'var(--soft)' : 'var(--btb-dunkel)', opacity: editorial ? 1 : 0.7, margin: 0, fontFamily: editorial ? 'var(--serif)' : undefined }}>
+        {t.rich('form.datenschutz', {
+          link: (chunks) => (
+            <Link href={`/${locale}/impressum#datenschutz`} style={{ color: editorial ? 'var(--ink)' : 'var(--btb-blau)' }}>
+              {chunks}
+            </Link>
+          ),
+        })}
       </p>
 
       {status === 'error' && (
@@ -211,7 +257,7 @@ export function ContactForm({ typ = 'kontakt', betreff, placeholder }: Props) {
         type="submit"
         disabled={status === 'loading'}
         aria-busy={status === 'loading'}
-        className="btn-primary"
+        className={editorial ? 'ed-btn ed-btn-solid' : 'btn-primary'}
         style={{ alignSelf: 'flex-start', opacity: status === 'loading' ? 0.7 : 1 }}
       >
         {status === 'loading' ? (

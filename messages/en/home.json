@@ -1,10 +1,10 @@
 {
   "meta": {
-    "titel": "An economy where meaning matters more than profit. Starting in Freiburg, aiming worldwide.",
-    "beschreibung": "BtMM – Back to Meaning Maximization. An economy where meaning matters more than profit. Starting in Freiburg, aiming worldwide. Start small from 3 people, no investment."
+    "titel": "An economy where meaning matters more than profit.",
+    "beschreibung": "BtMM – Back to Meaning Maximization. An economy where meaning matters more than profit. Start small from 3 people, no investment."
   },
   "hero": {
-    "slogan": "An economy where meaning matters more than profit. Starting in Freiburg, aiming worldwide.",
+    "slogan": "An economy where meaning matters more than profit.",
     "tagline": "An economy that sustains.",
     "untertitel": "Back to Meaning Maximization connects economic strength with human dignity – for a world where work and life are in balance.",
     "cta_konzept": "Explore the concept",
@@ -43,7 +43,7 @@
     "text": "BtMM cells are emerging around the world – local communities that practice economic cooperation."
   },
   "hero_poetisch": "Like a forest, where every tree is carried by the network of roots – an economic system is emerging that strengthens everyone who is part of it.",
-  "hero_subtitel2": "A universe in the making · Freiburg · Worldwide",
+  "hero_subtitel2": "A universe in the making",
   "was_ist_btb_sub": "Three pillars – one whole",
   "infinity": {
     "text": "The existing system keeps spinning in circles – faster and tighter. Back to Meaning Maximization is the moment the loop breaks open and something new emerges.",
@@ -71,10 +71,10 @@
   "start": {
     "dach": "Cooperative in the making",
     "h1": "An economy among equals",
-    "satz": "We share rent and space, groceries, cars and tools – and once the cooperative is founded, insurance too. And we run things together – clearly, fairly and with the numbers open.",
-    "lernpfad_starten": "Start the learning path",
+    "satz": "We share rent and space, groceries, cars and equipment – and once the cooperative is founded, insurance too. And we run things together, mindfully rather than mindlessly.",
+    "lernpfad_starten": "Simply explained",
     "mitmachen": "Join",
-    "fuerwen": "For everyone who wants to live better on less money and give their work meaning again: from three people, starting in Freiburg, aiming worldwide.",
+    "fuerwen": "For everyone who wants to live better on less money and give their work meaning again: from three people.",
     "ki": "Rather ask questions first? Our AI explains BtMM to you.",
     "neu_denken_titel": "Rethinking the economy",
     "neu_denken_text": "Today's economy is caught in a loop: growth for the sake of growth, profit as the measure of everything. Back to Meaning Maximization asks: what would change if we put meaning, community and sustainability at the centre?",
@@ -83,27 +83,13 @@
     "traegt_titel": "An economy that sustains",
     "traegt_text": "Back to Meaning Maximization is a vision of an economy that puts people and community at the centre.",
     "saeule_wirtschaft_titel": "An economy with meaning",
-    "saeule_wirtschaft_text": "An economy that adds up and serves the common good — not an end in itself, but a means to a good life.",
+    "saeule_wirtschaft_text": "Profitability that serves a higher purpose — not an end in itself, but a means to an end.",
     "saeule_gemeinschaft_titel": "Community",
     "saeule_gemeinschaft_text": "A network of people and businesses who run things together and learn from each other.",
     "saeule_nachhaltigkeit_titel": "Sustainability",
     "saeule_nachhaltigkeit_text": "An economy that respects resources and preserves them for future generations.",
     "netzwerk_titel": "Become part of our network",
-    "netzwerk_text": "Back to Meaning Maximization grows through people like you. As a practitioner, business owner or simply interested, you can be part of a system that combines economic strength with human dignity. Together we create an alternative — locally and globally.",
-    "fakten_label": "Key facts",
-    "fakt1": "≈ €240 more per person/month (estimate)",
-    "fakt2": "€100 share, no upfront payment",
-    "fakt3": "Cooperative forming, not yet founded",
-    "haltung": "An estimate, not a promise. BtMM is not founded yet.",
-    "haltung_link": "What is still open →",
-    "status_titel": "Where do we stand today?",
-    "status_1": "The planned BtMM cooperative is not founded yet – membership is not possible at the moment.",
-    "status_2": "The concept and calculator are ready and publicly traceable.",
-    "status_3": "We are looking for the first interested people for the starter group in Freiburg.",
-    "status_4": "No investment and no upfront payment – the €100 business share comes only after founding.",
-    "status_link_mitmachen": "Join →",
-    "status_link_offen": "Open questions →",
-    "unterzeile": "Save together and work fairly – as a cooperative from 3 people in Freiburg"
+    "netzwerk_text": "Back to Meaning Maximization grows through people like you. As a practitioner, business owner or simply interested, you can be part of a system that combines economic strength with human dignity. Together we create an alternative — locally and globally."
   },
   "dokumentenstand": {
     "titel": "Update from the current documents",
@@ -116,6 +102,6 @@
     "g1_titel": "Three pillars, one planned cooperative",
     "g1_text": "The current documents describe a sharing community, community businesses and shared ownership within one planned registered cooperative. An additional association as a sponsor is not planned.",
     "g2_titel": "Test first, then commit",
-    "g2_text": "Paid orders, reliable financing and expert advice come before any employment. A starter group is not yet a legal entity of its own. So anyone who only shops together or helps out does not have to become self-employed."
+    "g2_text": "Paid orders, reliable financing and expert advice come before any employment. A seed group is not yet a legal entity of its own. So anyone who only shops together or helps out does not have to become self-employed."
   }
 }

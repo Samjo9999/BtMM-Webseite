@@ -85,8 +85,8 @@ export default async function KoerperarbeitPage() {
             </Link>
             <Link href="/koerperarbeit/methode" style={{
               background: 'transparent',
-              border: '2px solid var(--btb-creme)',
-              color: 'var(--btb-creme)',
+              border: '2px solid var(--btmm-dunkel)',
+              color: 'var(--btmm-dunkel)',
               borderRadius: 8,
               padding: '0.75rem 1.75rem',
               fontWeight: 600,

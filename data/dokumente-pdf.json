@@ -1,8 +1,4 @@
 {
-  "00-einfach-erklaert": {
-    "version": "1.18.0",
-    "stand": "26. November 2026"
-  },
   "01-einfuehrung": {
     "version": "4.18.1",
     "stand": "9. November 2026"
@@ -28,8 +24,8 @@
     "stand": "8. November 2026"
   },
   "07-konzept": {
-    "version": "22.70.0",
-    "stand": "26. November 2026"
+    "version": "22.72.0",
+    "stand": "14. Dezember 2026"
   },
   "08-satzung": {
     "version": "9.1.5",
@@ -48,8 +44,8 @@
     "stand": "13. November 2026"
   },
   "13-ideen-horizonte": {
-    "version": "3.9.0",
-    "stand": "5. Dezember 2026"
+    "version": "3.10.0",
+    "stand": "23. Dezember 2026"
   },
   "15-geschaeftsmodell": {
     "version": "0.6.3",

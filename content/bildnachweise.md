@@ -1,6 +1,6 @@
 # Bildnachweise
 
-Stand 12.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
+Stand 23.12.2026. Ein Teil der Fotos steht unter der Unsplash-Lizenz (https://unsplash.com/license): kostenlos nutzbar, auch gewerblich, ohne Namensnennungspflicht. Wir nennen die Fotografinnen und Fotografen trotzdem. Diese Einträge sind echte Fotos (Social-Bilder, nicht auf der Website eingebunden). Die Grafik der Eingangstür, die Fotos im Kennenlern-Weg, die Kopfbilder der Seiten und die Inhaltsbilder der Körperarbeit-Seiten sind KI-Bilder. Video und Musik der Hymne wurden ebenfalls mit KI erstellt.
 
 Diese Datei wird aus `data/bildnachweise.json` erzeugt (`node scripts/bildnachweise-md.mjs`). Nicht von Hand ändern.
 
@@ -48,7 +48,7 @@ Verwendung und Bearbeitung:
 - social-tag06: Social-Bild tag06, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2024. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag08: Social-Bild tag08, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 28.09.2021. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
 - social-tag09: Social-Bild tag09, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 08.12.2020. Zuschnitt auf 16:9, auf 1280×720 verkleinert, komprimiert.
-- oekosystem-wald: Kopfbild: „Für dich“ Ruhestand (früher Startseite). Veröffentlicht auf Unsplash am 23.11.2024. Zuschnitt auf 1600×900, komprimiert.
+- oekosystem-wald: Kopfbild: Startseite (und „Für dich“: Ruhestand). Veröffentlicht auf Unsplash am 23.11.2024. Zuschnitt auf 1600×900, komprimiert.
 - social-tag01: Social-Bild tag01, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 29.03.2021. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
 - social-tag03: Social-Bild tag03, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 14.10.2025. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
 - social-tag07: Social-Bild tag07, nicht auf der Website eingebunden. Veröffentlicht auf Unsplash am 19.06.2021. Zuschnitt auf 1080×1350 (Hochformat), komprimiert.
@@ -126,6 +126,7 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/social/video/hymne4.mp4` | Video und Musik mit KI erstellt. |
 | `public/audio/hymne.mp3`<br>`public/audio/hymne.wav` | Musik mit KI erstellt. |
 | `public/video/lernpfad/1.mp4`<br>`public/video/lernpfad/1.jpg`<br>`public/video/lernpfad/2.mp4`<br>`public/video/lernpfad/2.jpg`<br>`public/video/lernpfad/3.mp4`<br>`public/video/lernpfad/3.jpg`<br>`public/video/lernpfad/4.mp4`<br>`public/video/lernpfad/4.jpg`<br>`public/video/lernpfad/5.mp4`<br>`public/video/lernpfad/5.jpg`<br>`public/video/lernpfad/6.mp4`<br>`public/video/lernpfad/6.jpg`<br>`public/video/lernpfad/7.mp4`<br>`public/video/lernpfad/7.jpg`<br>`public/video/lernpfad/8.mp4`<br>`public/video/lernpfad/8.jpg`<br>`public/video/lernpfad/9.mp4`<br>`public/video/lernpfad/9.jpg` | Avatar von Johannes-Samuel Gartzke und gesprochene Stimme mit KI erstellt. Eingeblendete Szenenfotos (Symbolbilder) von Unsplash: Barn Images, Land O'Lakes, Lucas Gallone, Annie Spratt, Douglas Fehr, Christer Lässman, Dylan Gillis, Owen Hartley, Leonie Clough, Apartment Life, Anton Savinov, Bohdan Kadun, Beth Macdonald, Zhen Yao, Priscilla Du Preez, Merih Tasli, Erwin Bosman, Evija Martina, Sixteen Miles Out. |
+| `public/video/einfach-erklaert/kapitel-01.mp4`<br>`public/video/einfach-erklaert/kapitel-01.jpg`<br>`public/video/einfach-erklaert/kapitel-02.mp4`<br>`public/video/einfach-erklaert/kapitel-02.jpg`<br>`public/video/einfach-erklaert/kapitel-03.mp4`<br>`public/video/einfach-erklaert/kapitel-03.jpg`<br>`public/video/einfach-erklaert/kapitel-04.mp4`<br>`public/video/einfach-erklaert/kapitel-04.jpg`<br>`public/video/einfach-erklaert/kapitel-05.mp4`<br>`public/video/einfach-erklaert/kapitel-05.jpg`<br>`public/video/einfach-erklaert/kapitel-06.mp4`<br>`public/video/einfach-erklaert/kapitel-06.jpg`<br>`public/video/einfach-erklaert/kapitel-07.mp4`<br>`public/video/einfach-erklaert/kapitel-07.jpg`<br>`public/video/einfach-erklaert/kapitel-08.mp4`<br>`public/video/einfach-erklaert/kapitel-08.jpg`<br>`public/video/einfach-erklaert/kapitel-09.mp4`<br>`public/video/einfach-erklaert/kapitel-09.jpg`<br>`public/video/einfach-erklaert/kapitel-10.mp4`<br>`public/video/einfach-erklaert/kapitel-10.jpg`<br>`public/video/einfach-erklaert/kapitel-11.mp4`<br>`public/video/einfach-erklaert/kapitel-11.jpg`<br>`public/video/einfach-erklaert/kapitel-12.mp4`<br>`public/video/einfach-erklaert/kapitel-12.jpg`<br>`public/video/einfach-erklaert/kapitel-13.mp4`<br>`public/video/einfach-erklaert/kapitel-13.jpg`<br>`public/video/einfach-erklaert/kapitel-14.mp4`<br>`public/video/einfach-erklaert/kapitel-14.jpg`<br>`public/video/einfach-erklaert/kapitel-15.mp4`<br>`public/video/einfach-erklaert/kapitel-15.jpg`<br>`public/video/einfach-erklaert/kapitel-16.mp4`<br>`public/video/einfach-erklaert/kapitel-16.jpg`<br>`public/video/einfach-erklaert/kapitel-17.mp4`<br>`public/video/einfach-erklaert/kapitel-17.jpg`<br>`public/video/einfach-erklaert/kapitel-18.mp4`<br>`public/video/einfach-erklaert/kapitel-18.jpg`<br>`public/video/einfach-erklaert/kapitel-19.mp4`<br>`public/video/einfach-erklaert/kapitel-19.jpg`<br>`public/video/einfach-erklaert/kapitel-20.mp4`<br>`public/video/einfach-erklaert/kapitel-20.jpg`<br>`public/video/einfach-erklaert/kapitel-21.mp4`<br>`public/video/einfach-erklaert/kapitel-21.jpg`<br>`public/video/einfach-erklaert/kapitel-22.mp4`<br>`public/video/einfach-erklaert/kapitel-22.jpg` | Gesprochene Stimme synthetisch mit KI erstellt. Folien und Animation selbst gestaltet. Eingeblendete Szenenfotos (Symbolbilder, echte Fotos, keine KI-Bilder) unter CC0 bzw. gemeinfrei über Wikimedia Commons, Quellenliste im Repo der Videoproduktion: Markus Spiske, U.S. Air Force (Staff Sgt. Sadie Colbert), Daderot, Alexis Brown, Igor Ovsyannykov, Jarosław Ceborski, Ali Inay, Nathan Dumlao, Dan Gold, Alejandro Escamilla, m0851, Julian Hanslmaier, Rob Bye, Sanah Suvarna, leonie wise, Joanna Malinowska, Tanja Heffner, Alexander Dummer, Jon Flobrant, Grant Lemons, Naomi Hébert, Jake Hawkes, Samuel Zeller, Toa Heftiba, Todd Quackenbush, Jason Blackeye, Drew Hays, Roman Kraft, Drew Coffman, Jake Gard, Austin D, Matthew Henry, Andressa Voltolini, Taylor Swayze, Ryan Riggins, Oliur Rahman, delfi de la Rua, Clem Onojeghuo, Fabian Irsara, Daniel Hjalmarsson, Huy Phan, David Cohen. Ein Bildschirmfoto der öffentlichen Login-Seite der BtMM-App ohne personenbezogene Daten. |
 
 ## Eigene Bilder und Marke
 
@@ -155,5 +156,25 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/app/entscheidungen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 | `public/images/app/wissen.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
 | `public/images/app/aufgaben.webp` | Eigener Screenshot der BtMM-App mit fiktiven Musterdaten (keine personenbezogenen Echtdaten) |
-| `public/images/arbeitskreis-neu.jpg` | Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite |
-| `public/images/arbeitskreis-neu.webp` | Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite |
+| `public/images/editorial/btmm-logo.webp` | BtMM-Logo |
+| `public/images/editorial/btmm-logo-hell.webp` | BtMM-Logo (helle Variante) |
+| `public/images/editorial/btb-logo.png` | Logo von Back to Balance, Quelle https://backtobalance.online/logo.png |
+| `public/images/editorial/unendlichkeitsschleife.webp` | BtMM-Grafik Unendlichkeitsschleife |
+| `public/images/editorial/app-aufgaben.webp` | Screenshot BtMM-App Aufgaben |
+| `public/images/editorial/app-dashboard-sidebar.webp` | Screenshot BtMM-App Dashboard |
+| `public/images/editorial/app-entscheidungen.webp` | Screenshot BtMM-App Entscheidungen |
+| `public/images/editorial/app-wissen.webp` | Screenshot BtMM-App Wissen |
+| `public/images/editorial/freiburg-schlossberg.jpg` | Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten |
+| `public/images/editorial/wald-licht.jpg` | Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf) |
+| `public/images/editorial/schwarzwald.jpg` | Stockfoto Schwarzwaldtal (freie Lizenz) |
+| `public/images/editorial/markt.jpg` | Stockfoto Marktstand (freie Lizenz) |
+| `public/images/editorial/gemeinsam-essen.jpg` | Stockfoto gemeinsames Essen (freie Lizenz) |
+| `public/images/editorial/huehner-versorgen.jpg` | Stockfoto Hof/Hühner (freie Lizenz) |
+| `public/images/editorial/runde-am-tisch.jpg` | Stockfoto Besprechung am Tisch (freie Lizenz) |
+| `public/images/editorial/unterlagen.jpg` | Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv |
+| `public/images/editorial/werkstatt.jpg` | Stockfoto Werkstatt (freie Lizenz) |
+| `public/images/space-ride-logo.svg` | Logo Space Ride im BtMM Logo Stil, aus dem Repo BtMM-Logo (27.12.2026) |
+| `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material |
+| `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026) |
+| `public/images/mittelpfad-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |
+| `public/images/mittelpfad-pfeil.webp` | Mittelpfad-Logo, eigenes Zeichen von BtMM |

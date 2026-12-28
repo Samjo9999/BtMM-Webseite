@@ -25,6 +25,8 @@ export function InteresseForm({ edgeUrl }: { edgeUrl: string }) {
   const [email, setEmail] = useState('')
   const [interessen, setInteressen] = useState<string[]>([])
   const [consentInfo, setConsentInfo] = useState(false)
+  // Pflicht-Haekchen ab 16 (Art. 8 DSGVO). Ohne Haekchen wird nichts gesendet.
+  const [mindestalter16, setMindestalter16] = useState(false)
   const [website, setWebsite] = useState('')
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
   const [fehler, setFehler] = useState<string | null>(null)
@@ -47,13 +49,14 @@ export function InteresseForm({ edgeUrl }: { edgeUrl: string }) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.trim())) return fail('fehler_email')
     if (interessen.length < 1) return fail('fehler_interessen')
     if (!consentInfo) return fail('fehler_consent')
+    if (!mindestalter16) return fail('fehler_alter')
     setStatus('loading')
     try {
       const res = await fetch(edgeUrl, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', 'x-region': EDGE_REGION },
         body: JSON.stringify(baueNutzlast({
-          name, email, interessen, consentInfo, sprache: locale, website, startedAt: startedAt.current,
+          name, email, interessen, consentInfo, mindestalter16, sprache: locale, website, startedAt: startedAt.current,
         })),
         credentials: 'omit',
         referrerPolicy: 'no-referrer',
@@ -61,7 +64,7 @@ export function InteresseForm({ edgeUrl }: { edgeUrl: string }) {
       const antwort = await res.json().catch(() => null)
       if (res.ok && antwort?.ok === true) {
         setStatus('success')
-        setName(''); setEmail(''); setInteressen([]); setConsentInfo(false)
+        setName(''); setEmail(''); setInteressen([]); setConsentInfo(false); setMindestalter16(false)
       } else {
         fail(fehlerSchluessel(res.status, antwort?.fehler))
       }
@@ -127,6 +130,10 @@ export function InteresseForm({ edgeUrl }: { edgeUrl: string }) {
         <p style={klein}>
           <Link href={`/${locale}/impressum#interessenliste`} style={{ color: 'var(--btb-blau)' }}>{t('dse_link')}</Link>
         </p>
+        <div style={{ ...zeile, marginTop: '0.6rem' }}>
+          <input id="il-mindestalter-16" type="checkbox" checked={mindestalter16} onChange={(e) => setMindestalter16(e.target.checked)} required style={{ marginTop: '0.3rem' }} />
+          <label htmlFor="il-mindestalter-16" style={{ fontSize: '0.9rem' }}>{t('alter_bestaetigen')} *</label>
+        </div>
         <p style={klein}>{t('volljaehrig')}</p>
         {locale !== 'de' && <p style={klein}>{t('uebersetzung_hinweis')}</p>}
       </div>

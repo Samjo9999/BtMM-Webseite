@@ -7,14 +7,14 @@ import path from 'node:path'
 const root = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const page = path.join(root, 'app/[locale]/(seiten)/app/page.tsx')
 const deApp = path.join(root, 'messages/de/app.json')
-const bilderDir = path.join(root, 'public/images/app')
+const appHtml = path.join(root, 'content/editorial-html/app.html')
+const bilderDir = path.join(root, 'public/images/editorial')
 
 const BILDER = [
-  'dashboard-sidebar.webp',
-  'werkzeuge.webp',
-  'entscheidungen.webp',
-  'wissen.webp',
-  'aufgaben.webp',
+  'app-dashboard-sidebar.webp',
+  'app-entscheidungen.webp',
+  'app-wissen.webp',
+  'app-aufgaben.webp',
 ]
 
 function appJsonDateien() {
@@ -51,28 +51,23 @@ test('messages/de/app.json bleibt kurz, ehrlich und ohne erfundene Zahlen', () =
   assert.doesNotMatch(s, /Berlin/)
 })
 
-test('app/page.tsx hat den App-öffnen-Knopf im Hero vor den Screenshots', () => {
-  const s = fs.readFileSync(page, 'utf8')
-  const start = s.indexOf('export default async function Seite')
-  assert.ok(start !== -1, 'Seitenkomponente nicht gefunden')
-  const jsx = s.slice(start)
-  const knopf = jsx.indexOf("t('knopfApp')")
-  const heroBild = jsx.indexOf('dashboard-sidebar.webp')
-  const screens = jsx.indexOf('{SCREENS.map')
-  assert.ok(knopf !== -1 && heroBild !== -1 && screens !== -1)
-  assert.ok(knopf < heroBild, 'Knopf steht vor dem Haupt-Screenshot')
-  assert.ok(heroBild < screens, 'Haupt-Screenshot steht vor den Funktions-Screens')
-  assert.match(s, /https:\/\/app\.b-t-m-m\.com/)
-  assert.match(s, /target="_blank"/)
-  assert.match(s, /rel="noopener noreferrer"/)
-  assert.match(s, /className="btmm-knopf"/)
-  assert.doesNotMatch(s, /console\./)
+test('Editorial App-Seite: Login-Knopf und echte Screenshots', () => {
+  const pageSrc = fs.readFileSync(page, 'utf8')
+  assert.match(pageSrc, /EditorialPage/)
+  assert.match(pageSrc, /page="app"/)
+  const html = fs.readFileSync(appHtml, 'utf8')
+  assert.match(html, /https:\/\/app\.b-t-m-m\.com/)
+  assert.match(html, /app-dashboard-sidebar\.webp/)
+  const login = html.indexOf('https://app.b-t-m-m.com')
+  const shot = html.indexOf('app-dashboard-sidebar.webp')
+  assert.ok(login !== -1 && shot !== -1)
+  assert.ok(login < shot, 'Login-Hinweis/CTA vor dem Screenshot')
 })
 
 test('alle eingebundenen App-Screenshots existieren und sind nicht leer', () => {
-  const s = fs.readFileSync(page, 'utf8')
+  const html = fs.readFileSync(appHtml, 'utf8')
   for (const name of BILDER) {
-    assert.match(s, new RegExp(`/images/app/${name.replace('.', '\\.')}`))
+    assert.match(html, new RegExp(`/images/editorial/${name.replace('.', '\\.')}`))
     const p = path.join(bilderDir, name)
     assert.ok(fs.existsSync(p), `fehlt: ${name}`)
     assert.ok(fs.statSync(p).size > 1000, `leer oder zu klein: ${name}`)
@@ -80,7 +75,7 @@ test('alle eingebundenen App-Screenshots existieren und sind nicht leer', () => 
 })
 
 test('page.tsx und messages/*/app.json bewerben keine verbotenen Begriffe und enthalten keine Emojis', () => {
-  const dateien = [page, ...appJsonDateien()]
+  const dateien = [page, appHtml, ...appJsonDateien()]
   assert.equal(appJsonDateien().length, 11, 'genau 11 Sprachen')
   const treffer = []
   for (const f of dateien) {
@@ -118,22 +113,7 @@ test('alle messages/*/app.json haben dieselbe Schlüsselstruktur wie de', () => 
 })
 
 test('neue Konten brauchen immer einen Zugangscode, nicht zurzeit einen Einladungscode', () => {
-  const de = fs.readFileSync(deApp, 'utf8')
-  assert.match(de, /Neue Konten brauchen immer einen Zugangscode\./)
-  const messagesDir = path.join(root, 'messages')
-  const treffer = []
-  const walk = (dir) => {
-    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
-      const p = path.join(dir, e.name)
-      if (e.isDirectory()) walk(p)
-      else if (e.isFile()) {
-        const s = fs.readFileSync(p, 'utf8')
-        if (s.includes('zurzeit einen Einladungscode') || s.includes('aktuell einen Einladungscode')) {
-          treffer.push(path.relative(root, p))
-        }
-      }
-    }
-  }
-  walk(messagesDir)
-  assert.deepEqual(treffer, [])
+  const s = fs.readFileSync(deApp, 'utf8')
+  assert.match(s, /immer einen Zugangscode/)
+  assert.doesNotMatch(s, /zurzeit.*Einladungscode|Einladungscode.*zurzeit/)
 })

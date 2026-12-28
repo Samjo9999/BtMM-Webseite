@@ -44,7 +44,29 @@ function bubble(role, text) {
   chat.appendChild(d)
 }
 bubble('bot', 'Mit Login: Mitmacher-Corpus. Live = extractive. Generativ-Stufen S5/S15/S50/H250 vorbereitet, Schalter aus.')
-function token() { return (tok.value || localStorage.getItem('btmm_wissen_access_token') || '').trim() }
+// Token nur im sessionStorage (endet mit dem Tab), mit Zeitstempel, höchstens 12 Stunden gültig.
+const TOKEN_KEY = 'btmm_wissen_access_token'
+const TOKEN_MAX_ALTER_MS = 12 * 60 * 60 * 1000
+function gespeichertesToken() {
+  try {
+    // Alte Ablage im localStorage aus früheren Fassungen entfernen.
+    localStorage.removeItem(TOKEN_KEY)
+    const roh = sessionStorage.getItem(TOKEN_KEY)
+    if (!roh) return ''
+    const eintrag = JSON.parse(roh)
+    if (!eintrag || typeof eintrag.token !== 'string' || typeof eintrag.zeit !== 'number' || Date.now() - eintrag.zeit > TOKEN_MAX_ALTER_MS) {
+      sessionStorage.removeItem(TOKEN_KEY)
+      return ''
+    }
+    return eintrag.token
+  } catch (e) {
+    return ''
+  }
+}
+function tokenMerken(wert) {
+  try { sessionStorage.setItem(TOKEN_KEY, JSON.stringify({ token: wert, zeit: Date.now() })) } catch (e) {}
+}
+function token() { return (tok.value || gespeichertesToken() || '').trim() }
 function unlock() {
   const ok = token().length > 20
   input.disabled = !ok
@@ -54,12 +76,14 @@ function unlock() {
     : 'Token fehlt — App-Login oder Token einfügen'
 }
 tok.addEventListener('input', () => {
-  if (tok.value.trim()) localStorage.setItem('btmm_wissen_access_token', tok.value.trim())
+  if (tok.value.trim()) tokenMerken(tok.value.trim())
+  else { try { sessionStorage.removeItem(TOKEN_KEY) } catch (e) {} }
   unlock()
 })
 gen.addEventListener('change', unlock)
-if (localStorage.getItem('btmm_wissen_access_token')) {
-  tok.value = localStorage.getItem('btmm_wissen_access_token')
+{
+  const gemerkt = gespeichertesToken()
+  if (gemerkt) tok.value = gemerkt
 }
 unlock()
 document.getElementById('form').addEventListener('submit', async (e) => {
@@ -74,7 +98,7 @@ document.getElementById('form').addEventListener('submit', async (e) => {
     const headers = {
       'content-type': 'application/json',
       authorization: 'Bearer ' + token(),
-      apikey: localStorage.getItem('btmm_wissen_anon') || 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhjbmdtc2hqdXFvdWNkbGdpa2FvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDgyMTcwMDUsImV4cCI6MjA2Mzc5MzAwNX0.4QxA7DHlBApSHi49JEGNW0voyyf4gOudOyLbq941Buo',
+      apikey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inhjbmdtc2hqdXFvdWNkbGdpa2FvIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDgyMTcwMDUsImV4cCI6MjA2Mzc5MzAwNX0.4QxA7DHlBApSHi49JEGNW0voyyf4gOudOyLbq941Buo',
     }
     const payload = { frage: q, generative: !!gen.checked }
     let res = await fetch(edge, { method: 'POST', headers, body: JSON.stringify(payload) })

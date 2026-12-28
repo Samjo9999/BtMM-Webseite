@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath } from 'url'
 
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 
@@ -20,11 +20,12 @@ function localeMiddlewareGreift(pathname) {
   return new RegExp(`^${pattern}$`).test(pathname)
 }
 
-function rewritesAus(datei) {
+function redirectsAus(datei) {
   const pfad = join(root, datei)
   if (datei.endsWith('.json')) {
     const data = JSON.parse(readFileSync(pfad, 'utf8'))
-    return data.rewrites || []
+    // vercel.json nutzt rewrites; wir prüfen destination btmm-ki
+    return [...(data.rewrites || []), ...(data.redirects || [])]
   }
   const src = readFileSync(pfad, 'utf8')
   const paare = []
@@ -34,28 +35,30 @@ function rewritesAus(datei) {
   return paare
 }
 
-test('Locale-Middleware lässt /tuer aus; Rewrite zeigt auf die statische Tür', () => {
+test('Locale-Middleware lässt /tuer-Assets aus; /tuer leitet auf BtMM-KI', () => {
   assert.match(matcherMuster(), /vorschau\|tuer|tuer\|vorschau/)
 
   for (const pfad of ['/tuer', '/tuer/', '/tuer/index.html', '/tuer/tuer.css', '/vorschau/foo', '/api/contact', '/favicon.ico']) {
     assert.equal(localeMiddlewareGreift(pfad), false, `Middleware darf ${pfad} nicht greifen`)
   }
-  for (const pfad of ['/', '/de', '/de/faq', '/en', '/de/tuer']) {
+  for (const pfad of ['/', '/de', '/de/faq', '/en', '/de/btmm-ki']) {
     assert.equal(localeMiddlewareGreift(pfad), true, `Middleware soll ${pfad} greifen`)
   }
 
-  const ziel = { source: '/tuer', destination: '/tuer/index.html' }
-  const zielSlash = { source: '/tuer/', destination: '/tuer/index.html' }
-  for (const datei of ['next.config.mjs', 'vercel.json']) {
-    const list = rewritesAus(datei)
-    assert.deepEqual(
-      list.filter((r) => r.source === '/tuer' || r.source === '/tuer/').sort((a, b) => a.source.localeCompare(b.source)),
-      [ziel, zielSlash],
-      datei,
-    )
+  const next = redirectsAus('next.config.mjs')
+  const tuerZiele = next.filter((r) => r.source === '/tuer' || r.source === '/tuer/')
+  assert.ok(tuerZiele.length >= 2)
+  for (const r of tuerZiele) {
+    assert.match(r.destination, /btmm-ki/)
   }
 
-  // Die Tür ist kein Zwangseinstieg mehr (30.11.2026), bleibt aber von der Startseite aus erreichbar.
-  const start = readFileSync(join(root, 'app/[locale]/(seiten)/page.tsx'), 'utf8')
-  assert.match(start, /\/tuer\/index\.html\?lang=\$\{locale\}/)
+  const vercel = redirectsAus('vercel.json')
+  for (const r of vercel.filter((r) => r.source === '/tuer' || r.source === '/tuer/')) {
+    assert.match(r.destination, /btmm-ki/)
+  }
+
+  // Startseite verweist auf integrierte BtMM-KI, nicht mehr auf /tuer
+  const indexHtml = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf8')
+  assert.match(indexHtml, /\/btmm-ki/)
+  assert.doesNotMatch(indexHtml, /tuer\/index\.html/)
 })

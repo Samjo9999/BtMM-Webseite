@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "titel": "Shop – BtMM",
+    "beschreibung": "Der BtMM-Shop öffnet bald: Bio-T-Shirts aus Bio-Baumwolle mit Linien- und Dotwork-Motiven, gedruckt erst bei Bestellung, dazu ein geplantes Öko-Alltagssortiment."
+  },
+  "hero": {
+    "label": "Shop · öffnet bald",
+    "h1": "Jedes Motiv",
+    "h1Em": "trägt eine Idee",
+    "lead": "Bio-T-Shirts aus 100 % Bio-Baumwolle, bedruckt mit feinen Linien- und Dotwork-Motiven, gedruckt erst bei Bestellung. Motive aus Freiburg, getragen weltweit.",
+    "cta": "Zum Shop",
+    "ctaHref": "https://shop.b-t-m-m.com",
+    "hint": "Der Shop ist noch geschlossen. Dort kannst du dich eintragen, um vom Start zu erfahren.",
+    "highlights": [
+      {
+        "wert": "Bio",
+        "titel": "100 % Bio-Baumwolle",
+        "text": "Für Erwachsene und Kinder, auch schlicht ohne Motiv."
+      },
+      {
+        "wert": "auf Abruf",
+        "titel": "Gedruckt erst bei Bestellung",
+        "text": "Nichts wird auf Vorrat produziert und am Ende weggeworfen."
+      }
+    ]
+  },
+  "reihen": {
+    "label": "Motivreihen",
+    "titel": "Sechs Reihen, eine Haltung",
+    "lead": "Die Motive greifen auf, wofür BtMM steht: Wachstum aus schwierigem Boden, Mitgefühl, Natur und Verbundenheit.",
+    "items": [
+      {
+        "titel": "Lotus",
+        "text": "Die Lotusblüte wächst aus dem Schlamm ans Licht. Fünf Motive zwischen Ornament, Mandala und Flamme."
+      },
+      {
+        "titel": "Buddha und Symbole",
+        "text": "Green Tara, Mantras und heilige Zeichen. Mitgefühl, das nicht zögert, sondern handelt."
+      },
+      {
+        "titel": "Tiere",
+        "text": "Wolf, Adler, Eule, Hirsch und mehr, als Begleiter für den Alltag."
+      },
+      {
+        "titel": "Natur",
+        "text": "Wald, Berge, Wellen und Jahresringe, für alle, die draußen zur Ruhe kommen."
+      },
+      {
+        "titel": "Balance und Gemeinschaft",
+        "text": "Atem, Yin und Yang und „We Are All One Family“: Mensch und Wolf in einem Bild."
+      },
+      {
+        "titel": "Pure",
+        "text": "Ohne Motiv oder nur mit dem Namen, für alle, die es schlicht mögen."
+      }
+    ],
+    "note": "Geplant ist außerdem ein Öko-Alltagssortiment im Direktversand, etwa Reinigungsmittel in Großgebinden, Naturkosmetik und Naturzahnbürsten."
+  }
+}

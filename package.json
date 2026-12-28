@@ -17,7 +17,8 @@
     "test:wissen": "npm test --prefix packages/wissen-mcp",
     "wissen:eval": "node packages/wissen-mcp/scripts/e3-eval.mjs",
     "test:emoji": "node scripts/test-no-emoji.mjs",
-    "test:termine": "node scripts/check-termine-aussen.mjs"
+    "test:termine": "node scripts/check-termine-aussen.mjs",
+    "test:keine-cookies": "npm run build && KEINE_COOKIES_BUILD=1 node --experimental-strip-types --test test/keine-cookies.test.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.6.0",

@@ -1,0 +1,24 @@
+/* BtMM – Design-Tokens (Papier und Tinte). Einzige Quelle der Marken-Werte.
+   Wird von app/editorial.css importiert und von der BtMM-App als Kopie übernommen
+   (Samjo9999/BtMM-App, src/styles/btmm-tokens.css, Sync: scripts/sync-btmm-tokens.mjs).
+   Nur Token-Definitionen, keine Selektoren für Bausteine. Änderungen hier immer mit der App abgleichen. */
+:root{color-scheme:light dark;
+--paper:light-dark(#f7f4ef,#1d1020);
+--paper2:light-dark(#efe9e1,#26152a);
+--ink:light-dark(#2b1630,#f1e9ee);
+--soft:light-dark(#5e4a62,#c4b2c6);
+--line:light-dark(#e4d8e3,#3d2842);
+--rule:light-dark(#2b1630,#f1e9ee);
+--plum:light-dark(#780268,#d49ad7);
+--violet:#9e57a4;
+--lilac:#ddcddf;
+--night:#2b1630;
+--serif:var(--font-garamond),Garamond,Georgia,serif;
+--mono:var(--font-mono),ui-monospace,Consolas,monospace;
+--radius:0;
+--hairline:1px;
+--shadow-menu:0 18px 40px rgba(43,22,48,.15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{--gut:16px;--gap-s:24px;--gap:32px;--gap-l:48px;--band:64px}
+@media(min-width:600px){:root{--gut:32px;--gap-s:32px;--gap:48px;--gap-l:64px;--band:96px}}
+@media(min-width:1100px){:root{--gut:48px;--gap-s:48px;--gap:64px;--gap-l:96px;--band:128px}}
