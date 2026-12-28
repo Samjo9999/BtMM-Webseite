@@ -26,10 +26,11 @@ test('Software als neu markiert, Allkreis ohne Universe-App-Wortlaut', () => {
 })
 
 test('Space-Ride-Hinweis mit Allkreis App statt Universe App', () => {
-  const hinweis = 'Hinweis: Die Leitplanken für Space Ride überschneiden sich mit den BtMM-Werten und BtMM-Richtlinien und intern mit der Allkreis App. Wo mehrere Regeln gelten, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.'
+  const hinweis = 'Die Leitplanken für Space Ride überschneiden sich mit den BtMM-Werten und BtMM-Richtlinien und intern mit der Allkreis App. Wo mehrere Regeln gelten, gilt die strengere Fassung. Staatliches Recht wird nie ersetzt.'
   const norm = (s) => s.replace(/\s+/g, ' ')
-  assert.ok(norm(spaceRide).includes(hinweis), 'space-ride/page.tsx')
-  assert.ok(norm(leitplanken).includes(hinweis.replace('Hinweis: ', '')), 'leitplanken/page.tsx')
+  // Seit dem Neubau der Seite (06c74fe) steht der Hinweis nur noch auf der Leitplanken-Seite, die Space-Ride-Seite verlinkt sie.
+  assert.match(spaceRide, /l\('\/space-ride\/leitplanken'\)/)
+  assert.ok(norm(leitplanken).includes(hinweis), 'leitplanken/page.tsx')
   assert.doesNotMatch(spaceRide, /Universe App/)
   assert.doesNotMatch(leitplanken, /Universe App/)
   assert.doesNotMatch(leitplankenData, /Universe App/)
