@@ -5,6 +5,7 @@
     "koerperarbeit": "ボディワーク",
     "angebote": "サービス",
     "mitmachen": "参加する",
+    "imKern": "要点",
     "lernpfad": "わかりやすく",
     "ueberSamjo": "Samjoについて",
     "rechner": "計算ツール",
@@ -155,6 +156,10 @@
       "kurz": "Samjoについて",
       "beschreibung": "Samjo、Back to Meaning Maximization の発起人：黒い森のふもとの Happy Farm で育った職人で、自分の診断についても率直に語ります。BtMMのアイデアが生まれた経緯。"
     },
+    "imKern": {
+      "kurz": "BtMMの要点",
+      "beschreibung": "1ページでわかるBtMM：同じ時給、三つの柱、お金の分け方、コイン、みんなで決めること、3人からの設立、まだ決まっていないこと。BtMMはまだ設立されていません。ページはドイツ語です。"
+    },
     "lernpfad": {
       "kurz": "わかりやすく",
       "beschreibung": "短い動画で見る BtMM の構想。全構想の順に二十一章、それぞれに核となる一文。章の動画は制作中です。BtMM はまだ設立されていません。"
@@ -188,6 +193,10 @@
     "wissen": {
       "titel": "ナレッジ",
       "unterzeile": "協同組合、共有、コミュニティについてのガイド。このコーナーは増えていきます。"
+    },
+    "imKern": {
+      "titel": "BtMMの要点を理解する",
+      "unterzeile": "大切なことを、シンプルに短く"
     },
     "lernpfad": {
       "titel": "わかりやすく",
