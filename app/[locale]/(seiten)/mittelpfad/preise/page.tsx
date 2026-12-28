@@ -7,7 +7,7 @@ import '../../space-ride/space-ride.css'
 import '../mittelpfad.css'
 
 export async function generateMetadata({ params }: { params: { locale: string } }): Promise<Metadata> {
-  return mittelpfadMetadata('/mittelpfad/preise', params.locale, 'Preise, offen gerechnet', 'Künftige Mitglieder von BtMM sollen bei Mittelpfad nur ihren Anteil an den Betriebskosten zahlen, alle anderen den Marktpreis. Zurzeit kostenlos.')
+  return mittelpfadMetadata('/mittelpfad/preise', params.locale, 'Preise, offen gerechnet', 'Mittelpfad für Selbstentwicklung 3,99 € im Monat, mit Begleitung durch Ärzt*innen und Therapeut*innen 7,99 €. Künftige Mitglieder von BtMM zahlen nur die Selbstkosten.')
 }
 
 export default function Page({ params: { locale } }: { params: { locale: string } }) {
@@ -24,31 +24,31 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band">
         <div className="ed-wrap sr-drei">
           <div>
+            <h2>3,99 €</h2>
+            <h3>Selbstentwicklung, im Monat</h3>
+            <p>Dein Tagebuch für dich allein, mit Skalen, Symbolen und Verläufen.</p>
+          </div>
+          <div>
+            <h2>7,99 €</h2>
+            <h3>Mit Begleitung durch Ärzt*innen und Therapeut*innen, im Monat</h3>
+            <p>Dazu kommt die Verbindung zu deinen Ärzt*innen und Therapeut*innen: Du gibst ausgewählte Einträge frei, sie sehen deinen Verlauf. Diese Schnittstelle gibt es nur hier, deshalb der höhere Preis.</p>
+          </div>
+          <div>
             <h2>0 €</h2>
-            <h3>Jetzt</h3>
-            <p>Mittelpfad ist zurzeit für alle kostenlos. Es gibt nichts zu kaufen und kein Abo, das sich von selbst verlängert.</p>
-          </div>
-          <div>
-            <h2>Selbstkosten</h2>
-            <h3>Künftige Mitglieder von BtMM, geplant</h3>
-            <p>Du zahlst nur deinen Anteil an den Betriebskosten und das, was deine KI-Nutzung kostet.</p>
-          </div>
-          <div>
-            <h2>Marktpreis</h2>
-            <h3>Alle anderen, geplant</h3>
-            <p>Wer nicht Mitglied von BtMM ist, zahlt den normalen Preis. Wie hoch er wird, steht noch nicht fest.</p>
+            <h3>Fachpersonal</h3>
+            <p>Anfangs kostenlos für Ärzt*innen, Therapeut*innen und Fachpersonal.</p>
           </div>
         </div>
         <div className="ed-wrap">
-          <p className="ed-hint" style={{ marginTop: 28 }}>Für Therapeutinnen, Therapeuten, Ärztinnen und Ärzte soll Mittelpfad kostenlos bleiben. Mitglied kannst du erst werden, wenn BtMM gegründet ist.</p>
+          <p className="ed-hint" style={{ marginTop: 28 }}>Diese Preise gelten, sobald das Abo startet. Bis dahin zahlst du nichts, und es entsteht kein Abo von selbst.</p>
         </div>
       </section>
 
-      <section className="ed-band ed-tint">
+      <section className="ed-band ed-tint" id="mitglieder">
         <div className="ed-wrap">
           <div className="sr-kopf">
-            <h2>Woraus der Mitgliederpreis besteht</h2>
-            <p>Jeder Posten soll einzeln auf der Abrechnung stehen. So siehst du, wofür du zahlst.</p>
+            <h2>Künftige Mitglieder von BtMM zahlen nur die Selbstkosten</h2>
+            <p>Das ist dein Anteil an den Betriebskosten und das, was deine KI-Nutzung kostet. Mitglied kannst du werden, sobald BtMM gegründet ist. Jeder Posten soll einzeln auf der Abrechnung stehen. So siehst du, wofür du zahlst.</p>
           </div>
           <div className="sr-tabelle" tabIndex={0} role="region" aria-label="Bestandteile des Preises">
             <table>
@@ -64,7 +64,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               </tbody>
             </table>
           </div>
-          <p className="ed-hint" style={{ marginTop: 20 }}>Feste Beträge gibt es noch nicht. Sobald sie feststehen, stehen sie hier bei jedem Posten.</p>
+          <p className="ed-hint" style={{ marginTop: 20 }}>Die Beträge der einzelnen Posten stehen noch nicht fest. Sobald sie feststehen, stehen sie hier.</p>
         </div>
       </section>
 
