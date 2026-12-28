@@ -56,7 +56,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
           <div className="ed-cols">
             <div><h3>Keine Diagnose</h3><p>Hinweise der App dienen Ihrer Prüfung. Die fachliche Beurteilung liegt bei Ihnen.</p></div>
-            <div><h3>Noch kein Medizinprodukt</h3><p>Mittelpfad ist ein Testprodukt. Eine Zulassung ist angestrebt, aber noch nicht vorhanden.</p></div>
+            <div><h3>Noch kein Medizinprodukt</h3><p>Mittelpfad ist nicht als Medizinprodukt zugelassen. Eine Zulassung ist angestrebt.</p></div>
             <div><h3>Datenschutz vor Einsatz</h3><p>Bitte klären Sie vor der Nutzung in Ihrer Praxis Einwilligung, Schweigepflicht und Datenschutz.</p></div>
           </div>
         </div>
@@ -70,7 +70,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
             <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
           </div>
-          <p className="ed-hint">Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.</p>
         </div>
       </section>
 

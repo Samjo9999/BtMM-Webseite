@@ -35,7 +35,7 @@ export const SOFTWARE: Record<string, Software> = {
   mittelpfad: {
     name: 'Mittelpfad', slug: 'mittelpfad', claim: 'Tagebuch für Stimmung, Körper und Phasen',
     lead: 'Mittelpfad ist ein persönliches Tagebuch für Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten – mit eigener Symbolbibliothek, Buchstaben und Zahlen.',
-    status: 'Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen und keine Notfallfunktion. Die ganze Symbolbibliothek steht beim Erstellen und Ändern jeder Aktivität zur Auswahl, dazu das Beispiel SamJo.',
+    status: 'Keine Diagnose, keine Therapie, kein Heilversprechen und keine Notfallfunktion. Die ganze Symbolbibliothek steht beim Erstellen und Ändern jeder Aktivität zur Auswahl, dazu das Beispiel SamJo.',
     punkte: [
       ['285 Symbole', 'Eigene weiße Linien auf Lila in 21 Kategorien, von Gefühlen und Phasen bis zu Buchstaben und Zahlen.'],
       ['Deine Struktur', 'Aktivitäten, Gruppen und Skalen frei anpassen; Skalenstufen öffnen sich per Klick auf den Skalennamen.'],

@@ -33,6 +33,6 @@ test('Kronenhorn hat Ingame-Bilder', () => {
 })
 
 test('keine Heilversprechen, POS nur intern', () => {
-  assert.ok(comp.includes('keine Heilversprechen'))
+  assert.ok(comp.includes('kein Heilversprechen'))
   assert.ok(comp.includes('Nur intern'))
 })

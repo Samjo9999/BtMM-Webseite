@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
 import { MittelpfadFilm } from '@/components/software/MittelpfadFilm'
-import { MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
+import { MITTELPFAD_HINWEIS, MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
 import '../space-ride/space-ride.css'
 import './mittelpfad.css'
 
@@ -32,10 +32,12 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div>
             <h1>Mittelpfad</h1>
             <p>Dein Tagebuch für Stimmung, Schlaf, Ziele, Körper und soziale Aktivitäten. Schnell eingetragen über Skalen und Symbole statt mit langem Schreiben.</p>
+            <p className="ms-hinweis">{MITTELPFAD_HINWEIS}{locale !== 'de' ? ' This page is currently in German.' : null}</p>
             <div className="ed-ctas">
-              <a className="ed-btn ed-btn-solid" href={app}>Mittelpfad öffnen</a>
-              <a className="ed-btn ed-btn-line" href="#so-funktioniert-es">So funktioniert es</a>
+              <a className="ed-btn ed-btn-solid" href="/downloads/Mittelpfad-1.0.103.apk" download>Mittelpfad herunterladen</a>
+              <a className="ed-btn ed-btn-line" href={app}>Im Browser öffnen</a>
             </div>
+            <p className="ms-klein">Download für Android, Version 1.0.103</p>
           </div>
         </div>
         <MittelpfadFoto />
@@ -93,18 +95,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
       <MittelpfadKrise />
 
-      <section className="ed-band" id="stand">
-        <div className="ed-wrap">
-          <div className="sr-kopf">
-            <h2>Ehrlicher Stand</h2>
-            <p>
-              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.{locale !== 'de' ? ' This page is currently in German.' : null}
-            </p>
-          </div>
-          <div className="ed-ctas">
-            <a className="ed-btn ed-btn-line" href="/downloads/Mittelpfad-1.0.103.apk" download>Mittelpfad 1.0.103 für Android herunterladen</a>
-            <a className="ed-btn ed-btn-line" href={`${haupt}/software`}>Alle Programme von BtMM</a>
-          </div>
+      <section className="ed-band" id="programme">
+        <div className="ed-wrap ed-ctas">
+          <a className="ed-btn ed-btn-line" href={`${haupt}/software`}>Alle Programme und Apps von BtMM</a>
         </div>
       </section>
     </>
