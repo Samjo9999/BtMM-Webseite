@@ -8,6 +8,8 @@ import { locales, rtlLocales, type Locale } from '@/i18n'
 import { EditorialHeader } from '@/components/editorial/EditorialHeader'
 import { HinweisLeiste } from '@/components/editorial/HinweisLeiste'
 import { EditorialFooter } from '@/components/editorial/EditorialFooter'
+import { BildAnsicht } from '@/components/BildAnsicht'
+import { BILD_URHEBER } from '@/lib/bildUrheber'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { BRAND_FULL } from '@/lib/brand'
 import { ZumInhalt } from '@/components/btmm/ZumInhalt'
@@ -88,6 +90,7 @@ export default async function LocaleLayout({
             {children}
           </main>
           <EditorialFooter />
+          <BildAnsicht urheber={BILD_URHEBER} />
         </NextIntlClientProvider>
       </body>
     </html>

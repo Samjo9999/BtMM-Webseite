@@ -90,6 +90,10 @@
     "menue_oeffnen": "Abrir menú",
     "bild_ansehen": "Ver imagen",
     "bild_vergroessern": "Ampliar imagen: {alt}",
+    "bild_foto": "Foto",
+    "bild_schliessen": "Cerrar imagen",
+    "bild_groesser": "Acercar",
+    "bild_kleiner": "Alejar",
     "weiterlesen": "Seguir leyendo",
     "nur_deutsch": "Esta página está en alemán.",
     "nur_deutsch_videos": "Esta página está en alemán. Los vídeos tienen subtítulos en inglés."

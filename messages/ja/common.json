@@ -90,6 +90,10 @@
     "menue_oeffnen": "メニューを開く",
     "bild_ansehen": "画像を見る",
     "bild_vergroessern": "画像を拡大：{alt}",
+    "bild_foto": "写真",
+    "bild_schliessen": "画像を閉じる",
+    "bild_groesser": "拡大",
+    "bild_kleiner": "縮小",
     "weiterlesen": "続きを読む",
     "nur_deutsch": "このページはドイツ語です。",
     "nur_deutsch_videos": "このページはドイツ語です。動画には英語字幕があります。"

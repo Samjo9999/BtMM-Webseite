@@ -1,7 +1,6 @@
 // Wiederverwendbare Bausteine für alle neuen BtMM-Seiten (Design wie BtMM-App).
 import Image from 'next/image'
 import { HeroImageLightbox } from '@/components/HeroImageLightbox'
-import { LogoLightbox } from '@/components/LogoLightbox'
 import Link from 'next/link'
 import type { ReactNode } from 'react'
 import { SEITEN, href, type SeitenSchluessel } from '@/lib/seiten'
