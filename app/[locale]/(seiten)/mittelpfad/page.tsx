@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 const daten = [
   ['Teilen ist freiwillig', 'Ohne deine Freigabe sieht niemand deine Einträge. Du wählst aus, was du zeigst.'],
-  ['Keine Weitergabe innerhalb von BtMM', 'Deine Gesundheitsdaten gehen nicht an Back to Balance oder andere Bereiche.'],
+  ['Forschung und Entwicklung', 'Anonymisiert und nur mit deiner Einwilligung.'],
   ['Anzeigen statt deuten', 'Mittelpfad zeigt, was du einträgst. Es bewertet nichts, stellt keine Diagnose und sagt nichts voraus.'],
 ] as const
 
