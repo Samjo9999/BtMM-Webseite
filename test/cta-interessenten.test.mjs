@@ -17,6 +17,7 @@ test('CTAs sind auf Startseite, Software und Angebote eingebunden; Space Ride ha
   assert.ok(!spaceRide.includes('InteressentenCta'), 'Space Ride ohne InteressentenCta')
   assert.ok(spaceRide.includes('Space Ride testen'), 'Space Ride mit Test-CTA')
   assert.ok(spaceRide.includes('Download Android APK (Testversion)'), 'Space Ride mit APK-Download')
+  assert.ok(!lies('app/[locale]/(seiten)/mittelpfad/page.tsx').includes('InteressentenCta'), 'Mittelpfad ist offen: keine Interessentenliste')
   assert.ok(lies('components/software/SoftwareSeite.tsx').includes('InteressentenCta'))
   assert.ok(lies('app/[locale]/(seiten)/angebote/page.tsx').includes('Back to Balance kontaktieren'))
 })
