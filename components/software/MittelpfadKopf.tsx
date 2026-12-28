@@ -52,7 +52,7 @@ export function MittelpfadKopf({ aktiv, locale, titel, text }: { aktiv: Mittelpf
       <section className="ms-hero ms-hero-klein">
         <div className="ms-hero-text">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <div className="ms-logo"><img src="/images/mittelpfad-pfeil.webp" width={253} height={598} alt="" /></div>
+          <div className="ms-logo"><img src="/images/mittelpfad-logo.svg" width={188} height={416} alt="" /></div>
           <div>
             <h1>{titel}</h1>
             <p>{text}</p>

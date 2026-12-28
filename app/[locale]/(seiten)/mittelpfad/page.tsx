@@ -27,7 +27,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ms-hero">
         <div className="ms-hero-text">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <div className="ms-logo"><img src="/images/mittelpfad-pfeil.webp" width={253} height={598} alt="" /></div>
+          <div className="ms-logo"><img src="/images/mittelpfad-logo.svg" width={188} height={416} alt="" /></div>
           <div>
             <h1>Mittelpfad</h1>
             <p>Dein Tagebuch für Stimmung, Schlaf, Ziele, Körper und soziale Aktivitäten. Schnell eingetragen über Skalen und Symbole statt mit langem Schreiben.</p>
