@@ -99,8 +99,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div className="sr-kopf">
             <h2>Ehrlicher Stand</h2>
             <p>
-              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.
-              BtMM ist noch nicht gegründet, zu kaufen gibt es nichts.{locale !== 'de' ? ' This page is currently in German.' : null}
+              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.{locale !== 'de' ? ' This page is currently in German.' : null}
             </p>
           </div>
           <div className="ed-ctas">
