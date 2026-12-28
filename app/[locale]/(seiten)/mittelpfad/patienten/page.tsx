@@ -57,7 +57,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div className="ed-cols">
             <div><h3>Medikamente</h3><p>Ändern Sie nichts aufgrund der App. Sprechen Sie immer zuerst mit Ihrer Ärztin oder Ihrem Arzt.</p></div>
             <div><h3>Kein Notfalldienst</h3><p>Niemand liest laufend mit. In einer Krise rufen Sie bitte die Nummern unten an.</p></div>
-            <div><h3>Ihre Daten</h3><p>Sie werden nicht an andere Bereiche von BtMM weitergegeben.</p></div>
+            <div><h3>Forschung und Entwicklung</h3><p>Anonymisiert und nur mit Ihrer Einwilligung.</p></div>
           </div>
         </div>
       </section>
