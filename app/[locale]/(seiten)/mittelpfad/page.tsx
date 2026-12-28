@@ -13,7 +13,7 @@ export async function generateMetadata({ params }: { params: { locale: string } 
 
 const daten = [
   ['Teilen ist freiwillig', 'Ohne deine Freigabe sieht niemand deine Einträge. Du wählst aus, was du zeigst.'],
-  ['Keine Weitergabe innerhalb von BtMM', 'Deine Gesundheitsdaten gehen nicht an Back to Balance oder andere Bereiche.'],
+  ['Forschung und Entwicklung', 'Anonymisiert und nur mit deiner Einwilligung.'],
   ['Anzeigen statt deuten', 'Mittelpfad zeigt, was du einträgst. Es bewertet nichts, stellt keine Diagnose und sagt nichts voraus.'],
 ] as const
 
@@ -98,8 +98,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div className="sr-kopf">
             <h2>Ehrlicher Stand</h2>
             <p>
-              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.
-              BtMM ist noch nicht gegründet, zu kaufen gibt es nichts.{locale !== 'de' ? ' This page is currently in German.' : null}
+              Mittelpfad ist zurzeit ein kostenloses Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen.{locale !== 'de' ? ' This page is currently in German.' : null}
             </p>
           </div>
           <div className="ed-ctas">

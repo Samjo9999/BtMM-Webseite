@@ -53,7 +53,7 @@ export const SOFTWARE: Record<string, Software> = {
     punkte: [
       ['Eigene Anmeldung', 'Gleiche Login-Maske und gleiche Prozedur wie überall, aber kein Einheitslogin: Registrierung je App einzeln.'],
       ['Android und Web', 'Zuerst Android und Browser, kein iOS.'],
-      ['Ehrlicher Stand', 'Testversion, noch nichts zu kaufen und keine Einnahmen.'],
+      ['Ehrlicher Stand', 'Testversion, der Gerätetest läuft noch.'],
     ],
     links: [
       { label: 'Taktwelle öffnen', href: 'https://btmm-pulsewave.fly.dev/', solid: true },
@@ -136,7 +136,7 @@ export function softwareMetadata(key: string, locale: string): Metadata {
   const titel = `${s.name} – ${s.claim}`
   return {
     title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` },
-    description: `${s.lead} ${s.status} Wirtschaften auf Augenhöhe, BtMM ist noch nicht gegründet.`,
+    description: `${s.lead} ${s.status} Wirtschaften auf Augenhöhe.`,
     alternates: { canonical: url },
     openGraph: { type: 'website', locale: 'de_DE', siteName: 'BtMM – Back to Meaning Maximization', title: titel, description: s.lead, url },
   }
@@ -161,7 +161,7 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
                 </a>
               ))}
             </div>
-            <p className="ed-hint">{s.status} BtMM ist noch nicht gegründet, es gibt hier nichts zu kaufen und keine Einnahmen.</p>
+            <p className="ed-hint">{s.status}</p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
           <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }}>
@@ -241,7 +241,7 @@ export function SoftwareUebersicht({ locale }: { locale: string }) {
             <span className="ed-label">Software-Standbeine</span>
             <h1>Software – <em>klar, ehrlich, ohne Werbung</em></h1>
             <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Jedes Programm hat eine eigene Seite mit verständlicher Beschreibung, ehrlichem Entwicklungsstand und Zugang zur Testversion. Für BtMM gibt es keine Werbung und keine bezahlte Platzierung.</p>
-            <p className="ed-hint">Testversionen, BtMM ist noch nicht gegründet, es gibt hier nichts zu kaufen und keine Einnahmen.</p>
+            <p className="ed-hint">Testversionen.</p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
           <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }}>

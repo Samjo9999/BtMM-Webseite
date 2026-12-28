@@ -88,8 +88,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         <p className="sr-note">
           Wirtschaften auf Augenhöhe: ein Projekt von BtMM.
           Testversion: Die Windows-Version ist noch unsigniert, Sprache ohne Cloud und die
-          Android-Bedienung sind noch im Aufbau. Zu kaufen gibt es nichts, BtMM ist noch nicht
-          gegründet.{locale !== 'de' ? ' This page is currently in German.' : null}
+          Android-Bedienung sind noch im Aufbau.{locale !== 'de' ? ' This page is currently in German.' : null}
         </p>
       </section>
 
