@@ -96,7 +96,14 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <MittelpfadKrise />
 
       <section className="ed-band" id="programme">
-        <div className="ed-wrap ed-ctas">
+        <div className="ed-wrap">
+          <div className="sr-kopf">
+            <h2>Vorteil für künftige Mitglieder</h2>
+            <p>Die Betriebskosten der App verteilen sich auf alle Nutzer. Künftige Mitglieder von BtMM zahlen nur diesen Anteil und damit nur einen Bruchteil des normalen Preises.</p>
+          </div>
+          <p className="ms-mehr"><Link href={`/${locale}/mittelpfad/preise`}>So setzt sich der Preis zusammen</Link></p>
+        </div>
+        <div className="ed-wrap ed-ctas" style={{ marginTop: 28 }}>
           <a className="ed-btn ed-btn-line" href={`${haupt}/software`}>Alle Programme und Apps von BtMM</a>
         </div>
       </section>
