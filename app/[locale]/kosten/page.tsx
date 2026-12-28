@@ -27,7 +27,7 @@ export default async function Seite({ params: { locale } }: P) {
 {/* BTMM-ADD-KOSTEN-STAND-END */}
         <Abschnitt titel="Am Anfang">
           <div className="btmm-raster">
-            <Karte titel="Kein Investment"><p>In den ersten beiden Stufen zahlst du nichts ein.</p></Karte>
+            <Karte titel="Kein Investment"><p>Vor der Gründung zahlst du nichts ein. Die geplante Satzung kennt nur eine Mitgliedschaft, keine Anwärter- oder Vollmitgliedsstufe.</p></Karte>
             <Karte titel="Nur was du nutzt"><p>Du zahlst deinen Teil vom gemeinsamen Einkauf, also das, was du selbst nutzt.</p></Karte>
           </div>
         </Abschnitt>

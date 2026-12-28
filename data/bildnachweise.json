@@ -185,6 +185,14 @@
     {
       "datei": "public/images/mittelpfad-logo.svg",
       "hinweis": "Logo Mittelpfad im BtMM Logo Stil, aus dem Repo BtMM-Logo (28.12.2026)"
+    },
+    {
+      "datei": "public/images/arbeitskreis-neu.jpg",
+      "hinweis": "Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite"
+    },
+    {
+      "datei": "public/images/arbeitskreis-neu.webp",
+      "hinweis": "Eigenes Foto: helle Gruppe am runden Holztisch (Johannes-Samuel, Freigabe 12.12.2026); Kopfbild Startseite"
     }
   ],
   "fotos": [

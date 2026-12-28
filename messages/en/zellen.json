@@ -4,7 +4,7 @@
     "description": "BtMM is planning local communities and is in founding preparation. First location: Freiburg im Breisgau."
   },
   "hero": {
-    "titel": "Cells",
+    "titel": "Local groups",
     "untertitel": "Planned local communities in founding preparation – one shared system, organized decentrally.",
     "bild_alt": "Neighbours plan together at a round wooden table"
   },
@@ -14,24 +14,24 @@
     "standort_wert": "Freiburg im Breisgau",
     "standort_label": "First location being built",
     "keim_wert": "From 3 people",
-    "keim_label": "a new seed can start in any place"
+    "keim_label": "a new starter group can begin anywhere"
   },
   "freiburg": {
     "titel": "Freiburg im Breisgau (founding location)",
     "ort": "Freiburg im Breisgau, Germany",
     "status": "In preparation",
-    "text": "We are looking for around 13 founding members. The cooperative will be founded as soon as possible once at least three members are in place (§ 4 GenG).",
+    "text": "From three people the first local group starts (legal minimum for founding a cooperative, § 4 GenG). Target size of a full group: about 13 founding members. Founding happens as soon as possible once at least three are there.",
     "fachbereiche_label": "Areas of work",
     "fachbereiche": "Open to all areas of work"
   },
   "zellenliste": {
-    "neue_zelle_titel": "A new cell in your area",
-    "neue_zelle_text": "Don't live in Freiburg? Get in touch. As soon as three people come together in one place, a seed of their own and later a cell of the same cooperative can emerge there.",
+    "neue_zelle_titel": "New local group where you live",
+    "neue_zelle_text": "Not in Freiburg? Get in touch. As soon as three people come together in one place, a starter group and later a local group of the same cooperative can form there.",
     "neue_zelle_button": "Get involved"
   },
   "info": {
-    "titel": "How do cells work?",
-    "text1": "A cell is meant to be a local community of BtMM members who work together, share resources and exchange services. Organized decentrally — but connected through shared values and systems.",
-    "text2": "Cells are open to all professions and areas of work. What matters: people working together for a fairer economy."
+    "titel": "How do local groups work?",
+    "text1": "A local group is meant to be a community of BtMM members on the ground who work together, share resources and exchange services. Organised decentrally — but linked by shared values and systems.",
+    "text2": "Local groups are open to all professions and fields. What counts: people working together toward a fairer economy."
   }
 }
