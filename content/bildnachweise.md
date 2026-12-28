@@ -177,4 +177,4 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/pergament-hintergrund.webp` | Pergament-Hintergrund, eigene per Programmcode gezeichnete Textur (23.12.2026), ohne fremdes Material |
 | `public/images/pergament-hintergrund-breit.webp` | Pergament-Hintergrund, breite Fassung, eigene per Programmcode gezeichnete Textur (23.12.2026) |
 | `public/images/mittelpfad-waldweg.webp` | Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026 |
-| `public/images/mittelpfad-pfeil.webp` | Mittelpfad-Logo, eigenes Zeichen von BtMM |
+| `public/images/mittelpfad-logo.svg` | Logo Mittelpfad im BtMM Logo Stil, aus dem Repo BtMM-Logo (28.12.2026) |
