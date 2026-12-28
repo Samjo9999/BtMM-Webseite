@@ -129,6 +129,14 @@ export const SEITEN = {
     kurz: 'Über Samjo',
     bereich: 'kern',
   },
+  imKern: {
+    pfad: '/im-kern',
+    titel: 'BtMM im Kern verstehen – das Wichtigste einfach und kurz erklärt',
+    beschreibung:
+      'BtMM auf einer Seite: gleicher Stundenlohn, drei Säulen, wie das Geld verteilt wird, Coin, Mitentscheiden, Gründung ab drei und was noch offen ist. Einfach erklärt. BtMM ist noch nicht gegründet.',
+    kurz: 'Im Kern verstehen',
+    bereich: 'kern',
+  },
   lernpfad: {
     pfad: '/einfach-erklaert',
     titel: 'Einfach erklärt – Das Konzept in kurzen Videos',
@@ -159,6 +167,7 @@ export type SeitenSchluessel = keyof typeof SEITEN
 
 /** Die acht Kernseiten in Navigationsreihenfolge */
 export const KERNSEITEN: SeitenSchluessel[] = [
+  'imKern',
   'lernpfad',
   'wasDuSparst',
   'kosten',

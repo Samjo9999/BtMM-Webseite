@@ -16,6 +16,7 @@ export function Header({ locale }: { locale: Locale }) {
   const pathname = usePathname()
 
   const navItems = [
+    { href: '/im-kern', label: t('nav.imKern') },
     { href: '/einfach-erklaert', label: t('nav.lernpfad') },
     { href: '/konzept', label: t('nav.konzept') },
     { href: '/nachhaltigkeit', label: t('nav.nachhaltigkeit') },
