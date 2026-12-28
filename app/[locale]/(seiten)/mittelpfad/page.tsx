@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
-import { InteressentenCta } from '@/components/editorial/InteressentenCta'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
 import { MittelpfadFilm } from '@/components/software/MittelpfadFilm'
 import { MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
@@ -108,8 +107,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
         </div>
       </section>
-
-      <InteressentenCta wege={['tester', 'allkreis', 'mitglied', 'spaceRide']} />
     </>
   )
 }
