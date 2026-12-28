@@ -19,7 +19,7 @@ const IDEEN = [
   'True Cost Scanner + Unverpackt',
   'POS + Buchungsassistent als Paket',
   'Guardian als Vertrauenssiegel',
-  'SoulTrack-Light für Gruppen',
+  'Mittelpfad-Light für Gruppen',
   'Silberhorn-Beta-Club',
   'True-Cost-Etikett für Partner',
   'Bocadillos-Catering, klein',
@@ -35,7 +35,7 @@ test('alle 13 Kombinationen stehen auf der Seite', () => {
 
 test('Hauptslogan und Unterzeile stehen auf der Seite', () => {
   assert.match(komponente, /Wirtschaften auf/)
-  assert.match(komponente, /Start in Freiburg, Ziel weltweit/)
+  assert.doesNotMatch(komponente, /Start in Freiburg, Ziel weltweit/)
 })
 
 test('Teststand ohne Verkauf, Buchung, Abo oder Spende', () => {

@@ -1,7 +1,7 @@
 {
   "skip": "Saltar para o conteúdo",
   "topBar": {
-    "status": "Cooperativa em formação · ainda não fundada · Começo em Freiburg, meta mundial",
+    "status": "Cooperativa em formação · ainda não fundada",
     "ariaWeitere": "Weitere Seiten",
     "software": "Novas ofertas: soluções de software — Economia em pé de igualdade"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride limites de proteção",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

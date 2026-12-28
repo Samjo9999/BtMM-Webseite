@@ -27,7 +27,7 @@ test('Alle Softwarelösungen sind von der Startseite direkt verlinkt', () => {
   for (const [name, href] of [
     ['Space Ride', '/space-ride'],
     ['Allkreis', '/allkreis'],
-    ['Mittelspur', '/mittelspur'],
+    ['Mittelpfad', '/mittelpfad'],
     ['Taktwelle', '/taktwelle'],
     ['Wahrer Preis', '/wahrer-preis'],
     ['Energiemanager', '/energiemanager'],
@@ -40,5 +40,5 @@ test('Alle Softwarelösungen sind von der Startseite direkt verlinkt', () => {
   assert.match(start, /href=\{l\('\/software'\)\}/)
   assert.match(start, /Einladungscode bleibt/)
   assert.match(start, /PC-Programm/)
-  assert.doesNotMatch(start, /BtMM Allkreis|BtMM Mittelspur|BtMM Space Ride/)
+  assert.doesNotMatch(start, /BtMM Allkreis|BtMM Mittelpfad|BtMM Space Ride/)
 })

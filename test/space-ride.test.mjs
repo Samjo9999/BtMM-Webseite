@@ -28,7 +28,7 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'Zeittausch ab 18',
     'Kein Handel mit Drogen, Alkohol oder Nikotin',
     'Feet on solid ground',
-    'BtMM-Mittelspur',
+    'BtMM-Mittelpfad',
     'OpenAI ist ausgeschlossen wegen der Kooperation mit dem Verteidigungsministerium',
     'Gremium',
     'API-Verwaltung',

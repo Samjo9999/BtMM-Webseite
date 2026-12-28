@@ -1,7 +1,7 @@
 {
   "skip": "सामग्री पर जाएँ",
   "topBar": {
-    "status": "सहकारी गठन में · अभी स्थापित नहीं · Freiburg से शुरुआत, लक्ष्य विश्व",
+    "status": "सहकारी गठन में · अभी स्थापित नहीं",
     "ariaWeitere": "More pages",
     "software": "नए ऑफ़र: सॉफ़्टवेयर समाधान — बराबरी पर अर्थव्यवस्था"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride सुरक्षा-सीमाएँ",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

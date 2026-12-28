@@ -12,7 +12,7 @@ const FELDER = [
 ] as const
 
 /** Rechnet offen vor, wie sich der geplante Monatspreis zusammensetzt. */
-export function MittelspurPreisrechner() {
+export function MittelpfadPreisrechner() {
   const [w, setW] = useState({ nutzer: 100, fix: 50, ki: 0.9 })
   const anteil = w.fix / w.nutzer
   return (

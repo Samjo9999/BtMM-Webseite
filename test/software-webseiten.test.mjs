@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync, existsSync } from 'node:fs'
 
-const slugs = ['software','allkreis','mittelspur','taktwelle','wahrer-preis','energiemanager','zehnfinger-trainer','pos','kronenhorn']
+const slugs = ['software','allkreis','mittelpfad','taktwelle','wahrer-preis','energiemanager','zehnfinger-trainer','pos','kronenhorn']
 const comp = readFileSync('components/software/SoftwareSeite.tsx', 'utf8')
 const nav = readFileSync('lib/editorial-nav.ts', 'utf8')
 

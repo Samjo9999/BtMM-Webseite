@@ -61,7 +61,7 @@ const IDEEN: Idee[] = [
   },
   {
     id: 'soultrack-light-gruppen',
-    titel: 'SoulTrack-Light für Gruppen',
+    titel: 'Mittelpfad-Light für Gruppen',
     status: 'Geplant',
     text: 'Leichte Gruppen-Ansicht für Alltag, Stimmung und gegenseitige Aufmerksamkeit, ohne Diagnose und ohne Therapie-Ersatz.',
     naechsterSchritt: 'Erst Zweckbestimmung und Datenschutz klären; im Teststand nur Interesse sammeln, keine Gesundheitsdaten.',
@@ -176,10 +176,9 @@ export function KombinationenTest() {
             <h1>
               Wirtschaften auf <em>Augenhöhe</em>
             </h1>
-            <p className="ed-lead">Start in Freiburg, Ziel weltweit.</p>
             <p className="ed-lead">
               Hier verbinden wir die BtMM-Standbeine zum Ausprobieren: Shop und Kapitelvideos,
-              Silberhorn, True Cost Scanner, Kasse, Guardian, SoulTrack, Bocadillos, Back to
+              Silberhorn, True Cost Scanner, Kasse, Guardian, Mittelpfad, Bocadillos, Back to
               Balance, Räume und Sauna.
             </p>
             <p className="ed-hint">

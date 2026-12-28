@@ -1,7 +1,7 @@
 {
   "skip": "К содержанию",
   "topBar": {
-    "status": "Кооператив в создании · ещё не основан · Старт в Freiburg, цель — весь мир",
+    "status": "Кооператив в создании · ещё не основан",
     "ariaWeitere": "Weitere Seiten",
     "software": "Новые предложения: программные решения — Экономика на равных"
   },
@@ -46,7 +46,7 @@
     "spaceRideLeitplanken": "Space Ride защитные рамки",
     "software": "Software",
     "allkreis": "Allkreis",
-    "mittelspur": "Mittelspur",
+    "mittelpfad": "Mittelpfad",
     "taktwelle": "Taktwelle",
     "wahrerPreis": "Wahrer Preis",
     "energiemanager": "Energiemanager",

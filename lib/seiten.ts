@@ -43,9 +43,9 @@ export type Seite = {
 export const SEITEN = {
   start: {
     pfad: '/',
-    titel: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.',
+    titel: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn.',
     beschreibung:
-      'BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. Klein anfangen ab 3 Leuten, kein Investment.',
+      'BtMM – Back to Meaning Maximization. Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Klein anfangen ab 3 Leuten, kein Investment.',
     kurz: 'Start',
     bereich: 'kern',
   },
@@ -217,6 +217,6 @@ export const ORGANISATION_LD = {
   logo: `${SITE_URL}/logo.png`,
   email: KONTAKT_MAIL,
   address: { '@type': 'PostalAddress', addressLocality: 'Freiburg im Breisgau', addressCountry: 'DE' },
-  description: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
+  description: 'Eine Wirtschaft, in der Sinn mehr zählt als Gewinn. BtMM ist eine geplante Genossenschaft und noch nicht gegründet.',
   // foundingDate erst nach Eintragung setzen — öffentlich kein Gründungsdatum.
 }

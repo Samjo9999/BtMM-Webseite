@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
-import { SpaceRideFilm } from '@/components/editorial/SpaceRideFilm'
+import { SternenRaum } from '@/components/editorial/SternenRaum'
 import { SpaceRideKostenrechner } from '@/components/editorial/SpaceRideKostenrechner'
 import './space-ride.css'
 
@@ -68,9 +68,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
   return (
     <>
       <section className="sr-hero">
+        <SternenRaum />
         <div className="sr-hero-text">
-          <h1 aria-label="Space Ride: Stay in the saddle. Dive the Ride."><span>Stay in the saddle.</span> <span>Dive the Ride.</span></h1>
           <div>
+            <h1 aria-label="Space Ride: Stay in the saddle. Dive the Ride."><span>Stay in the saddle.</span> <span>Dive the Ride.</span></h1>
             <p>
               <strong>Sprechen, zusehen, eingreifen.</strong>
               Sag, was du erledigen willst. Space Ride bedient dafür deinen Computer, und du
@@ -81,8 +82,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <a className="ed-btn ed-btn-line" href="#so-funktioniert-es">So funktioniert es</a>
             </div>
           </div>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img className="sr-logo" src="/images/space-ride-logo.svg" width={432} height={432} alt="Space-Ride-Logo: geschlängelter Pfad mit drei Kurven durch eine Kugel aus offenem Netz" />
         </div>
-        <SpaceRideFilm />
         <p className="sr-note">
           Wirtschaften auf Augenhöhe: ein Projekt von BtMM.
           Testversion: Die Windows-Version ist noch unsigniert, Sprache ohne Cloud und die
@@ -137,8 +139,6 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </dl>
             <a className="ed-btn" href={l('/space-ride/leitplanken')}>Alle Leitplanken lesen</a>
           </div>
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/images/space-ride-leitplanken.webp" width={1920} height={1080} loading="lazy" alt="Pferd und Reiter berühren ein leuchtendes Netz über einem dunklen Abgrund und werden davon abgelenkt." />
         </div>
       </section>
 
@@ -243,7 +243,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             </details>
             <details className="sr-mehr">
               <summary>Unsere Werte</summary>
-              <div className="ed-prose"><p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelspur, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p></div>
+              <div className="ed-prose"><p>BtMM wirbt extern, damit BtMM überhaupt bekannt wird – intern, im Katalog und bei der Platzierung, gibt es keine Werbung und keine bezahlte Platzierung. Kein hoher Aufschlag wie bei anderen bekannten Marken. Vertrauen wird verdient. Kein Handel mit Drogen, Alkohol oder Nikotin; Zeittausch ab 18 Jahren. Therapie nur durch Fachpersonen in Kooperation und Verbindung mit BtMM-Mittelpfad, ohne Heilversprechen. Weiterentwicklung entscheidet ein offenes Gremium. Leitplanke: „Feet on solid ground“.</p></div>
             </details>
           </div>
         </div>
@@ -325,7 +325,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
         </div>
         <p className="sr-note">
           Die Windows-Testversion ist noch nicht signiert, deshalb kann Windows beim Start warnen. Die Android-APK
-          ist der Launcher in Version 0.1.3, der Gerätetest läuft noch.
+          ist der Launcher in Version 0.1.4, der Gerätetest läuft noch.
         </p>
       </section>
     </>

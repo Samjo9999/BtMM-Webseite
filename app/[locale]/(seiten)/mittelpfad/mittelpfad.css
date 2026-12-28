@@ -1,5 +1,5 @@
-/* Mittelspur: gleicher Aufbau wie Space Ride, mit dem Waldweg als Bühne. */
-.ms-hero{position:relative;display:flex;align-items:flex-end;min-height:min(86vh,860px);background:#16210f url(/images/mittelspur-waldweg.webp) center 60%/cover;color:#f7f4ef}
+/* Mittelpfad: gleicher Aufbau wie Space Ride, mit dem Waldweg als Bühne. */
+.ms-hero{position:relative;display:flex;align-items:flex-end;min-height:min(86vh,860px);background:#16210f url(/images/mittelpfad-waldweg.webp) center 60%/cover;color:#f7f4ef}
 .ms-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,12,8,.1) 20%,rgba(10,12,8,.82))}
 .ms-hero-text{position:relative;width:100%;max-width:1240px;margin:0 auto;padding:clamp(48px,8vw,120px) var(--gut) clamp(32px,4vw,56px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
 .ms-logo{background:#2b1630;border-radius:20px;width:clamp(96px,11vw,150px);aspect-ratio:37/60;display:flex;align-items:center;justify-content:center}

@@ -32,9 +32,9 @@ export const SOFTWARE: Record<string, Software> = {
       { label: 'Android-Testversion', href: APK },
     ],
   },
-  mittelspur: {
-    name: 'Mittelspur', slug: 'mittelspur', claim: 'Tagebuch für Stimmung, Körper und Phasen',
-    lead: 'Mittelspur ist ein persönliches Tagebuch für Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten – mit eigener Symbolbibliothek, Buchstaben und Zahlen.',
+  mittelpfad: {
+    name: 'Mittelpfad', slug: 'mittelpfad', claim: 'Tagebuch für Stimmung, Körper und Phasen',
+    lead: 'Mittelpfad ist ein persönliches Tagebuch für Stimmung, Schlaf, Ziele, körperliches Befinden, Gefühle und soziale Aktivitäten – mit eigener Symbolbibliothek, Buchstaben und Zahlen.',
     status: 'Testprodukt. Keine Diagnose, keine Therapie, keine Heilversprechen und keine Notfallfunktion. Die ganze Symbolbibliothek steht beim Erstellen und Ändern jeder Aktivität zur Auswahl, dazu das Beispiel SamJo.',
     punkte: [
       ['285 Symbole', 'Eigene weiße Linien auf Lila in 21 Kategorien, von Gefühlen und Phasen bis zu Buchstaben und Zahlen.'],
@@ -42,7 +42,7 @@ export const SOFTWARE: Record<string, Software> = {
       ['Datenschutz', 'Gesundheitsdaten gehören dir. Sie werden nicht an Back to Balance oder andere Standbeine weitergegeben.'],
     ],
     links: [
-      { label: 'Mittelspur öffnen', href: 'https://btmm-soultrack.fly.dev/', solid: true },
+      { label: 'Mittelpfad öffnen', href: 'https://btmm-soultrack.fly.dev/', solid: true },
       { label: 'Android-Testversion', href: APK },
     ],
   },
@@ -136,7 +136,7 @@ export function softwareMetadata(key: string, locale: string): Metadata {
   const titel = `${s.name} – ${s.claim}`
   return {
     title: { absolute: `${titel} | BtMM – Back to Meaning Maximization` },
-    description: `${s.lead} ${s.status} Wirtschaften auf Augenhöhe, Start in Freiburg, Ziel weltweit. BtMM ist noch nicht gegründet.`,
+    description: `${s.lead} ${s.status} Wirtschaften auf Augenhöhe, BtMM ist noch nicht gegründet.`,
     alternates: { canonical: url },
     openGraph: { type: 'website', locale: 'de_DE', siteName: 'BtMM – Back to Meaning Maximization', title: titel, description: s.lead, url },
   }
@@ -153,7 +153,7 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
           <div>
             <span className="ed-label">Software-Standbein · {s.name}</span>
             <h1>{s.name} – <em>{s.claim}</em></h1>
-            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit. {s.lead}</p>
+            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> {s.lead}</p>
             <div className="ed-ctas" style={{ marginTop: 32 }}>
               {s.links.map((link) => (
                 <a key={link.label} className={`ed-btn ${link.solid ? 'ed-btn-solid' : 'ed-btn-line'}`} href={l(link.href)}>
@@ -166,9 +166,8 @@ export function SoftwareSeite({ softwareKey, locale }: { softwareKey: string; lo
           </div>
           <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }}>
             <div style={{ color: '#ffffff', fontSize: 15, letterSpacing: 2 }}>BtMM</div>
+            <div style={{ color: '#ffffff', opacity: 0.85, marginBottom: 10 }}>Wirtschaften auf Augenhöhe</div>
             <div style={{ color: '#ffffff', fontSize: 38, fontWeight: 700 }}>{s.name}</div>
-            <div style={{ color: '#ffffff', opacity: 0.85 }}>Wirtschaften auf Augenhöhe</div>
-            <div style={{ color: '#ffffff', opacity: 0.7, fontSize: 14 }}>Start in Freiburg, Ziel weltweit</div>
           </div>
         </div>
       </section>
@@ -241,14 +240,14 @@ export function SoftwareUebersicht({ locale }: { locale: string }) {
           <div>
             <span className="ed-label">Software-Standbeine</span>
             <h1>Software – <em>klar, ehrlich, ohne Werbung</em></h1>
-            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Start in Freiburg, Ziel weltweit. Jedes Programm hat eine eigene Seite mit verständlicher Beschreibung, ehrlichem Entwicklungsstand und Zugang zur Testversion. Für BtMM gibt es keine Werbung und keine bezahlte Platzierung.</p>
+            <p className="ed-lead"><strong>Wirtschaften auf Augenhöhe.</strong> Jedes Programm hat eine eigene Seite mit verständlicher Beschreibung, ehrlichem Entwicklungsstand und Zugang zur Testversion. Für BtMM gibt es keine Werbung und keine bezahlte Platzierung.</p>
             <p className="ed-hint">Testversionen, BtMM ist noch nicht gegründet, es gibt hier nichts zu kaufen und keine Einnahmen.</p>
             {locale !== 'de' ? <p className="ed-hint">This page is currently in German.</p> : null}
           </div>
           <div style={{ background: '#2b1630', borderRadius: 16, padding: 28, textAlign: 'center' }}>
             <div style={{ color: '#ffffff', fontSize: 15, letterSpacing: 2 }}>BtMM</div>
+            <div style={{ color: '#ffffff', opacity: 0.85, marginBottom: 10 }}>Wirtschaften auf Augenhöhe</div>
             <div style={{ color: '#ffffff', fontSize: 38, fontWeight: 700 }}>Software</div>
-            <div style={{ color: '#ffffff', opacity: 0.85 }}>Wirtschaften auf Augenhöhe</div>
           </div>
         </div>
       </section>

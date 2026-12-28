@@ -2,8 +2,8 @@
 
 import { useRef, useState } from 'react'
 
-/** Vorstellung von Samjo im Kopf der Mittelspur-Seite. Startet nur auf Klick, Untertitel sind im Bild. */
-export function MittelspurFilm() {
+/** Vorstellung von Samjo im Kopf der Mittelpfad-Seite. Startet nur auf Klick, Untertitel sind im Bild. */
+export function MittelpfadFilm() {
   const film = useRef<HTMLVideoElement>(null)
   const [gestartet, setGestartet] = useState(false)
 
@@ -17,7 +17,7 @@ export function MittelspurFilm() {
           preload="none"
           poster="/video/mittelspur-vorstellung.jpg"
           onPlay={() => setGestartet(true)}
-          aria-label="Video: Samjo stellt Mittelspur vor, 72 Sekunden, mit Untertiteln."
+          aria-label="Video: Samjo stellt Mittelpfad vor, 72 Sekunden, mit Untertiteln."
         >
           <source src="/video/mittelspur-vorstellung.mp4" type="video/mp4" />
         </video>

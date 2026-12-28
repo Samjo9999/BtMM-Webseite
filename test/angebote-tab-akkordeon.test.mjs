@@ -17,7 +17,7 @@ test('Angebote-Seite zeigt Akkordeon-Liste mit allen Softwarelösungen', () => {
   assert.match(page, /id="software"/)
   assert.match(page, /<AngeboteAccordion locale=\{locale\}>/)
   assert.doesNotMatch(page, /SoftwareStart/)
-  for (const name of ['Space Ride','Allkreis','Mittelspur','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
+  for (const name of ['Space Ride','Allkreis','Mittelpfad','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
     assert.ok(accordion.includes(`'${name}'`), name)
   }
   assert.match(accordion, /kategorie: 'Software'/)

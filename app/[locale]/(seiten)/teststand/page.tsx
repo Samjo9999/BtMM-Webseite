@@ -30,7 +30,7 @@ export default function Page({ params: { locale } }: P) {
         <span className="ed-label">BtMM · Teststand</span>
         <h1>Wirtschaften auf Augenhöhe – der Teststand</h1>
         <p className="ed-lead">
-          Start in Freiburg, Ziel weltweit. Hier testen wir, wie unsere Standbeine zusammenpassen:
+          Hier testen wir, wie unsere Standbeine zusammenpassen:
           Back to Balance mit der Unverpackt-Wochenkiste und Unverpackt mit den Bocadillos.
         </p>
         {locale !== 'de' && (
