@@ -31,12 +31,13 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <div>
             <h2>7,99 €</h2>
             <h3>Mit Begleitung durch Ärzt*innen und Therapeut*innen, im Monat</h3>
-            <p>Dazu kommt die Verbindung zu deinen Ärzt*innen und Therapeut*innen: Du gibst ausgewählte Einträge frei, sie sehen deinen Verlauf. Diese Schnittstelle gibt es nur hier, deshalb der höhere Preis.</p>
+            <p>Dazu kommt die Verbindung zu deinen Ärzt*innen und Therapeut*innen: Du gibst ausgewählte Einträge frei, sie sehen deinen Verlauf. Nur wer diese Verbindung nutzt, zahlt dafür.</p>
           </div>
           <div>
             <h2>0 €</h2>
             <h3>Fachpersonal</h3>
             <p>Anfangs kostenlos für Ärzt*innen, Therapeut*innen und Fachpersonal.</p>
+            <p>Spenden nehmen wir gerne an, einmalig oder regelmäßig, ganz nach eigenem Ermessen. Eine eigene Abrechnung dafür über Stripe bereiten wir vor. Wir sind kein gemeinnütziger Verein und können deshalb leider keine Spendenquittung ausstellen.</p>
           </div>
         </div>
         <div className="ed-wrap">
