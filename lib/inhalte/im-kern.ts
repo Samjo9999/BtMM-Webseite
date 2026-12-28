@@ -25,7 +25,7 @@ export const IM_KERN_INTRO =
   'Hier steht alles Wichtige zu BtMM auf einer Seite: oben in fünf Sätzen, darunter nach Themen. Jedes Thema beginnt mit einem Satz, der das Wichtigste sagt. Wer mehr wissen will, klappt die Fragen auf.'
 
 export const FUENF_SAETZE = [
-  'BtMM heißt Back to Meaning Maximization: eine Genossenschaft im Aufbau, eine Wirtschaft, in der Sinn mehr zählt als Gewinn. Start in Freiburg, Ziel weltweit.',
+  'BtMM heißt Back to Meaning Maximization: eine Genossenschaft im Aufbau, eine Wirtschaft, in der Sinn mehr zählt als Gewinn.',
   'Wir teilen, was einzeln teuer ist: Einkauf, Auto, Räume und Werkzeug.',
   'Wir arbeiten in eigenen Betrieben, und jede Stunde bekommt denselben Lohn.',
   'Wir besitzen gemeinsam, was nie verkauft wird: Häuser, Land und Werkstätten.',

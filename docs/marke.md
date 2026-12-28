@@ -8,7 +8,7 @@ Stand 23.12.2026, Festlegungen von Samjo. Gilt für Webseiten, Apps, Flyer und D
 - **Schrift und Raum:** EB Garamond für Überschriften und Text, Space Mono für kleine Beschriftungen, viel freier Raum.
 - **Logo:** ineinander verschlungene Ringe. Jede App hat ein eigenes Zeichen in denselben Farben.
 - **Bilder:** dezent runde Ecken (16 px). Randlose Kopfbilder bleiben randlos.
-- **Sätze:** „Wirtschaften auf Augenhöhe“, darunter „Start in Freiburg, Ziel weltweit“. Shop: „We wear what we stand for“.
+- **Sätze:** „Wirtschaften auf Augenhöhe“; die Zeile „Start in Freiburg, Ziel weltweit“ entfällt (klang überheblich, Samjo 28.12.2026). Shop: „We wear what we stand for“.
 - **Ausnahme:** Das Spiel Silberhorn behält seine Spielwelt als Hintergrund.
 
 ## BtMM Logo Stil
