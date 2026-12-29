@@ -960,10 +960,11 @@
     {
       "id": "mittelspur-vorstellung",
       "dateien": [
+        "public/video/mittelpfad-vorstellung.mp4",
         "public/video/mittelspur-vorstellung.mp4",
         "public/video/mittelspur-vorstellung.jpg"
       ],
-      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelspur-Seite",
+      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelpfad-Seite (die alte Fassung mittelspur-vorstellung.mp4 ist nicht mehr eingebunden)",
       "hinweis": "Foto: Samjo, Hintergrund mit KI ersetzt. Video und Stimme mit KI erstellt. Waldfoto: Lukasz Szmigiel / Unsplash."
     },
     {
