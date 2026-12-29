@@ -3,6 +3,9 @@ import nachweise from '@/data/bildnachweise.json'
 
 export type Urheber = { fotograf: string; plattform: string; quelle: string; lizenzName?: string; lizenzUrl?: string }
 
+/** Fotos ohne Namensnennung, in der Großansicht steht „Foto: privat“. */
+export const BILD_PRIVAT: string[] = nachweise.eigene.flatMap((e) => ('privat' in e && e.privat ? [e.datei.replace(/^public/, '')] : []))
+
 const adresse = (datei: string) => datei.replace(/^public/, '')
 
 export const BILD_URHEBER: Record<string, Urheber> = Object.fromEntries([

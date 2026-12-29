@@ -144,6 +144,11 @@
       "hinweis": "Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf)"
     },
     {
+      "datei": "public/images/editorial/hof-tal.jpg",
+      "hinweis": "Privates Foto",
+      "privat": true
+    },
+    {
       "datei": "public/images/editorial/schwarzwald.jpg",
       "hinweis": "Stockfoto Schwarzwaldtal (freie Lizenz)"
     },
@@ -960,10 +965,11 @@
     {
       "id": "mittelspur-vorstellung",
       "dateien": [
+        "public/video/mittelpfad-vorstellung.mp4",
         "public/video/mittelspur-vorstellung.mp4",
         "public/video/mittelspur-vorstellung.jpg"
       ],
-      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelspur-Seite",
+      "verwendung": "Vorstellungsvideo von Samjo im Kopf der Mittelpfad-Seite (die alte Fassung mittelspur-vorstellung.mp4 ist nicht mehr eingebunden)",
       "hinweis": "Foto: Samjo, Hintergrund mit KI ersetzt. Video und Stimme mit KI erstellt. Waldfoto: Lukasz Szmigiel / Unsplash."
     },
     {

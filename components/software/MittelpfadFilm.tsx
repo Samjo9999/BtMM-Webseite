@@ -17,9 +17,9 @@ export function MittelpfadFilm() {
           preload="none"
           poster="/video/mittelspur-vorstellung.jpg"
           onPlay={() => setGestartet(true)}
-          aria-label="Video: Samjo stellt Mittelpfad vor, 72 Sekunden, mit Untertiteln."
+          aria-label="Video: Samjo stellt Mittelpfad vor, 66 Sekunden, mit Untertiteln."
         >
-          <source src="/video/mittelspur-vorstellung.mp4" type="video/mp4" />
+          <source src="/video/mittelpfad-vorstellung.mp4" type="video/mp4" />
         </video>
         {!gestartet && (
           <button type="button" onClick={() => { setGestartet(true); film.current?.play().catch(() => undefined) }}>
