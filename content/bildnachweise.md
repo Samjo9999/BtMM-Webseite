@@ -167,6 +167,7 @@ Die Lernpfad-Videos zeigen einen mit KI erstellten Avatar mit KI-Stimme; die ein
 | `public/images/editorial/app-wissen.webp` | Screenshot BtMM-App Wissen |
 | `public/images/editorial/freiburg-schlossberg.jpg` | Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten |
 | `public/images/editorial/wald-licht.jpg` | Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf) |
+| `public/images/editorial/hof-tal.jpg` | Privates Foto |
 | `public/images/editorial/schwarzwald.jpg` | Stockfoto Schwarzwaldtal (freie Lizenz) |
 | `public/images/editorial/markt.jpg` | Stockfoto Marktstand (freie Lizenz) |
 | `public/images/editorial/gemeinsam-essen.jpg` | Stockfoto gemeinsames Essen (freie Lizenz) |

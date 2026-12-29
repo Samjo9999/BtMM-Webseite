@@ -51,7 +51,7 @@ function bildUnter(e: MouseEvent): GrossesBild | null {
   return img && vergroesserbar(img) ? { src: original(img), alt: img.alt, grund: grundVon(img) } : null
 }
 
-export function BildAnsicht({ urheber }: { urheber: Record<string, Urheber> }) {
+export function BildAnsicht({ urheber, privat }: { urheber: Record<string, Urheber>; privat: string[] }) {
   const t = useTranslations('common')
   const [bild, setBild] = useState<GrossesBild | null>(null)
   const [mass, setMass] = useState<{ b: number; h: number } | null>(null)
@@ -160,6 +160,7 @@ export function BildAnsicht({ urheber }: { urheber: Record<string, Urheber> }) {
                   onClick={() => setZoom((z) => (z > 1 ? 1 : 2))}
                 />
               </div>
+              {privat.includes(bild.src) && <p className="bild-foto">{t('ui.bild_foto')}: {t('ui.bild_privat')}</p>}
               {foto && (
                 <p className="bild-foto">
                   {t('ui.bild_foto')}: <a href={foto.quelle} target="_blank" rel="noopener noreferrer">{foto.fotograf} / {foto.plattform}</a>

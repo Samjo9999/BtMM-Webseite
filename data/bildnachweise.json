@@ -144,6 +144,11 @@
       "hinweis": "Stockfoto Waldlicht (freie Lizenz, Unsplash/Pexels laut Editorial-Entwurf)"
     },
     {
+      "datei": "public/images/editorial/hof-tal.jpg",
+      "hinweis": "Privates Foto",
+      "privat": true
+    },
+    {
       "datei": "public/images/editorial/schwarzwald.jpg",
       "hinweis": "Stockfoto Schwarzwaldtal (freie Lizenz)"
     },

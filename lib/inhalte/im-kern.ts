@@ -52,7 +52,7 @@ export const IM_KERN_THEMEN: KernThema[] = [
       {
         frage: 'Woher kommt das Wort Sinnmaximierung?',
         antwort:
-          'Von Samuel Waldeck, Mitgründer von Shiftphone. In einem Wort heißt es für ihn: Wertschätzung, auf allen Ebenen, für Mensch, Natur und Arbeit. Ein Gegenentwurf zur reinen Gewinnmaximierung.',
+          'Wir kennen es von Samuel Waldeck, einem der Gründer von Shiftphone. In einem Wort heißt es für ihn: Wertschätzung, auf allen Ebenen, für Mensch, Natur und Arbeit. Ein Gegenentwurf zur reinen Gewinnmaximierung.',
       },
       {
         frage: 'Baut BtMM alles selbst?',

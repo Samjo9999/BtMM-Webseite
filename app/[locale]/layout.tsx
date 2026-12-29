@@ -9,7 +9,7 @@ import { EditorialHeader } from '@/components/editorial/EditorialHeader'
 import { HinweisLeiste } from '@/components/editorial/HinweisLeiste'
 import { EditorialFooter } from '@/components/editorial/EditorialFooter'
 import { BildAnsicht } from '@/components/BildAnsicht'
-import { BILD_URHEBER } from '@/lib/bildUrheber'
+import { BILD_PRIVAT, BILD_URHEBER } from '@/lib/bildUrheber'
 import { ScrollToTop } from '@/components/ScrollToTop'
 import { BRAND_FULL } from '@/lib/brand'
 import { ZumInhalt } from '@/components/btmm/ZumInhalt'
@@ -90,7 +90,7 @@ export default async function LocaleLayout({
             {children}
           </main>
           <EditorialFooter />
-          <BildAnsicht urheber={BILD_URHEBER} />
+          <BildAnsicht urheber={BILD_URHEBER} privat={BILD_PRIVAT} />
         </NextIntlClientProvider>
       </body>
     </html>

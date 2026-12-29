@@ -91,6 +91,7 @@
     "bild_ansehen": "View image",
     "bild_vergroessern": "Enlarge image: {alt}",
     "bild_foto": "Photo",
+    "bild_privat": "private",
     "bild_schliessen": "Close image",
     "bild_groesser": "Zoom in",
     "bild_kleiner": "Zoom out",
