@@ -1,19 +1,19 @@
 {
   "01-einfuehrung": {
-    "version": "4.18.1",
-    "stand": "9. November 2026"
+    "version": "4.18.2",
+    "stand": "29. Dezember 2026"
   },
   "02-aufruf-beteiligung": {
-    "version": "2.11.0",
-    "stand": "17. November 2026"
+    "version": "2.11.1",
+    "stand": "29. Dezember 2026"
   },
   "03-einladung-gruendung": {
     "version": "2.19.0",
     "stand": "27. November 2026"
   },
   "04-wirtschaften-anleitung": {
-    "version": "3.20.1",
-    "stand": "27. November 2026"
+    "version": "3.20.2",
+    "stand": "29. Dezember 2026"
   },
   "05-gemeinschaftskultur": {
     "version": "1.7.2",
@@ -24,8 +24,8 @@
     "stand": "8. November 2026"
   },
   "07-konzept": {
-    "version": "22.72.0",
-    "stand": "14. Dezember 2026"
+    "version": "22.72.1",
+    "stand": "29. Dezember 2026"
   },
   "08-satzung": {
     "version": "9.1.5",

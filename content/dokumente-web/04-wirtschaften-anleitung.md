@@ -1,6 +1,6 @@
 # Wirtschaften im System
 
-**Dokument 04 · Version 3.20.1 · Stand 27. November 2026**
+**Dokument 04 · Version 3.20.2 · Stand 29. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -422,7 +422,7 @@ Nicht jedes Unternehmen kann von heute auf morgen eine Genossenschaft werden. Da
 
 # 18. Sinnmaximierung — das Universum als Knotenpunkt
 
-Der Begriff Sinnmaximierung, der im Namen dieses Universums steckt, stammt nicht von hier. Er stammt von Samuel Waldeck, Mitgründer von Shiftphone aus Falkenberg in Nordhessen — einem Unternehmen das seit 2014 modulare, reparierbare Smartphones, Tablets, Bildschirme und Kopfhörer entwickelt.
+Den Begriff „Sinnmaximierung“, der im Namen dieses Universums steckt, kennt Samjo von Samuel Waldeck, einem der Gründer von Shiftphone aus Falkenberg in Nordhessen — einem Unternehmen das seit 2014 modulare, reparierbare Smartphones, Tablets, Bildschirme und Kopfhörer entwickelt. Aus dem Begriff hat Samjo ein eigenes Wirtschaftsmodell entwickelt.
 
 > *„Das komplette Gegenteil ist für uns: Sinnmaximierung. Und wenn man das in einem Wort zusammenfassen müsste, dann wäre es dieses: Wertschätzung. Auf allen Ebenen, so gut wir es können." — Samuel Waldeck, TEDx-Vortrag „Shift Happens" · youtu.be/5TFBVcxsYkU*
 
