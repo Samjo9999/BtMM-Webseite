@@ -132,7 +132,12 @@
     },
     {
       "datei": "public/images/editorial/freiburg-schlossberg.jpg",
-      "hinweis": "Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten"
+      "hinweis": "Foto: Ozkantarik, Wikimedia Commons, CC BY-SA 4.0, zugeschnitten",
+      "fotograf": "Ozkantarik",
+      "plattform": "Wikimedia Commons",
+      "quelle": "https://commons.wikimedia.org/wiki/File:Schlossberg_Freiburg.jpg",
+      "lizenzName": "CC BY-SA 4.0",
+      "lizenzUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.de"
     },
     {
       "datei": "public/images/editorial/wald-licht.jpg",
@@ -160,7 +165,10 @@
     },
     {
       "datei": "public/images/editorial/unterlagen.jpg",
-      "hinweis": "Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv"
+      "hinweis": "Foto: Gabrielle Henderson / Unsplash (HJckKnwCXxQ), Unsplash-Lizenz, zugeschnitten auf 1600×900; ersetzt vorheriges KI-/CGI-ähnliches Motiv",
+      "fotograf": "Gabrielle Henderson",
+      "plattform": "Unsplash",
+      "quelle": "https://unsplash.com/photos/HJckKnwCXxQ"
     },
     {
       "datei": "public/images/editorial/werkstatt.jpg",
@@ -180,7 +188,10 @@
     },
     {
       "datei": "public/images/mittelpfad-waldweg.webp",
-      "hinweis": "Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026"
+      "hinweis": "Foto: Lukasz Szmigiel / Unsplash (jFCViYFYcus), Unsplash-Lizenz, geprüft am 23.12.2026",
+      "fotograf": "Lukasz Szmigiel",
+      "plattform": "Unsplash",
+      "quelle": "https://unsplash.com/de/fotos/waldbaume-jFCViYFYcus"
     },
     {
       "datei": "public/images/mittelpfad-logo.svg",

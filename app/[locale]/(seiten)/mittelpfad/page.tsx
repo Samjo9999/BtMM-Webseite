@@ -3,7 +3,7 @@ import Link from 'next/link'
 import { setRequestLocale } from 'next-intl/server'
 import { SOFTWARE, softwareMetadata } from '@/components/software/SoftwareSeite'
 import { MittelpfadFilm } from '@/components/software/MittelpfadFilm'
-import { MITTELPFAD_HINWEIS, MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
+import { MITTELPFAD_BILD, MITTELPFAD_HINWEIS, MittelpfadFoto, MittelpfadKrise, MittelpfadTabs } from '@/components/software/MittelpfadKopf'
 import '../space-ride/space-ride.css'
 import './mittelpfad.css'
 
@@ -24,7 +24,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
 
   return (
     <>
-      <section className="ms-hero ms-hero-film">
+      <section className="ms-hero ms-hero-film" data-bild={MITTELPFAD_BILD}>
         <div className="ms-hero-text">
           <MittelpfadFilm />
           {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -44,6 +44,16 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       </section>
 
       <MittelpfadTabs aktiv="/mittelpfad" locale={locale} />
+
+      <section className="ed-band ed-tint" aria-label="Hinweis zum Verkauf">
+        <div className="ed-wrap">
+          <h2>Der Verkauf startet in Kürze</h2>
+          <p>Der Verkauf wird in wenigen Tagen freigeschaltet. Wir sind dabei, es zu organisieren. Tut uns leid. Bleib dran oder trag dich ein, wir informieren dich, sobald es live geht.</p>
+          <div className="ed-ctas">
+            <a className="ed-btn ed-btn-solid" href="mailto:office@b-t-m-m.com?subject=Mittelpfad%3A%20Bitte%20informiert%20mich%20zum%20Verkaufsstart&body=Hallo%2C%0A%0Abitte%20tragt%20mich%20ein%20und%20informiert%20mich%2C%20sobald%20der%20Verkauf%20von%20Mittelpfad%20freigeschaltet%20ist.%0A%0AName%3A%0A">Eintragen und informiert werden</a>
+          </div>
+        </div>
+      </section>
 
       <section className="ed-band" id="so-funktioniert-es">
         <div className="ed-wrap">
