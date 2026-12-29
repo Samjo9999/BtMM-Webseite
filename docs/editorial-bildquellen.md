@@ -20,6 +20,7 @@ Lizenzhinweise:
 | `huehner-versorgen.jpg` | Echtes Foto | [Centre for Ageing Better](https://unsplash.com/photos/a-woman-holding-a-baby-next-to-chickens-hj01IkZkPRA) (`hj01IkZkPRA`) | Unsplash (public domain mark auf Unsplash) | Exact Match |
 | `markt.jpg` | Echtes Foto | [Anastasiya Badun](https://unsplash.com/photos/a-bunch-of-crates-filled-with-different-types-of-vegetables-OsGxfNOdMUU) (`OsGxfNOdMUU`) | Unsplash | Exact Match (sizilianischer Markt) |
 | `wald-licht.jpg` | Echtes Foto | [Dylan Crawford](https://unsplash.com/photos/sunlight-streams-through-the-forest-trees-on-a-path-yBv5ZY46od0) (`yBv5ZY46od0`) | Unsplash | Exact Match; starke Nachbearbeitung (Orton/Glow), aber Foto |
+| `hof-tal.jpg` | Echtes Foto | Privat, von Samjo bereitgestellt | Privates Foto | Kopfbild von „Über Samjo“ |
 | `schwarzwald.jpg` | Echtes Foto | [Rach Sam](https://unsplash.com/photos/green-trees-on-green-grass-field-under-white-clouds-and-blue-sky-during-daytime-oQ5O2ExIlbw) (`oQ5O2ExIlbw`) | Unsplash | Nikon D3500; Black Forest, Germany |
 | `werkstatt.jpg` | Echtes Foto | [Minh Đức](https://unsplash.com/photos/carpenter-working-on-wood-in-workshop-VMMoVcgTnbA) (`VMMoVcgTnbA`, @meanduck) | Unsplash | Sony NEX-7 |
 | `unendlichkeitsschleife.webp` | Grafik (OK) | BtMM | BtMM | Digitale Grafik / Emblem, kein Foto |
