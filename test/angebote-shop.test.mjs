@@ -61,7 +61,7 @@ test('messages/de/angebote.json beschreibt den Shop ehrlich und vollständig', (
   const de = JSON.parse(fs.readFileSync(deAngebote, 'utf8'))
   assert.equal(de.shop.titel, 'BtMM-Shop')
   assert.equal(de.shop.status, 'Im Aufbau')
-  assert.match(de.shop.beschreibung, /aufgebaut/)
+  assert.match(de.shop.beschreibung, /in Vorbereitung/)
   assert.match(de.shop.beschreibung, /kein öffentlicher Verkauf|nicht statt/i)
   assert.match(de.shop.sortimentToggle, /Sortiment/)
   assert.match(de.shop.startTitel, /Bio-T-Shirts/)

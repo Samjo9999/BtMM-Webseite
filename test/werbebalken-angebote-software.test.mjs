@@ -17,16 +17,15 @@ test('Kein Werbebalken und kein Status-Text im Header (Samjo, 21.12.2026)', () =
   assert.match(header, /ed-brandline">BtMM – Wirtschaften auf Augenhöhe/)
 })
 
-test('Angebote haben Software-Button und alle Softwarelösungen', () => {
+// Die Software-Knöpfe im Kopf der Seite sind seit 22.12.2026 bewusst entfernt (b8bbe33), die Software steht in der Liste.
+test('Angebote zeigen alle Softwarelösungen in der Liste, ohne Software-Knöpfe im Kopf', () => {
   assert.match(angebote, /AngeboteAccordion locale=\{locale\}/)
   assert.match(accordion, /softwareAngebote/)
-  assert.match(angebote, /angebote#software/)
-  assert.match(angebote, /\/software/)
-  assert.match(angebote, /Softwarelösungen ansehen/)
+  assert.match(angebote, /<section id="software"/)
+  assert.doesNotMatch(angebote, /Softwarelösungen ansehen/)
   for (const name of ['Space Ride','Allkreis','Mittelpfad','Taktwelle','Wahrer Preis','Energiemanager','Zehnfinger-Trainer','POS','Kronenhorn']) {
     assert.ok(accordion.includes(name), name)
   }
-  assert.match(angebote, /Wirtschaften auf Augenhöhe/)
   assert.doesNotMatch(accordion, /Universe App/)
   assert.match(nav, /EDITORIAL_TOP_NAV = \[\s*\{ href: '\/angebote', key: 'angebote' \}/)
 })
