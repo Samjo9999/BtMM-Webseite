@@ -41,7 +41,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           </div>
         </div>
         <div className="ed-wrap">
-          <p className="ed-hint" style={{ marginTop: 28 }}>Der Verkauf wird in wenigen Tagen freigeschaltet, wir sind dabei, es zu organisieren. Die Preise gelten ab dann. Ein Abo beginnt nur, wenn du es selbst abschließt, und ist monatlich kündbar.</p>
+          <p className="ed-hint" style={{ marginTop: 28 }}>Der Verkauf wird in wenigen Tagen freigeschaltet, wir sind dabei, es zu organisieren. Die Preise gelten ab dann. Ein Abo beginnt nur, wenn du es selbst abschließt, und ist monatlich kündbar. Gutschein- und Rabattcodes gibst du bei der Zahlung ein.</p>
         </div>
       </section>
 
