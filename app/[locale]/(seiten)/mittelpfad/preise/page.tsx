@@ -24,9 +24,9 @@ export default function Page({ params: { locale } }: { params: { locale: string 
       <section className="ed-band">
         <div className="ed-wrap sr-drei">
           <div>
-            <h2>0 €</h2>
-            <h3>Jetzt, in der Testphase</h3>
-            <p>Mittelpfad ist zurzeit für alle kostenlos. Es gibt nichts zu kaufen und kein Abo, das sich von selbst verlängert.</p>
+            <h2>Bald</h2>
+            <h3>Verkauf in Vorbereitung</h3>
+            <p>Der Verkauf wird in wenigen Tagen freigeschaltet. Wir sind dabei, es zu organisieren. Ein Abo beginnt nur, wenn du es selbst abschließt, und ist monatlich kündbar.</p>
           </div>
           <div>
             <h2>0 €</h2>
@@ -94,7 +94,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <p>Bevor Mittelpfad etwas kostet, erfährst du es und entscheidest neu.</p>
           </div>
           <div className="ed-cols">
-            <div><h3>Kein stiller Übergang</h3><p>Aus dem kostenlosen Test wird nicht von selbst ein bezahltes Abo.</p></div>
+            <div><h3>Kein stiller Übergang</h3><p>Ein Abo beginnt nur, wenn du es selbst abschließt. Nichts verlängert sich im Stillen.</p></div>
             <div><h3>Keine Daten als Bezahlung</h3><p>Deine Gesundheitsdaten werden nicht verkauft und nicht für Werbung genutzt.</p></div>
             <div><h3>Grenze für KI-Kosten</h3><p>Geplant ist ein Limit, das du selbst festlegst, damit keine Überraschung entsteht.</p></div>
           </div>
@@ -106,7 +106,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <h2>Fragen zum Preis?</h2>
           <p>Schreib uns, was du fair findest.</p>
           <div className="ed-ctas">
-            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad kostenlos testen</a>
+            <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Zur Mittelpfad-App</a>
             <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad%20Preise">Frage stellen</a>
           </div>
           <p className="ed-hint">Geplanter Stand vom 23. Dezember 2026, kein Angebot.</p>
