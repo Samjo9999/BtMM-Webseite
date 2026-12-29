@@ -1,6 +1,6 @@
 # Vollkonzept
 
-**Dokument 07 · Version 22.72.0 · Stand 14. Dezember 2026**
+**Dokument 07 · Version 22.72.1 · Stand 29. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -35,7 +35,7 @@ Dieses Vollkonzept beschreibt das ganze Modell: wie eine Gemeinschaft Kosten tei
 
 Die Idee kommt nicht vom Schreibtisch, sondern aus gelebter Erfahrung mit Selbstversorgung, Handwerk, Körperarbeit und Gemeinschaft. Diese Erfahrung ist die Inspiration des Universums, nicht seine Struktur: Sie stellt keine Ressourcen bereit. Das Back to Meaning Maximization Universum baut auf eigenen Füßen — mit einem Modell, das sich selbst tragen muss.
 
-Der Name hat eine doppelte Geschichte. Aus einer Ausbildung in systemischer Körperarbeit entstand ein erstes Angebot — und mit ihm der Name Back to Balance: zurück ins Gleichgewicht. Diese Körperarbeit nimmt den Menschen als Ganzes wahr. Der Körper ist ein System — alles steht in Beziehung, alles beeinflusst sich gegenseitig. Irgendwann wurde klar, dass dieser Name mehr beschreibt als eine Methode. Er beschreibt eine Haltung. Eine Vision. Ein Universum. Für dieses Universum fand sich später ein zweites Wort, das es noch genauer trifft: Sinnmaximierung, ein Begriff von Samuel Waldeck, Mitgründer von Shiftphone (Kapitel 16). So wurde aus dem Namen Back to Balance der Name Back to Meaning Maximization, kurz BtMM: der Weg zurück zu dem, was Sinn stiftet.
+Der Name hat eine doppelte Geschichte. Aus einer Ausbildung in systemischer Körperarbeit entstand ein erstes Angebot — und mit ihm der Name Back to Balance: zurück ins Gleichgewicht. Diese Körperarbeit nimmt den Menschen als Ganzes wahr. Der Körper ist ein System — alles steht in Beziehung, alles beeinflusst sich gegenseitig. Irgendwann wurde klar, dass dieser Name mehr beschreibt als eine Methode. Er beschreibt eine Haltung. Eine Vision. Ein Universum. Für dieses Universum fand sich später ein zweites Wort, das es noch genauer trifft: Sinnmaximierung. Den Begriff kennt Samjo von Samuel Waldeck, einem der Gründer von Shiftphone (Kapitel 16). So wurde aus dem Namen Back to Balance der Name Back to Meaning Maximization, kurz BtMM: der Weg zurück zu dem, was Sinn stiftet.
 
 ## Wohin es führt — ein neuer Lebensstandard
 
@@ -1719,7 +1719,7 @@ Das Magazin atmo 10/2026 und die dort genannten Quellen (einer Auswertung) zeige
 
 # 16. Sinnmaximierung — das Universum als Knotenpunkt
 
-Der Begriff Sinnmaximierung, der im Namen dieses Universums steckt, stammt nicht von hier. Er stammt von Samuel Waldeck, Mitgründer von Shiftphone aus Falkenberg in Nordhessen — einem Unternehmen das seit 2014 modulare, reparierbare Smartphones, Tablets, Bildschirme und Kopfhörer entwickelt und produziert.
+Den Begriff „Sinnmaximierung“, der im Namen dieses Universums steckt, kennt Samjo von Samuel Waldeck, einem der Gründer von Shiftphone aus Falkenberg in Nordhessen — einem Unternehmen das seit 2014 modulare, reparierbare Smartphones, Tablets, Bildschirme und Kopfhörer entwickelt und produziert. Aus dem Begriff hat Samjo ein eigenes Wirtschaftsmodell entwickelt.
 
 In seinem TEDx-Vortrag „Shift Happens — or About Letting Go and Coming Home" erzählt Waldeck die Geschichte von Hans im Glück. Der junge Mann der sieben Jahre dient, seinen Lohn bekommt, und ihn auf dem Heimweg gegen immer weniger tauscht, bis er am Ende mit leeren Händen nach Hause kommt. Als Kind denkt man: Was für ein Idiot. Waldeck liest es noch einmal als Erwachsener — und es trifft ihn wie der Blitz. Wir alle kommen mit leeren Händen nach Hause. Das ist nicht Versagen. Das ist die Wahrheit.
 

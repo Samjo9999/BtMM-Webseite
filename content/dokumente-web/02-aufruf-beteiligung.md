@@ -1,6 +1,6 @@
 # Aufruf zur Beteiligung
 
-**Dokument 02 · Version 2.11.0 · Stand 17. November 2026**
+**Dokument 02 · Version 2.11.1 · Stand 29. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -99,7 +99,7 @@ Die Idee kommt aus gelebter Erfahrung mit Selbstversorgung, Handwerk, Körperarb
 
 Kein Lebewesen soll bewusst geschädigt werden, kein Gewinn auf Kosten anderer.
 
-Was ich daraus gelernt habe: Es geht. Man braucht kein Kapital, keine Kontakte, keine perfekten Bedingungen. Man braucht Menschen, die es wirklich wollen.
+Was ich daraus gelernt habe: Es geht. Man braucht kein Kapital und keine perfekten Bedingungen. Man braucht Kontakte und Menschen, die es wirklich wollen.
 
 > *Die Saat liegt im Kern verschlossen. Was sie braucht, ist Erde und Wasser.*
 

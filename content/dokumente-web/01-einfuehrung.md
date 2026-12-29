@@ -1,6 +1,6 @@
 # Einführung
 
-**Dokument 01 · Version 4.18.1 · Stand 9. November 2026**
+**Dokument 01 · Version 4.18.2 · Stand 29. Dezember 2026**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -119,7 +119,7 @@ Diese Einführung zeigt nur den Kern. Das Vollkonzept geht in 22 Kapiteln weiter
 | 11 Wohnraumvergabe | Wohnraum ist keine Ware: Vergabe nach Dringlichkeit, die Miete deckt nur die Kosten. |
 | 12–13 Kompetenz, Innen und außen | Intern gilt: Wer es kann, darf es tun — mit offenen Grenzen (Heilkunde, Elektroinstallation) und dem Weg zur staatlichen Anerkennung. Nach außen gelten alle gesetzlichen Anforderungen. |
 | 14–15 Megafirma, Partner-Netz | Was Zusammenschluss im großen Stil spart — mit belegten Beispielen aus aller Welt —, wie aus vielen Teams große Unternehmen ohne Chefs werden, das Partner-Netz mit der BtMM-Partnerlizenz und der Weg in Stufen für Unternehmen und Selbstständige bis zur gleichen Stunde. |
-| 16 Sinnmaximierung | Woher der Name kommt: der Begriff von Samuel Waldeck und was er für Landwirtschaft, Handwerk und Heilung bedeutet. |
+| 16 Sinnmaximierung | Woher der Name kommt: von wem Samjo den Begriff kennt und was er für Landwirtschaft, Handwerk und Heilung bedeutet. |
 | 17 Gleichwürdigkeit und Konsequenz | Jede Stimme zählt gleich; Transparenz in der Zelle; ein buddhistisch inspiriertes Stufensystem für Konflikte und Konsequenzen. |
 | 18 Geist und Heilung | Heilung als Kern: Osteopathie, Heilpraktiker, Naturheilkunde — und wo nötig moderne Diagnostik. |
 | 19–20 App und International | Das digitale Rückgrat mit der Nutzen-Bilanz, Lebensorte vom Haus bis zur Stadt, der Länderverbund und der Horizont einer Wirtschaft, die Länder verbindet. |
