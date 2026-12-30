@@ -1,5 +1,6 @@
 'use client'
 
+import { MAIL } from '@/lib/mail'
 import { useEffect, useState } from 'react'
 import { useTranslations } from 'next-intl'
 
@@ -45,7 +46,7 @@ export function UrheberHinweis({ mitTeilen = false }: { mitTeilen?: boolean }) {
       <p>{t('urheber.zustimmung')}</p>
       <p>
         {t('urheber.anfragen')}{' '}
-        <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a>
+        <a href={`mailto:${MAIL.kontakt}`}>{MAIL.kontakt}</a>
       </p>
       {mitTeilen ? <LinkTeilen /> : null}
     </div>

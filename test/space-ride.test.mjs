@@ -40,7 +40,7 @@ test('Space-Ride-Seite: Slogan, Use Cases, FAQ, API-Verwaltung, Support', () => 
     'Support',
     'Telefonagent',
     'use-cases-pdf',
-    'office@b-t-m-m.com',
+    'MAIL.support',
     'Vertrauen wird verdient',
     'gibt es keine Werbung und keine bezahlte Platzierung',
     'Cloud ist nur Durchlauf, kein Speicher',

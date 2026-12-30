@@ -75,7 +75,7 @@
     "kontakt": "Contact and more"
   },
   "contact": {
-    "email": "office@b-t-m-m.com",
+    "email": "kontakt@b-t-m-m.com",
     "mailOr": "Or write directly to",
     "fragenAnKi": "Ask the BtMM AI",
     "lernpfadVideos": "The concept in short videos",
@@ -124,7 +124,7 @@
     "du": "You",
     "bot": "BtMM AI",
     "hinweis": "Not advice. Answers may contain errors. If something is unclear, the AI points to documents and pages. Limited per visitor.",
-    "statusAus": "The BtMM AI is not available here right now. Please check the documents or write to office@b-t-m-m.com.",
+    "statusAus": "The BtMM AI is not available here right now. Please check the documents or write to kontakt@b-t-m-m.com.",
     "statusLimit": "You have asked enough questions for now. Please come back later or continue in the documents.",
     "statusDeckel": "Today’s BtMM AI quota is used up. Please try again tomorrow or read the documents.",
     "statusZuLang": "The question is too long. Please shorten it to at most 600 characters.",

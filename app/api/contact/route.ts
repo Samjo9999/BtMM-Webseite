@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import { NextRequest, NextResponse } from 'next/server'
 import { z } from 'zod'
 
@@ -84,7 +85,7 @@ export async function POST(request: NextRequest) {
         // In Produktion nie Erfolg melden, wenn nichts versendet wird
         console.error('Kontaktformular: RESEND_API_KEY fehlt, Anfrage nicht versendet')
         return NextResponse.json(
-          { error: 'Das Kontaktformular ist gerade nicht verfügbar. Bitte schreibe an office@b-t-m-m.com.' },
+          { error: `Das Kontaktformular ist gerade nicht verfügbar. Bitte schreibe an ${MAIL.kontakt}.` },
           { status: 503 },
         )
       }

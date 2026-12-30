@@ -1,5 +1,6 @@
 'use client'
 
+import { MAIL } from '@/lib/mail'
 import { useTranslations } from 'next-intl'
 import { HERO } from '@/lib/heroBilder'
 import { useState, useEffect } from 'react'
@@ -407,11 +408,11 @@ export default function PreisePage() {
           </h2>
           <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', marginBottom: '2rem' }}>
             <a
-              href="mailto:office@b-t-m-m.com"
+              href={`mailto:${MAIL.kontakt}`}
               className="btn-secondary"
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}
             >
-              <Mail size={16} /> office@b-t-m-m.com
+              <Mail size={16} /> {MAIL.kontakt}
             </a>
           </div>
 

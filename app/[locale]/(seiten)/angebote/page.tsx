@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
@@ -96,13 +97,13 @@ export default async function AngebotePage() {
                 Beiträge vor Gründung und rechtlicher Klärung.
               </p>
               <p style={{ display: 'flex', flexWrap: 'wrap', gap: '0.75rem' }}>
-                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Back%20to%20Balance&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20an%20Back%20to%20Balance%20und%20h%C3%A4tte%20gern%20Kontakt.%0A%0AName%3A%0AAnliegen%3A%0A" style={{ display: 'inline-block', background: '#2b1630', color: '#ffffff', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
+                <a href={`mailto:${MAIL.info}?subject=Ich%20bin%20interessiert%3A%20Back%20to%20Balance&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20an%20Back%20to%20Balance%20und%20h%C3%A4tte%20gern%20Kontakt.%0A%0AName%3A%0AAnliegen%3A%0A`} style={{ display: 'inline-block', background: '#2b1630', color: '#ffffff', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Back to Balance kontaktieren
                 </a>
-                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20Tester%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Tester%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AWas%20ich%20testen%20m%C3%B6chte%3A%0A" style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
+                <a href={`mailto:${MAIL.info}?subject=Ich%20bin%20interessiert%3A%20Tester%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%20und%20m%C3%B6chte%20Tester%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AWas%20ich%20testen%20m%C3%B6chte%3A%0A`} style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Tester werden
                 </a>
-                <a href="mailto:office@b-t-m-m.com?subject=Ich%20bin%20interessiert%3A%20BtMM-Mitglied%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%2C%20BtMM-Mitglied%20zu%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AOrt%3A%0A" style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
+                <a href={`mailto:${MAIL.info}?subject=Ich%20bin%20interessiert%3A%20BtMM-Mitglied%20werden&body=Hallo%2C%0A%0Aich%20bin%20interessiert%2C%20BtMM-Mitglied%20zu%20werden.%20Bitte%20kommt%20auf%20mich%20zu%2C%20wenn%20es%20so%20weit%20ist.%0A%0AName%3A%0AOrt%3A%0A`} style={{ display: 'inline-block', border: '2px solid var(--ink)', color: 'var(--ink)', padding: '0.8rem 1.4rem', borderRadius: 999, fontWeight: 700, textDecoration: 'none' }}>
                   Ich bin interessiert: Mitglied werden
                 </a>
               </p>

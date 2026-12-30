@@ -1,5 +1,6 @@
 'use client'
 
+import { MAIL } from '@/lib/mail'
 import { useMemo, useState } from 'react'
 import { CheckCircle } from 'lucide-react'
 import {
@@ -11,7 +12,7 @@ import {
 // unverbindliche Interessen-Übersicht im Browser. Nichts wird an einen
 // Server gesendet; die Person kann den Text kopieren oder selbst per
 // E-Mail schicken. Keine Beträge, kein Warenkorb, keine Zusage.
-const KONTAKT_MAIL = 'office@b-t-m-m.com'
+const KONTAKT_MAIL = MAIL.info
 const STADTTEILE = ['Wiehre', 'Vauban', 'Herdern', 'Stühlinger', 'Littenweiler', 'Zähringen', 'Altstadt', 'Anderer Stadtteil']
 
 export function TeststandForm() {

@@ -1,5 +1,6 @@
 'use client'
 
+import { MAIL } from '@/lib/mail'
 import { useEffect, useMemo, useState } from 'react'
 
 /**
@@ -164,7 +165,7 @@ export function KombinationenTest() {
       '',
       'Bitte meldet euch, wenn es dazu einen nächsten Schritt gibt. Keine Bestellung, keine Buchung.',
     ].filter(Boolean)
-    return `mailto:office@b-t-m-m.com?subject=${encodeURIComponent(`Interesse Teststand: ${idee ? idee.titel : gewaehlt}`)}&body=${encodeURIComponent(zeilen.join('\n'))}`
+    return `mailto:${MAIL.info}?subject=${encodeURIComponent(`Interesse Teststand: ${idee ? idee.titel : gewaehlt}`)}&body=${encodeURIComponent(zeilen.join('\n'))}`
   }, [gewaehlt, motiv, utm])
 
   return (

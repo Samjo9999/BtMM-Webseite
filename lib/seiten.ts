@@ -1,11 +1,12 @@
 // Zentrales Seiten-Register (Seitenstruktur SEO & AEO Desk, 27.10.2026).
 // Neue Seiten: hier eintragen, Ordner unter app/[locale]/ anlegen, fertig.
 // Titel, Meta-Description, Canonical und interne Links kommen alle von hier.
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import { BRAND_FULL } from '@/lib/brand'
 
 export const SITE_URL = 'https://b-t-m-m.com'
-export const KONTAKT_MAIL = 'office@b-t-m-m.com'
+export const KONTAKT_MAIL = MAIL.kontakt
 
 export const OG_BILD_URL = `${SITE_URL}/og-image.png`
 export const OG_BILD = { url: OG_BILD_URL, width: 1200, height: 630 }
