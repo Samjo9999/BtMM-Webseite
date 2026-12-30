@@ -117,7 +117,9 @@ test('DSE-Unterpunkt haengt an VORMERKEN_AKTIV und nutzt die Sprache der Seite',
 })
 
 test('Shop-Hinweis ohne "dort" in allen Sprachen; kein Anbietername in Doku und Env-Beispiel', () => {
-  for (const f of html('shop')) assert.ok(!/\bDort\b|\bthere\b|\bAllí\b/.test(lies(f)), f)
+  // Der Absatz zum Kombinations-Teststand verweist mit „Dort“ auf eine andere Seite und ist hier nicht gemeint.
+  const ohneKombinationen = (s) => s.replace(/<p class="ed-note">(?:(?!<\/p>)[\s\S])*\/kombinationen\?(?:(?!<\/p>)[\s\S])*<\/p>/g, '')
+  for (const f of html('shop')) assert.ok(!/\bDort\b|\bthere\b|\bAllí\b/.test(ohneKombinationen(lies(f))), f)
   for (const f of ['docs/vormerken.md', '.env.example', 'lib/vormerken.mjs']) assert.ok(!/migadu/i.test(lies(f)), f)
   for (const f of ['.env.example', 'lib/vormerken.mjs', 'components/vormerken/VormerkenForm.tsx']) assert.ok(!/brevo/i.test(lies(f)), f)
   assert.ok(lies('docs/vormerken.md').includes('erst einschalten, wenn der Mailversand laeuft'))

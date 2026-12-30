@@ -13,6 +13,11 @@ const ERLAUBT_INDEX = [/(?<!hof der )eltern(?!zeit|hof)/i]
 const NUR_FILTERLISTE = new Set(['lib/tuerKi/sensibel-liste.ts', 'lib/wissen/beispielrechnung-ausnahme.mjs'])
 // Samjo 4.12.2026: auf seiner eigenen Seite „Über Samjo“ will er „ganz offen“ über seine Erkrankung schreiben (bewusste Ausnahme nur für diese Datei).
 NUR_FILTERLISTE.add('app/[locale]/(seiten)/ueber-samjo/page.tsx')
+// Space-Ride-Leitplanken: „Eltern“ und „Krankheit“ stehen dort allgemein (Jugendschutz, Pausen, Trauerfall),
+// ohne Bezug auf die Gründerfamilie. Nur diese zwei Wörter und nur in dieser Datei, alle anderen Tabus gelten weiter.
+const ERLAUBT_JE_DATEI = {
+  'app/[locale]/(seiten)/space-ride/leitplanken/leitplanken-data.ts': [/(?<!hof der )(?<!\p{L})eltern(?!\p{L})/iu, /(?<!\p{L})krankheit(?!\p{L})/iu],
+}
 // content/wissen-mitglieder: nur serverseitig (JWT), nicht öffentlich – bewusst ausgenommen.
 const OEFFENTLICH = ['messages', 'app', 'components', 'lib', 'public', 'content/dokumente', 'content/wissen', 'content/drive-dokumente']
 
@@ -47,7 +52,7 @@ test('keine Tabuwörter in öffentlichen Texten', () => {
         }
         continue
       }
-      for (const e of ERLAUBT) s = s.replace(new RegExp(e.source, e.flags + 'g'), '')
+      for (const e of [...ERLAUBT, ...(ERLAUBT_JE_DATEI[rel] ?? [])]) s = s.replace(new RegExp(e.source, e.flags + 'g'), '')
       const m = s.match(new RegExp(RX.source, 'gi'))
       if (m) treffer.push(`${path.relative(root, f)}: ${[...new Set(m)].join(', ')}`)
     }

@@ -13,6 +13,7 @@ const json = (rel) => JSON.parse(lese(rel))
 
 test('jede Rechner-Datei liegt unter public/downloads/rechner, Größe stimmt, gültiges xlsx (ZIP)', () => {
   const dir = join(root, 'public', RECHNER_DIR)
+  const nextConfig = lese('next.config.mjs')
   const ids = new Set()
   for (const r of RECHNER) {
     assert.ok(!ids.has(r.id), `doppelte id ${r.id}`)
@@ -25,7 +26,10 @@ test('jede Rechner-Datei liegt unter public/downloads/rechner, Größe stimmt, g
     assert.equal(bytes, r.bytes, `Größe in lib/rechner.mjs weicht ab: ${r.datei}`)
     assert.equal(readFileSync(pfad).subarray(0, 2).toString('latin1'), 'PK')
     assert.equal(downloadPfad(r), `/downloads/rechner/${r.datei}`)
-    assert.ok(existsSync(join(root, 'public', 'pdf', `${r.dokument.slug}.pdf`)), `PDF fehlt: ${r.dokument.slug}`)
+    // Entweder liegt das PDF selbst da, oder next.config.mjs leitet auf ein vorhandenes PDF weiter (00 -> Businessplan).
+    const umleitung = nextConfig.match(new RegExp(`source: '/pdf/${r.dokument.slug}\\.pdf', destination: '(/pdf/[^']+)'`))
+    const pdf = umleitung ? umleitung[1] : `/pdf/${r.dokument.slug}.pdf`
+    assert.ok(existsSync(join(root, 'public', pdf)), `PDF fehlt: ${r.dokument.slug}`)
   }
   const dateien = readdirSync(dir).filter((f) => /\.(xlsx|xlsm|xls|ods)$/i.test(f)).sort()
   assert.deepEqual(dateien, RECHNER.map((r) => r.datei).sort(), 'Ordner und Liste stimmen nicht überein')
