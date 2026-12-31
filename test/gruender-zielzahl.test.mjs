@@ -1,4 +1,4 @@
-// Zielzahl rund 13 Gründungsmitglieder: 13 ist Ziel, keine Bedingung.
+// Zielzahl laut Konzept: drei Gründungsmitglieder angestrebt.
 // Build/Test schlägt fehl bei „7 Gründungsmitglied“ und bei 13 in Bedingungsform.
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -55,15 +55,16 @@ test('app, components, messages, lib: 13 nicht in Bedingungsform', () => {
   assert.deepEqual(treffer, [])
 })
 
-test('Gründungsseite: Wortlaut rund 13, ab drei; Meta höchstens 160 Zeichen', () => {
+test('Gründungsseite: Wortlaut drei Gründungsmitglieder; Meta höchstens 160 Zeichen', () => {
   const src = fs.readFileSync(
     path.join(root, 'app/[locale]/(seiten)/gruendung/page.tsx'),
     'utf8',
   )
   assert.match(src, /An die künftigen Gründungsmitglieder/)
-  assert.match(src, /Wir suchen rund 13 Gründungsmitglieder/)
-  assert.match(src, /Wir suchen rund 13 Menschen, die die Idee mittragen/)
-  assert.match(src, /Gründen können wir schon zu dritt, ohne Zeitdruck/)
+  assert.match(src, /Wir suchen drei Gründungsmitglieder/)
+  assert.match(src, /Wir suchen drei Menschen, die die Idee mittragen/)
+  assert.match(src, /Gründungskosten von rund 4\.500 €/)
+  assert.doesNotMatch(src, /rund 13/)
   assert.match(src, /sobald drei Mitglieder da sind/)
   assert.doesNotMatch(src, /Ziel sind fünf/)
   assert.doesNotMatch(src, ALT)
@@ -71,13 +72,13 @@ test('Gründungsseite: Wortlaut rund 13, ab drei; Meta höchstens 160 Zeichen', 
   assert.ok(m, 'Meta-Description fehlt')
   assert.equal(
     m[1],
-    'Die geplante BtMM eG sucht rund 13 Gründungsmitglieder; gegründet wird, sobald drei da sind. Noch ist sie nicht gegründet, Mitglied werden geht noch nicht.',
+    'Die geplante BtMM eG sucht drei Gründungsmitglieder; gegründet wird, sobald sie da sind. Noch ist sie nicht gegründet, Mitglied werden geht noch nicht.',
   )
   assert.ok(m[1].length <= 160, `Meta-Description hat ${m[1].length} Zeichen`)
   assert.doesNotMatch(src, /Werde Teil davon/)
 })
 
-test('Übersetzungen: gruendungsmitglieder_ziel ist rund 13, nicht 7', () => {
+test('Übersetzungen: gruendungsmitglieder_ziel ist 3', () => {
   const dir = path.join(root, 'messages')
   for (const loc of fs.readdirSync(dir)) {
     const f = path.join(dir, loc, 'home.json')
@@ -85,6 +86,6 @@ test('Übersetzungen: gruendungsmitglieder_ziel ist rund 13, nicht 7', () => {
     const ziel = JSON.parse(fs.readFileSync(f, 'utf8')).stats.gruendungsmitglieder_ziel
     assert.ok(ziel, `${loc}: Key fehlt`)
     assert.doesNotMatch(String(ziel), /7|৭/, `${loc}: noch Ziel 7 (${ziel})`)
-    assert.match(String(ziel), /13|১৩/, `${loc}: Ziel 13 fehlt (${ziel})`)
+    assert.match(String(ziel), /^(3|৩|3 人)$/, `${loc}: Ziel 3 fehlt (${ziel})`)
   }
 })
