@@ -132,7 +132,7 @@
       {
         "label": "Wenn ein Betrieb anstellen will",
         "titel": "Gründung der eG",
-        "text": "Das Gesetz verlangt drei Mitglieder. Gesucht werden rund 13, als Ziel, nicht als Bedingung."
+        "text": "Das Gesetz verlangt drei Mitglieder. Mit dreien wird gegründet; jede weitere Person senkt die Kosten je Kopf."
       },
       {
         "label": "Danach",
@@ -276,7 +276,7 @@
   "stats": {
     "titel": "BtMM in Zahlen",
     "gruendungsmitglieder": "Gründungsmitglieder",
-    "gruendungsmitglieder_ziel": "rund 13",
+    "gruendungsmitglieder_ziel": "3",
     "aktive_zellen": "Aktive Zellen"
   }
 }

@@ -14,11 +14,11 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   title: 'Gründung – geplante BtMM eG',
-  description: 'Die geplante BtMM eG sucht rund 13 Gründungsmitglieder; gegründet wird, sobald drei da sind. Noch ist sie nicht gegründet, Mitglied werden geht noch nicht.',
+  description: 'Die geplante BtMM eG sucht drei Gründungsmitglieder; gegründet wird, sobald sie da sind. Noch ist sie nicht gegründet, Mitglied werden geht noch nicht.',
 }
 
 const schritte = [
-  { schritt: '1', titel: 'Gründungsmitglieder finden', text: 'Wir suchen rund 13 Menschen, die die Idee mittragen. Gründen können wir schon zu dritt, ohne Zeitdruck.' },
+  { schritt: '1', titel: 'Gründungsmitglieder finden', text: 'Wir suchen drei Menschen, die die Idee mittragen; mehr sind willkommen. Die Gründungskosten von rund 4.500 € finanzieren wir privat.' },
   { schritt: '2', titel: 'Gründungsversammlung & Notar', text: 'Geplant sind Gründungsversammlung, notarielle Beglaubigung und ein Geschäftsanteil von 100 € (Satzung § 2 Abs. 1, Entwurf). Die geplante BtMM eG soll nach der Gründung beim Genossenschaftsregister angemeldet werden. BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich.' },
   { schritt: '3', titel: 'Prüfverband & Aufbau', text: 'Geplant sind die Mitgliedschaft in einem Prüfungsverband, die nötigen Anmeldungen und der Aufbau des ersten Betriebs. Die operative Arbeit übernehmen die, die Zeit haben.' },
   { schritt: '4', titel: 'Die erste Zelle lebt', text: 'Gemeinsamer Einkauf, erste interne Leistungen, Stundenbuch. BtMM im Rohformat — noch ohne App, aber real.' },
@@ -78,7 +78,7 @@ export default async function GruendungPage({ params: { locale } }: { params: { 
                 Back to Meaning Maximization entsteht gerade. Nicht als fertiges System, das von oben eingeführt wird, sondern als lebendiger Prozess, der von den Menschen geprägt wird, die es aufbauen.
               </p>
               <p>
-                Wir suchen rund 13 Gründungsmitglieder. Gegründet wird so bald wie möglich, sobald drei Mitglieder da sind; jede weitere Person senkt die Kosten je Kopf. Und hier ist die ehrliche Nachricht: <strong>Du musst nicht sofort Vollzeit einsteigen.</strong> Was wir brauchen, sind Menschen, die diese Idee mittragen — auch wenn du anfangs nur bei der Gründungsversammlung dabei bist und das System im Hintergrund wachsen lässt.
+                Wir suchen drei Gründungsmitglieder. Gegründet wird so bald wie möglich, sobald drei Mitglieder da sind; jede weitere Person senkt die Kosten je Kopf. Die Gründungskosten von rund 4.500 € werden privat finanziert und müssen vorher vollständig zusammenkommen. Und hier ist die ehrliche Nachricht: <strong>Du musst nicht sofort Vollzeit einsteigen.</strong> Was wir brauchen, sind Menschen, die diese Idee mittragen — auch wenn du anfangs nur bei der Gründungsversammlung dabei bist und das System im Hintergrund wachsen lässt.
               </p>
               <p>
                 Gründen geht ab drei Mitgliedern, auch von verschiedenen Orten aus. Wer an einem Ort zusammen ist, kann beim gemeinsamen Lebensmittelbestellen mehr sparen, und der Start der KI-Genossenschaft fällt leichter.

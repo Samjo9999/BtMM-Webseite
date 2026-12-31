@@ -216,7 +216,7 @@ export const IM_KERN_THEMEN: KernThema[] = [
       {
         frage: 'Wann wird gegründet?',
         antwort:
-          'Sobald der erste Betrieb Menschen anstellen will und auch die festen Kosten der Genossenschaft trägt. Das Gesetz verlangt drei Mitglieder. Ziel sind rund 13 Gründungsmitglieder, aber das ist keine Bedingung. Gründen geht auch von verschiedenen Orten aus. An einem Ort ist es leichter: Beim gemeinsamen Einkauf spart man mehr, und ein Betrieb braucht Menschen, die zusammen arbeiten.',
+          'Sobald der erste Betrieb Menschen anstellen will und auch die festen Kosten der Genossenschaft trägt. Das Gesetz verlangt drei Mitglieder. Angestrebt sind drei Gründungsmitglieder; jede weitere Person senkt die Kosten je Kopf. Gründen geht auch von verschiedenen Orten aus. An einem Ort ist es leichter: Beim gemeinsamen Einkauf spart man mehr, und ein Betrieb braucht Menschen, die zusammen arbeiten.',
       },
       {
         frage: 'Was sichern Gründungs-Barometer und Hüllen-Test ab?',

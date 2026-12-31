@@ -62,7 +62,7 @@ test('messages/de/zellen.json: ehrliche Gründungsfakten', () => {
   assert.equal(daten.overview.keim_wert, 'Ab 3 Menschen')
   assert.equal(daten.freiburg.titel, 'Freiburg im Breisgau (Gründungsstandort)')
   assert.equal(daten.freiburg.status, 'In Vorbereitung')
-  assert.match(daten.freiburg.text, /rund 13 Gründungsmitglieder/)
+  assert.match(daten.freiburg.text, /drei bis etwa zwanzig Menschen/)
   assert.match(daten.freiburg.text, /Ab drei Personen|mindestens drei/)
   assert.match(daten.freiburg.text, /§ 4 GenG/)
   assert.doesNotMatch(daten.freiburg.text, /20\d{2}/)
