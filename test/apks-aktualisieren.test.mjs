@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { APPS, groesse, istNeuer, karteTauschen, neuesteAusHauptzweig } from '../scripts/apks-aktualisieren.mjs'
+import { APPS, groesse, istNeuer, karteTauschen, neuesteAusHauptzweig, steckt } from '../scripts/apks-aktualisieren.mjs'
 
 const root = join(import.meta.dirname, '..')
 const app = APPS.find((a) => a.name === 'Mittelpfad')
@@ -43,4 +43,11 @@ test('Eine ältere APK ersetzt nie eine neuere auf der Webseite', () => {
   assert.equal(istNeuer('Mittelpfad-1.0.132.apk', 'Mittelpfad-1.0.132.apk'), false)
   assert.equal(istNeuer('Mittelpfad-1.0.133.apk', 'Mittelpfad-1.0.132.apk'), true)
   assert.equal(istNeuer('Kronenhorn-1.10.0.apk', 'Kronenhorn-1.9.9.apk'), true)
+})
+
+test('APK aus einem nicht übernommenen Zweig gilt nicht als Stand des Hauptzweigs', () => {
+  assert.equal(steckt('behind'), false)
+  assert.equal(steckt('diverged'), false)
+  assert.equal(steckt('ahead'), true)
+  assert.equal(steckt('identical'), true)
 })

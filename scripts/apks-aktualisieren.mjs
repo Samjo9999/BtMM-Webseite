@@ -6,6 +6,9 @@
 //
 // Braucht `gh` mit Zugriff auf die App-Repos. Regeln:
 // - Nur Bauten aus dem Hauptzweig. Test-APKs aus anderen Zweigen kommen nie auf die Webseite.
+// - Stammt die APK auf der Webseite aus einem Zweig, der noch nicht im Hauptzweig ist, bleibt sie stehen:
+//   Ein Bau aus dem Hauptzweig hätte eine höhere Nummer, aber weniger Funktionen. Nach dem Merge
+//   (mit Merge-Commit, nicht als Squash) läuft die App von selbst wieder mit.
 // - Gebaut wird nur, wenn sich seit der letzten APK etwas geändert hat, das in der APK steckt.
 // - POS bleibt intern. Space Ride hat noch keinen automatischen APK-Bau und fehlt deshalb hier.
 import { execFileSync } from 'node:child_process'
@@ -52,15 +55,31 @@ export function neuesteAusHauptzweig(app, releases, runs) {
     .sort((a, b) => b.lauf.run_number - a.lauf.run_number)[0]
 }
 
+/** Steckt der Stand der APK auf der Webseite im Hauptzweig? `status` kommt aus dem GitHub-Vergleich APK...Hauptzweig. */
+export const steckt = (status) => status === 'ahead' || status === 'identical'
+
+function onlineImHauptzweig(app, online, haupt) {
+  const nr = Number(online.match(/(\d+)\.apk$/)[1])
+  if (haupt.some((l) => l.run_number === nr && l.conclusion === 'success')) return true
+  for (let seite = 1; seite <= 10; seite++) {
+    const runs = api(`${app.repo}/actions/workflows/${app.workflow}/runs?per_page=100&page=${seite}`).workflow_runs
+    const lauf = runs.find((l) => l.run_number === nr)
+    if (lauf) return steckt(api(`${app.repo}/compare/${lauf.head_sha}...${app.zweig}`).status)
+    if (runs.length < 100) break
+  }
+  throw new Error(`${app.name}: Herkunft von ${online} nicht gefunden`)
+}
+
 function stand(app) {
-  const neu = neuesteAusHauptzweig(app, api(`${app.repo}/releases?per_page=100`), laeufe(app))
+  const haupt = laeufe(app)
+  const neu = neuesteAusHauptzweig(app, api(`${app.repo}/releases?per_page=100`), haupt)
   if (!neu) throw new Error(`${app.name}: keine APK aus ${app.zweig} gefunden`)
   const vergleich = api(`${app.repo}/compare/${neu.lauf.head_sha}...${app.zweig}`)
   // GitHub nennt höchstens 300 Dateien. Dann lieber einmal zu viel bauen.
   const geaendert = vergleich.files.length >= 300 || vergleich.files.some((f) => app.relevant(f.filename))
   const online = readdirSync(downloads).find((f) => f.startsWith(`${app.name}-`) && f.endsWith('.apk'))
   if (!online) throw new Error(`${app.name}: keine APK in public/downloads`)
-  return { ...neu, geaendert, online }
+  return { ...neu, geaendert, online, gesperrt: !onlineImHauptzweig(app, online, haupt) }
 }
 
 async function baue(app) {
@@ -145,6 +164,7 @@ async function main(modus) {
   await Promise.all(repos.map(async (apps) => {
     for (const app of apps) await versuche(app, async () => {
       const s = stand(app)
+      if (s.gesperrt) return console.log(`${app.name}: ${s.online} bleibt stehen, ihr Zweig ist noch nicht in ${app.zweig}`)
       if (modus === 'pruefen') console.log(`${app.name}: online ${s.online}, neueste ${s.datei.name}, ${s.geaendert ? 'neuer Bau nötig' : 'kein Bau nötig'}`)
       if (modus === 'bauen' && s.geaendert) await baue(app)
       if (modus === 'holen' && istNeuer(s.datei.name, s.online)) hole(app, s)
