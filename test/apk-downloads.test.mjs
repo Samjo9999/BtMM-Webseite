@@ -13,11 +13,11 @@ const index = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf
 const apkFiles = [
   'Allkreis-1.0.117.apk',
   'Mittelpfad-1.0.103.apk',
-  'Taktwelle-1.0.112.apk',
-  'Wahrer-Preis-1.0.113.apk',
+  'Taktwelle-1.0.122.apk',
+  'Wahrer-Preis-1.0.123.apk',
   'Energiemanager-0.2.13.apk',
-  'Zehnfinger-Trainer-1.0.114.apk',
-  'Kronenhorn-1.2.76.apk',
+  'Zehnfinger-Trainer-1.0.124.apk',
+  'Kronenhorn-1.2.82.apk',
 ]
 const sha256 = (daten) => createHash('sha256').update(daten).digest('hex')
 const sprachen = ['ar', 'bn', 'en', 'es', 'fr', 'hi', 'ja', 'pt', 'ru', 'zh']
