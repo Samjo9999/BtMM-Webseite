@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { MittelpfadKopf, MittelpfadKrise, mittelpfadMetadata } from '@/components/software/MittelpfadKopf'
@@ -110,7 +111,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <p>Schreib uns, was du fair findest.</p>
           <div className="ed-ctas">
             <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Zur Mittelpfad-App</a>
-            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad%20Preise">Frage stellen</a>
+            <a className="ed-btn ed-btn-line" href={`mailto:${MAIL.mittelpfad}?subject=Mittelpfad%20Preise`}>Frage stellen</a>
           </div>
           <p className="ed-hint">Geplanter Stand vom 28. Dezember 2026, kein Angebot.</p>
         </div>

@@ -1,5 +1,6 @@
 // FAQ-Inhalte. Quelle: Satzung 08 v9.1.4 (Entwurf) und veröffentlichte Webdokumente.
 // Offenes bleibt als offen formuliert.
+import { MAIL } from '@/lib/mail'
 export type FaqEintrag = { frage: string; antwort: string }
 
 export const FAQ: FaqEintrag[] = [
@@ -46,11 +47,11 @@ export const FAQ: FaqEintrag[] = [
   {
     frage: 'Wie kann ich mitmachen?',
     antwort:
-      'BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich. Du kannst uns trotzdem kennenlernen: Schreib an office@b-t-m-m.com.',
+      `BtMM ist noch nicht gegründet, eine Mitgliedschaft ist derzeit nicht möglich. Du kannst uns trotzdem kennenlernen: Schreib an ${MAIL.info}.`,
   },
   {
     frage: 'Wie komme ich zur BtMM-App?',
     antwort:
-      'Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode. Wenn du die App nutzen möchtest, schreib an office@b-t-m-m.com oder geh auf Mitmachen.',
+      `Eine kurze Vorstellung der App steht auf der Seite „App“. Die App selbst läuft unter app.b-t-m-m.com. Bestehende Konten melden sich dort wie gewohnt an. Für ein neues Konto brauchst du immer einen Zugangscode. Wenn du die App nutzen möchtest, schreib an ${MAIL.support} oder geh auf Mitmachen.`,
   },
 ]

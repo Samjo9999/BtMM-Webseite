@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import Link from 'next/link'
 import { useLocale, useTranslations } from 'next-intl'
 import { Mail, ExternalLink } from 'lucide-react'
@@ -39,14 +40,14 @@ export function Footer() {
               {t('footer.tagline')}
             </p>
             <a
-              href="mailto:office@b-t-m-m.com"
+              href={`mailto:${MAIL.kontakt}`}
               style={{
                 display: 'inline-flex', alignItems: 'center', gap: '0.4rem',
                 color: 'var(--btb-oliv)', fontSize: '0.875rem', textDecoration: 'none',
               }}
             >
               <Mail size={15} />
-              office@b-t-m-m.com
+              {MAIL.kontakt}
             </a>
           </div>
 

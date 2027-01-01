@@ -75,7 +75,7 @@
     "kontakt": "連絡先とその他"
   },
   "contact": {
-    "email": "office@b-t-m-m.com",
+    "email": "kontakt@b-t-m-m.com",
     "mailOr": "または直接メール",
     "fragenAnKi": "BtMM AI に質問",
     "lernpfadVideos": "短い動画で見る構想",
@@ -124,7 +124,7 @@
     "du": "あなた",
     "bot": "BtMM AI",
     "hinweis": "助言ではありません。回答に誤りがある場合があります。不明な点は書類とページを案内します。訪問者ごとに制限があります。",
-    "statusAus": "いまここでは BtMM AI を使えません。書類を見るか office@b-t-m-m.com へ書いてください。",
+    "statusAus": "いまここでは BtMM AI を使えません。書類を見るか kontakt@b-t-m-m.com へ書いてください。",
     "statusLimit": "当面の質問回数に達しました。後でもう一度来るか、書類を続けてください。",
     "statusDeckel": "本日の BtMM AI 枠を使い切りました。明日また試すか、書類を読んでください。",
     "statusZuLang": "質問が長すぎます。600文字以内に短くしてください。",

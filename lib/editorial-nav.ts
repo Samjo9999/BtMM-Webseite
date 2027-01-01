@@ -1,4 +1,5 @@
 /** Editorial-Hauptnavigation und Nebenlinks (Papier-und-Tinte-Struktur). */
+import { MAIL } from '@/lib/mail'
 
 export const EDITORIAL_MAIN_NAV = [
   { href: '/idee', key: 'idee' },
@@ -42,7 +43,7 @@ export const EDITORIAL_EXTRA_NAV = [
   { href: '/impressum', key: 'impressum' },
 ] as const
 
-export const KONTAKT_MAIL = 'office@b-t-m-m.com'
+export const KONTAKT_MAIL = MAIL.kontakt
 export const APP_LOGIN_URL = 'https://app.b-t-m-m.com/'
 
 /** Alte Pfade → neue Editorial-Routen (ohne Locale-Prefix). */

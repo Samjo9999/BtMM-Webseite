@@ -1,8 +1,7 @@
 /** Einfache Interessentenliste ohne Druck: eine kurze Mail genügt. */
-const MAIL = 'office@b-t-m-m.com'
-
-function mailto(betreff: string, text: string) {
-  return `mailto:${MAIL}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(text)}`
+import { MAIL } from '@/lib/mail'
+function mailto(betreff: string, text: string, an: string = MAIL.info) {
+  return `mailto:${an}?subject=${encodeURIComponent(betreff)}&body=${encodeURIComponent(text)}`
 }
 
 const WEGE = {
@@ -16,7 +15,7 @@ const WEGE = {
   },
   allkreis: {
     label: 'Allkreis-Einladung anfragen',
-    href: mailto('Ich bin interessiert: Allkreis-Einladung', 'Hallo,\n\nich bin interessiert und hätte gern eine Einladung zu Allkreis. Bitte kommt auf mich zu, wenn es so weit ist.\n\nName:\n'),
+    href: mailto('Ich bin interessiert: Allkreis-Einladung', 'Hallo,\n\nich bin interessiert und hätte gern eine Einladung zu Allkreis. Bitte kommt auf mich zu, wenn es so weit ist.\n\nName:\n', MAIL.support),
   },
   spaceRide: {
     label: 'Space Ride testen',
@@ -55,7 +54,7 @@ export function InteressentenCta({
           ))}
         </div>
         <p className="ed-hint" style={{ marginTop: 20 }}>
-          Oder direkt an <a href={`mailto:${MAIL}`}>{MAIL}</a>. Bitte keine
+          Oder direkt an <a href={`mailto:${MAIL.info}`}>{MAIL.info}</a>. Bitte keine
           Passwörter, Codes oder API-Keys senden.
         </p>
       </div>

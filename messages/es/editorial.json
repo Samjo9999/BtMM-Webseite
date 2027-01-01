@@ -75,7 +75,7 @@
     "kontakt": "Contacto y más"
   },
   "contact": {
-    "email": "office@b-t-m-m.com",
+    "email": "kontakt@b-t-m-m.com",
     "mailOr": "O escribe directamente a",
     "fragenAnKi": "Preguntas a la IA BtMM",
     "lernpfadVideos": "El concepto en vídeos breves",
@@ -124,7 +124,7 @@
     "du": "Tú",
     "bot": "IA BtMM",
     "hinweis": "No es asesoramiento. Las respuestas pueden contener errores. Si algo no está claro, la IA remite a documentos y páginas. Limitado por visitante.",
-    "statusAus": "La IA BtMM no está disponible aquí ahora. Mira los documentos o escribe a office@b-t-m-m.com.",
+    "statusAus": "La IA BtMM no está disponible aquí ahora. Mira los documentos o escribe a kontakt@b-t-m-m.com.",
     "statusLimit": "Has hecho bastantes preguntas por ahora. Vuelve más tarde o sigue en los documentos.",
     "statusDeckel": "El cupo diario de la IA BtMM está agotado. Prueba mañana o lee los documentos.",
     "statusZuLang": "La pregunta es demasiado larga. Acórtala a 600 caracteres como máximo.",

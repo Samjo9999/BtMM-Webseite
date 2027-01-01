@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { InteressentenCta } from '@/components/editorial/InteressentenCta'
@@ -28,7 +29,7 @@ export const SOFTWARE: Record<string, Software> = {
     ],
     links: [
       { label: 'Login in Allkreis', href: 'https://app.b-t-m-m.com/', solid: true },
-      { label: 'Einladungscode anfragen', href: 'mailto:office@b-t-m-m.com?subject=Einladungscode%20f%C3%BCr%20Allkreis' },
+      { label: 'Einladungscode anfragen', href: `mailto:${MAIL.support}?subject=Einladungscode%20f%C3%BCr%20Allkreis` },
       { label: 'Android-Testversion', href: APK },
     ],
   },

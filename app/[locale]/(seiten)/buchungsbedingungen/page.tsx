@@ -1,5 +1,6 @@
 'use client'
 
+import { MAIL } from '@/lib/mail'
 import { BildKopf } from '@/components/btmm/BildKopf'
 import { useState, useEffect } from 'react'
 
@@ -97,7 +98,7 @@ export default function BuchungsbedingungenPage() {
             )}
             <p style={{ marginTop: '1rem' }}>
               Die Stornierung kann über das Stornierungsformular auf der Termine-Seite oder per
-              E-Mail an office@b-t-m-m.com erfolgen.
+              E-Mail an {MAIL.kontakt} erfolgen.
             </p>
 
             <h2 style={headingStyle}>
@@ -136,7 +137,7 @@ export default function BuchungsbedingungenPage() {
                 <strong>Anbieter:</strong><br />
                 Johannes-Samuel Gartzke (Kleingewerbe). BtMM ist eine geplante Genossenschaft und noch nicht gegründet.<br />
                 Hildastr. 12, 79102 Freiburg im Breisgau<br />
-                E-Mail: office@b-t-m-m.com
+                E-Mail: {MAIL.kontakt}
               </p>
             </div>
           </div>

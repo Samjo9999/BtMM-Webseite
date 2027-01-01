@@ -44,7 +44,7 @@ test('Einfach erklärt zeigt die 22 Kapitelvideos mit Poster, ohne Download und 
 
 test('Kontakt und Presse nennen die offiziellen Angaben und sind verlinkt', () => {
   const kontakt = readFileSync(join(htmlRoot, 'kontakt.html'), 'utf8')
-  assert.match(kontakt, /office@b-t-m-m\.com/)
+  assert.match(kontakt, /kontakt@b-t-m-m\.com/)
   assert.match(kontakt, /0176 44453687/)
   assert.match(kontakt, /Hildastr\. 12/)
   assert.match(kontakt, /79102 Freiburg im Breisgau/)
@@ -52,7 +52,7 @@ test('Kontakt und Presse nennen die offiziellen Angaben und sind verlinkt', () =
   const presse = readFileSync(join(htmlRoot, 'presse.html'), 'utf8')
   assert.match(presse, /href="\/press\/logo\.png"/)
   assert.match(presse, /href="\/audio\/hymne\.mp3"/)
-  assert.match(presse, /office@b-t-m-m\.com/)
+  assert.match(presse, /presse@b-t-m-m\.com/)
   assert.match(presse, /noch nicht gegründet/)
   assert.match(presse, /sobald 3 Mitglieder da sind/)
   const footer = readFileSync(join(root, 'components/editorial/EditorialFooter.tsx'), 'utf8')
@@ -64,7 +64,7 @@ test('Kontakt und Presse nennen die offiziellen Angaben und sind verlinkt', () =
   for (const locale of locales) {
     for (const page of ['kontakt.html', 'presse.html']) {
       const local = readFileSync(join(htmlRoot, locale, page), 'utf8')
-      assert.match(local, /office@b-t-m-m\.com/, `${locale}/${page}`)
+      assert.match(local, /presse@b-t-m-m\.com/, `${locale}/${page}`)
       assert.match(local, /Hildastr\. 12/, `${locale}/${page}`)
       assert.match(local, /0176 44453687|\/press\/logo\.png/, `${locale}/${page}`)
     }

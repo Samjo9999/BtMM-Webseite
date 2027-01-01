@@ -75,7 +75,7 @@
     "kontakt": "Kontakt und mehr"
   },
   "contact": {
-    "email": "office@b-t-m-m.com",
+    "email": "kontakt@b-t-m-m.com",
     "mailOr": "Oder schreib direkt an",
     "fragenAnKi": "Fragen an die BtMM-KI",
     "lernpfadVideos": "Das Konzept in kurzen Videos",
@@ -124,7 +124,7 @@
     "du": "Du",
     "bot": "BtMM-KI",
     "hinweis": "Keine Beratung. Antworten können Fehler enthalten. Bei Unklarheit verweist die KI auf Dokumente und Seiten. Pro Besuch begrenzt.",
-    "statusAus": "Die BtMM-KI ist hier gerade nicht verfügbar. Schau in die Dokumente oder schreib an office@b-t-m-m.com.",
+    "statusAus": "Die BtMM-KI ist hier gerade nicht verfügbar. Schau in die Dokumente oder schreib an kontakt@b-t-m-m.com.",
     "statusLimit": "Du hast fürs Erste genug Fragen gestellt. Schau gern später wieder vorbei oder lies in den Dokumenten weiter.",
     "statusDeckel": "Heute ist das Kontingent der BtMM-KI ausgeschöpft. Bitte morgen noch einmal versuchen oder die Dokumente lesen.",
     "statusZuLang": "Die Frage ist zu lang. Bitte kürze sie auf höchstens 600 Zeichen.",

@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { MittelpfadKopf, MittelpfadKrise, mittelpfadMetadata } from '@/components/software/MittelpfadKopf'
@@ -65,7 +66,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
           <p>Ein kleiner Eintrag am Tag genügt für den Anfang.</p>
           <div className="ed-ctas">
             <a className="ed-btn ed-btn-solid" href={SOFTWARE.mittelpfad.links[0].href}>Mittelpfad öffnen</a>
-            <a className="ed-btn ed-btn-line" href="mailto:office@b-t-m-m.com?subject=Mittelpfad">Rückmeldung geben</a>
+            <a className="ed-btn ed-btn-line" href={`mailto:${MAIL.mittelpfad}?subject=Mittelpfad`}>Rückmeldung geben</a>
           </div>
         </div>
       </section>

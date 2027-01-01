@@ -1,3 +1,4 @@
+import { MAIL } from '@/lib/mail'
 import type { Metadata } from 'next'
 import { setRequestLocale } from 'next-intl/server'
 import { SternenRaum } from '@/components/editorial/SternenRaum'
@@ -225,7 +226,7 @@ export default function Page({ params: { locale } }: { params: { locale: string 
               <summary>Support</summary>
               <div className="ed-prose">
                 <p>Der Support ist nach 14 Tagen ununterbrochener Lizenz inklusive. Ohne Lizenz gilt mindestens 14 Tage Wartezeit auf Support.</p>
-                <p>Der Telefonagent nimmt nur Fälle auf, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung. Space Ride entsteht in kleinen Schritten, Antworten können dauern. Schreib an <a href="mailto:office@b-t-m-m.com">office@b-t-m-m.com</a>, aber nie mit Passwörtern oder API-Schlüsseln.</p>
+                <p>Der Telefonagent nimmt nur Fälle auf, etwa Barrierefreiheit, Sicherheitsvorfall oder falsche Abbuchung. Space Ride entsteht in kleinen Schritten, Antworten können dauern. Schreib an <a href={`mailto:${MAIL.support}`}>{MAIL.support}</a>, aber nie mit Passwörtern oder API-Schlüsseln.</p>
               </div>
             </details>
             <details className="sr-mehr">

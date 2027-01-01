@@ -75,7 +75,7 @@
     "kontakt": "联系与更多"
   },
   "contact": {
-    "email": "office@b-t-m-m.com",
+    "email": "kontakt@b-t-m-m.com",
     "mailOr": "或直接写信至",
     "fragenAnKi": "向 BtMM 智能助手提问",
     "lernpfadVideos": "用短片讲解这一构想",
@@ -124,7 +124,7 @@
     "du": "你",
     "bot": "BtMM 智能助手",
     "hinweis": "并非咨询建议。回答可能有误。如有不清，助手会指向文件与页面。每位访客有限额。",
-    "statusAus": "此处暂时无法使用 BtMM 智能助手。请查看文件或写信至 office@b-t-m-m.com。",
+    "statusAus": "此处暂时无法使用 BtMM 智能助手。请查看文件或写信至 kontakt@b-t-m-m.com。",
     "statusLimit": "你目前提问已够多。请稍后再来，或继续阅读文件。",
     "statusDeckel": "今日 BtMM 智能助手额度已用完。请明天再试，或阅读文件。",
     "statusZuLang": "问题过长。请缩短至最多 600 个字符。",
