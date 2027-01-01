@@ -78,6 +78,16 @@ async function baue(app) {
   throw new Error(`${app.name}: Bau nach 20 Minuten nicht fertig`)
 }
 
+/** Ist die Version neuer als die auf der Webseite? Eine von Hand veröffentlichte neuere APK bleibt stehen. */
+export function istNeuer(neu, online) {
+  const teile = (datei) => datei.match(/(\d+(?:\.\d+)*)\.apk$/)[1].split('.').map(Number)
+  const [a, b] = [teile(neu), teile(online)]
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    if ((a[i] ?? 0) !== (b[i] ?? 0)) return (a[i] ?? 0) > (b[i] ?? 0)
+  }
+  return false
+}
+
 /** Größe wie auf der Seite: 4,2 MB auf Deutsch, 4.2 MB in den anderen Sprachen. */
 export function groesse(bytes, deutsch) {
   if (bytes < 1e6) return `${Math.round(bytes / 1000)} KB`
@@ -115,7 +125,8 @@ function hole(app, s) {
   // Erst alles berechnen, dann schreiben: Bei einem Fehler bleibt die App unverändert.
   const aenderungen = seiten.map(({ sprache, pfad }) => [pfad, karteTauschen(readFileSync(pfad, 'utf8'), s.online, neu, sprache === '')])
   for (const datei of ['test/apk-downloads.test.mjs', 'next.config.mjs', 'app/[locale]/(seiten)/mittelpfad/page.tsx']) {
-    aenderungen.push([join(root, datei), readFileSync(join(root, datei), 'utf8').replaceAll(s.online, neu.datei)])
+    aenderungen.push([join(root, datei), readFileSync(join(root, datei), 'utf8').replaceAll(s.online, neu.datei)
+      .replaceAll(`Android, Version ${s.online.slice(app.name.length + 1, -4)}<`, `Android, Version ${neu.version}<`)])
   }
   writeFileSync(join(downloads, neu.datei), daten)
   rmSync(join(downloads, s.online))
@@ -136,7 +147,7 @@ async function main(modus) {
       const s = stand(app)
       if (modus === 'pruefen') console.log(`${app.name}: online ${s.online}, neueste ${s.datei.name}, ${s.geaendert ? 'neuer Bau nötig' : 'kein Bau nötig'}`)
       if (modus === 'bauen' && s.geaendert) await baue(app)
-      if (modus === 'holen' && s.datei.name !== s.online) hole(app, s)
+      if (modus === 'holen' && istNeuer(s.datei.name, s.online)) hole(app, s)
     })
   }))
   if (fehler) process.exitCode = 1

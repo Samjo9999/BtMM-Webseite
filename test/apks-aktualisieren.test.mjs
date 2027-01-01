@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { APPS, groesse, karteTauschen, neuesteAusHauptzweig } from '../scripts/apks-aktualisieren.mjs'
+import { APPS, groesse, istNeuer, karteTauschen, neuesteAusHauptzweig } from '../scripts/apks-aktualisieren.mjs'
 
 const root = join(import.meta.dirname, '..')
 const app = APPS.find((a) => a.name === 'Mittelpfad')
@@ -36,4 +36,11 @@ test('Größe je Sprache', () => {
   assert.equal(groesse(16207866, true), '16,2 MB')
   assert.equal(groesse(16207866, false), '16.2 MB')
   assert.equal(groesse(112393, true), '112 KB')
+})
+
+test('Eine ältere APK ersetzt nie eine neuere auf der Webseite', () => {
+  assert.equal(istNeuer('Mittelpfad-1.0.103.apk', 'Mittelpfad-1.0.132.apk'), false)
+  assert.equal(istNeuer('Mittelpfad-1.0.132.apk', 'Mittelpfad-1.0.132.apk'), false)
+  assert.equal(istNeuer('Mittelpfad-1.0.133.apk', 'Mittelpfad-1.0.132.apk'), true)
+  assert.equal(istNeuer('Kronenhorn-1.10.0.apk', 'Kronenhorn-1.9.9.apk'), true)
 })

@@ -34,10 +34,10 @@ export default function Page({ params: { locale } }: { params: { locale: string 
             <p>Dein Tagebuch für Stimmung, Schlaf, Ziele, Körper und soziale Aktivitäten. Schnell eingetragen über Skalen und Symbole statt mit langem Schreiben.</p>
             <p className="ms-hinweis">{MITTELPFAD_HINWEIS}{locale !== 'de' ? ' This page is currently in German.' : null}</p>
             <div className="ed-ctas">
-              <a className="ed-btn ed-btn-solid" href="/downloads/Mittelpfad-1.0.103.apk" download>Mittelpfad herunterladen</a>
+              <a className="ed-btn ed-btn-solid" href="/downloads/Mittelpfad-1.0.132.apk" download>Mittelpfad herunterladen</a>
               <a className="ed-btn ed-btn-line" href={app}>Im Browser öffnen</a>
             </div>
-            <p className="ms-klein">Download für Android, Version 1.0.103</p>
+            <p className="ms-klein">Download für Android, Version 1.0.132</p>
           </div>
         </div>
         <MittelpfadFoto />
