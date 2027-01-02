@@ -14,8 +14,8 @@ const nextConfig = {
   async redirects() {
     // Mittelspur heißt seit 24.12.2026 Mittelpfad. Alte Links aus Flyern, Videos und Beiträgen bleiben gültig.
     const mittelpfad = [
-      { source: '/downloads/BtMM-Mittelspur-:version.apk', destination: '/downloads/Mittelpfad-1.0.132.apk', permanent: false },
-      { source: '/downloads/BtMM-Mittelpfad-:version.apk', destination: '/downloads/Mittelpfad-1.0.132.apk', permanent: false },
+      { source: '/downloads/BtMM-Mittelspur-:version.apk', destination: '/downloads/Mittelpfad-1.0.134.apk', permanent: false },
+      { source: '/downloads/BtMM-Mittelpfad-:version.apk', destination: '/downloads/Mittelpfad-1.0.134.apk', permanent: false },
       { source: '/mittelspur/:pfad*', destination: '/de/mittelpfad/:pfad*', permanent: true },
       { source: '/:locale/mittelspur/:pfad*', destination: '/:locale/mittelpfad/:pfad*', permanent: true },
     ]

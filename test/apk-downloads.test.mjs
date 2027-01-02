@@ -12,7 +12,7 @@ const index = readFileSync(join(root, 'content/editorial-html/index.html'), 'utf
 // Neueste Version jeder App. Die Versionsnummer steht immer im Dateinamen.
 const apkFiles = [
   'Allkreis-1.0.117.apk',
-  'Mittelpfad-1.0.132.apk',
+  'Mittelpfad-1.0.134.apk',
   'Taktwelle-1.0.122.apk',
   'Wahrer-Preis-1.0.123.apk',
   'Energiemanager-0.2.13.apk',
@@ -70,8 +70,8 @@ test('Space-Ride-APK ist verlinkt, Prüfsumme stimmt', () => {
 test('Mittelpfad-Seite und alte Links führen zur neuesten APK', () => {
   const seite = readFileSync(join(root, 'app/[locale]/(seiten)/mittelpfad/page.tsx'), 'utf8')
   const next = readFileSync(join(root, 'next.config.mjs'), 'utf8')
-  assert.ok(seite.includes('href="/downloads/Mittelpfad-1.0.132.apk"'))
+  assert.ok(seite.includes('href="/downloads/Mittelpfad-1.0.134.apk"'))
   for (const alt of ['Mittelspur', 'Mittelpfad']) {
-    assert.ok(next.includes(`source: '/downloads/BtMM-${alt}-:version.apk', destination: '/downloads/Mittelpfad-1.0.132.apk'`), alt)
+    assert.ok(next.includes(`source: '/downloads/BtMM-${alt}-:version.apk', destination: '/downloads/Mittelpfad-1.0.134.apk'`), alt)
   }
 })
