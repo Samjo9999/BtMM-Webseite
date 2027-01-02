@@ -1,6 +1,6 @@
 # Vollkonzept
 
-**Dokument 07 · Version 22.72.1 · Stand 29. Dezember 2026**
+**Dokument 07 · Version 22.73.0 · Stand 2. Januar 2027**
 
 > **BtMM ist noch nicht gegründet.** Entwurf, keine Rechts- oder Steuerberatung.
 
@@ -425,7 +425,7 @@ Ein BtMM-Coin entspricht immer genau einer geleisteten Stunde. Er hat vier Aufga
 
 - **Zeit-Tausch.** Alle Mitglieder — auch Nutzungsmitglieder — können Leistungen Stunde gegen Stunde tauschen, ohne Euro. Material kostet den Einkaufspreis.
 
-- **Zeit-Vorsorge.** Getauschte Stunden verfallen nicht. Wer will, legt Tausch-Coins zurück und löst sie ein, wenn er selbst Hilfe braucht (unten).
+- **Zeit-Vorsorge.** Getauschte Stunden bleiben bis rund 1.700 Stunden auf dem Zeitkonto erhalten; was darüber liegt, schmilzt erst nach einer Schonfrist ab (unten, „Schutz vor dem Horten von Zeit“). Wer will, legt Tausch-Coins zurück und löst sie ein, wenn er selbst Hilfe braucht (unten).
 
 - **Ehrenamtliche Aufbaustunden.** Freiwillige, unbezahlte Aufbaustunden werden erfasst; sie werden nie in Coins umgewandelt und zählen nur bei der Wohnraumvergabe. Bei der Aufnahme als Mitglied kann die Zelle frei über einen Eintrittsbonus abstimmen (Kapitel 5, Regel 4).
 
@@ -436,6 +436,15 @@ Ein BtMM-Coin entspricht immer genau einer geleisteten Stunde. Er hat vier Aufga
 > *1 Coin = 1 Stunde — immer. Jeder Coin mit Euro-Wert ist eine Verbindlichkeit der Genossenschaft. Der entsprechende Eurowert muss als gebundene Rücklage jederzeit verfügbar bleiben — kein freies Kapital.*
 
 **Die Zeit-Vorsorge.** Was heute im Zeit-Tausch gegeben wird, kann als Hilfe für später stehen bleiben: im Alter, bei gesundheitlicher Einschränkung, nach einer Geburt. Die Zelle organisiert dafür einen Hilfekreis, der angesparte Stunden einlöst, Stunde gegen Stunde. Mitglieder können Stunden auch in einen gemeinsamen Hilfetopf schenken, aus dem Menschen ohne angesparte Stunden geholfen wird. Die Tausch-Coins folgen der Person, auch in eine andere Zelle (Konzept, noch nicht in der Satzung). Ein Vorbild in der Nähe zeigt, was organisierte Nachbarschaftshilfe tragen kann: Die Seniorengenossenschaft Riedlingen trägt seit rund dreißig Jahren eine Tagespflege und 68 Wohnungen und zahlt Helfenden 8 Euro je Stunde als Aufwandsentschädigung. Ehrlich gesagt: Die Zeit-Vorsorge ist kein Rechtsanspruch und keine Versicherung. Ob in dreißig Jahren genug Hände da sind, hängt davon ab, ob die Gemeinschaft dann lebt. Pflege, die Fachkräfte braucht, ersetzt sie nicht, und ob eine solche Einrichtung aufsichtsrechtlich unbedenklich ist, ist zu prüfen. Sie verspricht keine Rente (Dokument 19), aber sie macht aus Nachbarschaft eine Vorsorge.
+
+**Schutz vor dem Horten von Zeit (S; Vorschlag, noch nicht in der Satzung, Recht prüfen).** Im Film „In Time“ ist Zeit das Geld: Wenige horten sie, den anderen läuft sie davon. Das darf mit getauschten Stunden nicht möglich sein. Deshalb gilt für Tausch-Coins:
+
+- **Die Stunde bleibt eine Stunde.** Wer drei Stunden für jemanden arbeitet, kann sie später bei jemand anderem einlösen. Nichts verfällt am Ende des Tages.
+- **Zeit ist nicht käuflich.** Tausch-Coins können nicht verkauft, nicht verliehen und nicht vererbt werden und bringen keine Zinsen. Verschenken geht nur in den gemeinsamen Hilfetopf.
+- **Eine Obergrenze von rund 1.700 Stunden.** Das entspricht etwa einem Arbeitsjahr in Vollzeit, also dem, was ein Mensch mit durchschnittlichem Einkommen in einem Jahr erarbeitet. Bis dahin verfällt nichts, auch nicht nach vielen Jahren.
+- **Zwölf Monate Schonfrist.** Was über der Grenze liegt, bleibt ein Jahr lang voll erhalten. Erst danach schmilzt der Teil über der Grenze langsam ab, mit einem kleinen Anteil im Monat. Wie groß dieser Anteil ist, ist noch offen.
+
+So kann jemand in einem Jahr viel geben und im nächsten kürzertreten. Ehrlich gesagt: Das trägt nur, was andere Mitglieder im Zeit-Tausch leisten; Miete und Einkauf bezahlen Tausch-Coins nicht. Für Lohn und für Coins mit Euro-Wert gilt die Grenze nicht, denn sie sind verdient und mit Euro hinterlegt.
 
 Im Japanischen gibt es ein Wort das vor jeder Mahlzeit gesprochen wird: *Itadakimasu* — übersetzt: Ich empfange demütig. Es ist ein Dank an alle die je beigetragen haben. Das Wirtschaften mit dem Coin als Zeitverrechnung ist gelebtes Itadakimasu.
 

@@ -44,6 +44,13 @@ test('Muster: gesetzlicher Mindestlohn und Fachtermine bleiben erlaubt', () => {
   }
 })
 
+test('Muster: nur der Dokumentstand in der Kopfzeile ist erlaubt, nicht ein Termin daneben', () => {
+  const kopf = '**Dokument 07 · Version 22.73.0 · Stand 2. Januar 2027**'
+  assert.deepEqual(findeTermineInText(kopf, 'ok.md'), [])
+  assert.ok(findeTermineInText(`${kopf} Gründung im März 2027`, 'x.md').length > 0)
+  assert.ok(findeTermineInText('Stand der Planung: Januar 2027', 'x.md').length > 0)
+})
+
 test('content/dokumente-web, index-public und messages/*: 0 Treffer', () => {
   const treffer = findeTermine(root)
   assert.deepEqual(treffer, [])

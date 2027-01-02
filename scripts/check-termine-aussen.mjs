@@ -23,6 +23,10 @@ const GRUENDUNG_RE =
 const FACH_RE =
   /mindestlohn|milov5?|milog|anmeldeschluss|lehrgang|fachkraft|infoblatt|umsetz(?:ung|t)|fusion|verbraucherpreis|kaufkraft|tariflohn|zusatzbeitrag|stundenlohn|ausschreibung|pr(?:ü|ue)fungsverband|programm\s+bis|g(?:ü|ue)ltigkeitsdatum|handwerkskammer|inkrafttreten|afbg|aufstiegs-baf(?:ö|oe)g|gesetzesreform|nach der reform|angerechnet/i
 
+/** Kopfzeile eines Dokuments („**Dokument 07 · Version 1.2.3 · Stand 2. Januar 2027**“): der Dokumentstand ist kein Termin. */
+const DOKUMENT_STAND_RE =
+  /\*\*Dokument\s+\S+\s+·\s+Version\s+\d+(?:\.\d+)+\s+·\s+Stand\s+\d{1,2}\.\s+[A-Za-zä]+\s+20\d{2}\*\*/g
+
 function lokal(text, start, end, radius = 36) {
   return text.slice(Math.max(0, start - radius), Math.min(text.length, end + radius))
 }
@@ -53,7 +57,7 @@ function einzug(s) {
  */
 export function findeTermineInText(text, rel) {
   const treffer = []
-  const src = String(text || '')
+  const src = String(text || '').replace(DOKUMENT_STAND_RE, '')
   if (!src) return treffer
 
   const teile = []
